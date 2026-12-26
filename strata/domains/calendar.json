@@ -1,0 +1,148 @@
+{
+ "always": false,
+ "facts": [
+  "day_type(2026-12-28,weekday)",
+  "day_type(2026-12-29,weekday)",
+  "day_type(2026-12-30,weekday)",
+  "day_type(2026-12-31,weekday)",
+  "day_type(2027-01-01,weekday)",
+  "day_type(2027-01-02,weekend)",
+  "day_type(2027-01-03,weekend)",
+  "free(alice,2026-12-28,09:00,17:00)",
+  "free(alice,2026-12-29,09:00,17:00)",
+  "free(alice,2026-12-30,09:00,17:00)",
+  "free(alice,2026-12-31,09:00,17:00)",
+  "free(alice,2027-01-01,09:00,17:00)",
+  "free(bob,2026-12-28,09:00,17:00)",
+  "free(bob,2026-12-29,09:00,17:00)",
+  "free(bob,2026-12-30,09:00,17:00)",
+  "free(bob,2026-12-31,09:00,17:00)",
+  "free(bob,2027-01-01,09:00,17:00)",
+  "free(chen,2026-12-28,09:00,17:00)",
+  "free(chen,2026-12-29,09:00,17:00)",
+  "free(chen,2026-12-30,09:00,17:00)",
+  "free(chen,2026-12-31,09:00,17:00)",
+  "free(chen,2027-01-01,09:00,17:00)",
+  "free(dana,2026-12-28,09:00,17:00)",
+  "free(dana,2026-12-29,09:00,17:00)",
+  "free(dana,2026-12-30,09:00,17:00)",
+  "free(dana,2026-12-31,09:00,17:00)",
+  "free(dana,2027-01-01,09:00,17:00)",
+  "free(dana,2027-01-02,10:00,14:00)",
+  "free(dana,2027-01-03,10:00,14:00)",
+  "free(erin,2026-12-28,08:30,17:00)",
+  "free(erin,2026-12-29,08:30,17:00)",
+  "free(erin,2026-12-30,08:30,17:00)",
+  "free(erin,2026-12-31,08:30,17:00)",
+  "free(erin,2027-01-01,08:30,17:00)",
+  "free(frank,2026-12-28,09:00,16:00)",
+  "free(frank,2026-12-29,09:00,16:00)",
+  "free(frank,2026-12-30,09:00,16:00)",
+  "free(frank,2026-12-31,09:00,16:00)",
+  "free(frank,2027-01-01,09:00,16:00)",
+  "no_meetings_before(alice,10:00)",
+  "no_meetings_before(chen,09:30)",
+  "works(alice,payments)",
+  "works(bob,payments)",
+  "works(chen,infra)",
+  "works(dana,infra)",
+  "works(erin,design)",
+  "works(frank,design)",
+  "event(erin,2026-12-28,15:30,16:00)",
+  "event(alice,2026-12-29,10:00,10:30)",
+  "event(bob,2026-12-29,15:30,16:00)",
+  "event(erin,2026-12-29,12:15,12:45)",
+  "event(bob,2026-12-30,12:30,13:00)",
+  "event(erin,2026-12-30,10:00,10:30)",
+  "event(alice,2026-12-31,10:30,11:00)",
+  "event(bob,2026-12-31,13:30,14:00)",
+  "event(frank,2026-12-31,09:30,10:00)",
+  "event(alice,2027-01-01,09:00,09:30)",
+  "event(frank,2027-01-01,11:00,11:30)",
+  "event(alice,2026-12-28,09:00,09:30)",
+  "event(bob,2026-12-28,11:00,12:00)",
+  "event(chen,2026-12-28,14:00,15:00)",
+  "event(alice,2026-12-29,13:00,14:00)"
+ ],
+ "name": "calendar",
+ "oracles": [
+  "find_slot"
+ ],
+ "provides": [
+  "calendar",
+  "scheduling"
+ ],
+ "requires": [
+  "core"
+ ],
+ "rules": [
+  {
+   "add": [
+    "busy(?P,?D,?S,?E)"
+   ],
+   "constraints": [],
+   "del": [],
+   "guard": [
+    "event(?P,?D,?S,?E)",
+    "not cancelled_event(?P,?D,?S,?E)"
+   ],
+   "name": "event_blocks_time",
+   "priority": 0,
+   "stratum": 1,
+   "tags": [
+    "calendar"
+   ]
+  },
+  {
+   "add": [
+    "busy(?P,?D,00:00,23:59)"
+   ],
+   "constraints": [],
+   "del": [],
+   "guard": [
+    "oncall_shift(?P,?D,?T)"
+   ],
+   "name": "oncall_blocks_day",
+   "priority": 0,
+   "stratum": 1,
+   "tags": [
+    "calendar"
+   ]
+  },
+  {
+   "add": [
+    "slot_found(?R)",
+    "slot_detail(?R,?D,?S,?E)"
+   ],
+   "constraints": [],
+   "del": [],
+   "guard": [
+    "optimal_slot(?R,?D,?S,?E)"
+   ],
+   "name": "slot_is_found",
+   "priority": 0,
+   "stratum": 2,
+   "tags": [
+    "scheduling"
+   ]
+  },
+  {
+   "add": [
+    "meeting_ready(?R,?Rm)"
+   ],
+   "constraints": [],
+   "del": [],
+   "guard": [
+    "slot_found(?R)",
+    "room_ok(?Rm,?R)",
+    "headcount_need(?R,?N)"
+   ],
+   "name": "meeting_ready",
+   "priority": 0,
+   "stratum": 3,
+   "tags": [
+    "scheduling"
+   ]
+  }
+ ]
+}

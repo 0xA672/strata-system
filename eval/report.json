@@ -1,0 +1,8154 @@
+{
+ "meta": {
+  "generated": "2026-12-26 20:15:15",
+  "python": "3.12.12",
+  "platform": "Linux-6.6.69-cube.guest.3.3.1.2-gb0027f4cd117-x86_64-with-glibc2.35",
+  "cpus": 3,
+  "ram_gb": 4.62,
+  "wall_ms": 29030.8,
+  "task_specs": 57,
+  "out_of_scope_specs": 8
+ },
+ "systems": [
+  {
+   "system": "strata-incremental",
+   "cold_start_ms": 92.26,
+   "total_wall_ms": 833.63,
+   "total_cpu_ms": 769.37,
+   "peak_rss_kb": 24084,
+   "accuracy": 100.0,
+   "n_pass": 57,
+   "n_tasks": 57,
+   "compositional_accuracy": 100.0,
+   "n_compositional": 49,
+   "integrity_rate": 100.0,
+   "latency": {
+    "mean": 7.995,
+    "p50": 5.9,
+    "p95": 21.03,
+    "max": 58.271,
+    "min": 0.113
+   },
+   "cpu": {
+    "mean": 7.932,
+    "p50": 5.868,
+    "p95": 20.862,
+    "max": 57.867,
+    "min": 0.114
+   },
+   "peak_alloc_kb": {
+    "mean": 427,
+    "p50": 338.5,
+    "p95": 880,
+    "max": 880,
+    "min": 238
+   },
+   "join_probes_total": 1354,
+   "join_probes_per_task": 23.8,
+   "nodes_touched_total": 2847,
+   "oracles_total": 53,
+   "avg_plan_steps": 1.79,
+   "avg_activated_modules": 3.86,
+   "out_of_scope": [
+    {
+     "prompt": "please write a poem about the sea",
+     "ok": false,
+     "transparent": true,
+     "failure_kind": "no template matched",
+     "suggestions": 1
+    },
+    {
+     "prompt": "what is the meaning of life",
+     "ok": false,
+     "transparent": true,
+     "failure_kind": "no template matched",
+     "suggestions": 1
+    },
+    {
+     "prompt": "book me a flight to Paris tomorrow",
+     "ok": false,
+     "transparent": true,
+     "failure_kind": "no template matched",
+     "suggestions": 1
+    },
+    {
+     "prompt": "translate this paragraph into French",
+     "ok": false,
+     "transparent": true,
+     "failure_kind": "no template matched",
+     "suggestions": 1
+    },
+    {
+     "prompt": "predict the stock market next week",
+     "ok": false,
+     "transparent": true,
+     "failure_kind": "no template matched",
+     "suggestions": 1
+    },
+    {
+     "prompt": "summarise the attached PDF",
+     "ok": false,
+     "transparent": true,
+     "failure_kind": "no template matched",
+     "suggestions": 1
+    },
+    {
+     "prompt": "give me medical advice for a headache",
+     "ok": false,
+     "transparent": true,
+     "failure_kind": "no template matched",
+     "suggestions": 3
+    },
+    {
+     "prompt": "find a 45 minute slot for alice, bob and chen between 2099-01-01 and 2099-01-02",
+     "ok": false,
+     "transparent": false,
+     "failure_kind": null,
+     "suggestions": 0
+    }
+   ],
+   "transparent_failure_rate": 87.5,
+   "rows": [
+    {
+     "id": "cal.0",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "optimal_slot(req1,\"2026-12-28\",\"10:00\",\"10:45\")"
+     ],
+     "ms": 5.383,
+     "cpu_ms": 5.33,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 15140693981080358288,
+     "join_probes": 26,
+     "nodes_touched": 176,
+     "atoms_added": 88,
+     "oracles": 1
+    },
+    {
+     "id": "cal.1",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "optimal_slot(req1,\"2026-12-28\",\"09:00\",\"10:00\")"
+     ],
+     "ms": 1.913,
+     "cpu_ms": 1.89,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 14304436383517219936,
+     "join_probes": 4,
+     "nodes_touched": 8,
+     "atoms_added": 4,
+     "oracles": 1
+    },
+    {
+     "id": "cal.2",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "optimal_slot(req1,\"2026-12-29\",\"10:30\",\"11:00\")"
+     ],
+     "ms": 1.766,
+     "cpu_ms": 1.75,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 18005553986338936974,
+     "join_probes": 4,
+     "nodes_touched": 8,
+     "atoms_added": 4,
+     "oracles": 1
+    },
+    {
+     "id": "cal.3",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "optimal_slot(req1,\"2026-12-28\",\"09:30\",\"11:00\")"
+     ],
+     "ms": 1.796,
+     "cpu_ms": 1.788,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 15181322226252280425,
+     "join_probes": 4,
+     "nodes_touched": 8,
+     "atoms_added": 4,
+     "oracles": 1
+    },
+    {
+     "id": "cal.4",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "optimal_slot(req1,\"2026-12-28\",\"12:00\",\"14:00\")"
+     ],
+     "ms": 1.913,
+     "cpu_ms": 1.908,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 2624468881639382751,
+     "join_probes": 4,
+     "nodes_touched": 8,
+     "atoms_added": 4,
+     "oracles": 1
+    },
+    {
+     "id": "meet.0",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "slot_detail(req1,\"2026-12-28\",\"10:00\",\"10:45\")"
+     ],
+     "ms": 11.264,
+     "cpu_ms": 11.187,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994",
+      "lens:11775597629393053682"
+     ],
+     "receipts": 3,
+     "activated": 5,
+     "fingerprint": 8153429500049466826,
+     "join_probes": 452,
+     "nodes_touched": 428,
+     "atoms_added": 214,
+     "oracles": 1
+    },
+    {
+     "id": "meet.1",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "slot_detail(req1,\"2026-12-28\",\"09:30\",\"10:30\")"
+     ],
+     "ms": 4.322,
+     "cpu_ms": 4.295,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994",
+      "lens:11775597629393053682"
+     ],
+     "receipts": 3,
+     "activated": 5,
+     "fingerprint": 15898821009736765984,
+     "join_probes": 32,
+     "nodes_touched": 42,
+     "atoms_added": 21,
+     "oracles": 1
+    },
+    {
+     "id": "meet.2",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "slot_detail(req1,\"2026-12-28\",\"10:00\",\"10:30\")"
+     ],
+     "ms": 4.905,
+     "cpu_ms": 4.853,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994",
+      "lens:11775597629393053682"
+     ],
+     "receipts": 3,
+     "activated": 5,
+     "fingerprint": 10461951395435833977,
+     "join_probes": 26,
+     "nodes_touched": 34,
+     "atoms_added": 17,
+     "oracles": 1
+    },
+    {
+     "id": "meet.3",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "slot_detail(req1,\"2026-12-28\",\"09:00\",\"10:30\")"
+     ],
+     "ms": 5.335,
+     "cpu_ms": 5.293,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994",
+      "lens:11775597629393053682"
+     ],
+     "receipts": 3,
+     "activated": 5,
+     "fingerprint": 16586941162380710183,
+     "join_probes": 20,
+     "nodes_touched": 26,
+     "atoms_added": 13,
+     "oracles": 1
+    },
+    {
+     "id": "bill.0",
+     "family": "finance",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 3,
+     "answers": [
+      "settlement(b1,chen,160)",
+      "settlement(b1,alice,160)",
+      "settlement(b1,bob,160)"
+     ],
+     "ms": 21.03,
+     "cpu_ms": 20.862,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:split_bill",
+      "lens:2754397530158374893"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 4633247036556286016,
+     "join_probes": 244,
+     "nodes_touched": 596,
+     "atoms_added": 298,
+     "oracles": 1
+    },
+    {
+     "id": "bill.1",
+     "family": "finance",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 2,
+     "answers": [
+      "settlement(b1,alice,125/2)",
+      "settlement(b1,bob,125/2)"
+     ],
+     "ms": 5.0,
+     "cpu_ms": 4.965,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:split_bill",
+      "lens:2754397530158374893"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 9506458255736311669,
+     "join_probes": 4,
+     "nodes_touched": 10,
+     "atoms_added": 5,
+     "oracles": 1
+    },
+    {
+     "id": "bill.2",
+     "family": "finance",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 3,
+     "answers": [
+      "settlement(b1,chen,1000/3)",
+      "settlement(b1,frank,1000/3)",
+      "settlement(b1,dana,1000/3)"
+     ],
+     "ms": 4.325,
+     "cpu_ms": 4.289,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:split_bill",
+      "lens:2754397530158374893"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 7177138891787356382,
+     "join_probes": 4,
+     "nodes_touched": 12,
+     "atoms_added": 6,
+     "oracles": 1
+    },
+    {
+     "id": "bill.3",
+     "family": "finance",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 2,
+     "answers": [
+      "settlement(b1,frank,77/2)",
+      "settlement(b1,erin,77/2)"
+     ],
+     "ms": 4.27,
+     "cpu_ms": 4.233,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:split_bill",
+      "lens:2754397530158374893"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 16660393916034184530,
+     "join_probes": 4,
+     "nodes_touched": 10,
+     "atoms_added": 5,
+     "oracles": 1
+    },
+    {
+     "id": "stats.0",
+     "family": "finance",
+     "compositional": false,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 6,
+     "answers": [
+      "category_total(groceries,6785)",
+      "category_total(transport,4340)",
+      "category_total(entertainment,3335)",
+      "category_total(utilities,5402)",
+      "category_total(rent,2892)",
+      "category_total(food,6405)"
+     ],
+     "ms": 5.249,
+     "cpu_ms": 5.206,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:ledger_stats"
+     ],
+     "receipts": 1,
+     "activated": 4,
+     "fingerprint": 15340626597805426465,
+     "join_probes": 13,
+     "nodes_touched": 28,
+     "atoms_added": 14,
+     "oracles": 1
+    },
+    {
+     "id": "stats.1",
+     "family": "finance",
+     "compositional": false,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 6,
+     "answers": [
+      "category_total(utilities,3986)",
+      "category_total(rent,1434)",
+      "category_total(transport,1590)",
+      "category_total(entertainment,2519)",
+      "category_total(food,2995)",
+      "category_total(groceries,5340)"
+     ],
+     "ms": 4.973,
+     "cpu_ms": 4.936,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:ledger_stats"
+     ],
+     "receipts": 1,
+     "activated": 4,
+     "fingerprint": 11754198913927242297,
+     "join_probes": 13,
+     "nodes_touched": 28,
+     "atoms_added": 14,
+     "oracles": 1
+    },
+    {
+     "id": "stats.2",
+     "family": "finance",
+     "compositional": false,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 6,
+     "answers": [
+      "category_total(utilities,3504)",
+      "category_total(groceries,3969)",
+      "category_total(rent,2010)",
+      "category_total(food,3583)",
+      "category_total(transport,2750)",
+      "category_total(entertainment,834)"
+     ],
+     "ms": 4.968,
+     "cpu_ms": 4.939,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:ledger_stats"
+     ],
+     "receipts": 1,
+     "activated": 4,
+     "fingerprint": 16627001517080248136,
+     "join_probes": 13,
+     "nodes_touched": 28,
+     "atoms_added": 14,
+     "oracles": 1
+    },
+    {
+     "id": "stats.3",
+     "family": "finance",
+     "compositional": false,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 6,
+     "answers": [
+      "category_total(groceries,6785)",
+      "category_total(transport,4340)",
+      "category_total(entertainment,3335)",
+      "category_total(utilities,5402)",
+      "category_total(rent,2892)",
+      "category_total(food,6405)"
+     ],
+     "ms": 7.258,
+     "cpu_ms": 7.18,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:ledger_stats"
+     ],
+     "receipts": 1,
+     "activated": 4,
+     "fingerprint": 3040155191578360059,
+     "join_probes": 13,
+     "nodes_touched": 28,
+     "atoms_added": 14,
+     "oracles": 1
+    },
+    {
+     "id": "exp.0",
+     "family": "finance",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "expense_report(b1,alice,2354)"
+     ],
+     "ms": 9.096,
+     "cpu_ms": 9.01,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:split_bill",
+      "oracle:ledger_stats",
+      "lens:15685873992106865777"
+     ],
+     "receipts": 3,
+     "activated": 4,
+     "fingerprint": 15017119322687326859,
+     "join_probes": 17,
+     "nodes_touched": 50,
+     "atoms_added": 25,
+     "oracles": 2
+    },
+    {
+     "id": "exp.1",
+     "family": "finance",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "expense_report(b1,dana,2160)"
+     ],
+     "ms": 9.143,
+     "cpu_ms": 9.065,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:split_bill",
+      "oracle:ledger_stats",
+      "lens:15685873992106865777"
+     ],
+     "receipts": 3,
+     "activated": 4,
+     "fingerprint": 3501745827378940186,
+     "join_probes": 17,
+     "nodes_touched": 50,
+     "atoms_added": 25,
+     "oracles": 2
+    },
+    {
+     "id": "exp.2",
+     "family": "finance",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "expense_report(b1,bob,955)"
+     ],
+     "ms": 9.008,
+     "cpu_ms": 8.915,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:split_bill",
+      "oracle:ledger_stats",
+      "lens:15685873992106865777"
+     ],
+     "receipts": 3,
+     "activated": 4,
+     "fingerprint": 10597016108560851885,
+     "join_probes": 17,
+     "nodes_touched": 52,
+     "atoms_added": 26,
+     "oracles": 2
+    },
+    {
+     "id": "exp.3",
+     "family": "finance",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "expense_report(b1,frank,6671)"
+     ],
+     "ms": 6.506,
+     "cpu_ms": 6.462,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:split_bill",
+      "oracle:ledger_stats",
+      "lens:15685873992106865777"
+     ],
+     "receipts": 3,
+     "activated": 4,
+     "fingerprint": 4649138295627628830,
+     "join_probes": 17,
+     "nodes_touched": 50,
+     "atoms_added": 25,
+     "oracles": 2
+    },
+    {
+     "id": "meal.0",
+     "family": "meal",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 3,
+     "answers": [
+      "chosen(g1,yogurt_bowl)",
+      "chosen(g1,spinach_omelette)",
+      "chosen(g1,tomato_soup)"
+     ],
+     "ms": 58.271,
+     "cpu_ms": 57.867,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:meal_plan",
+      "lens:4380836268651449388"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 7441085545729186814,
+     "join_probes": 260,
+     "nodes_touched": 336,
+     "atoms_added": 168,
+     "oracles": 1
+    },
+    {
+     "id": "meal.1",
+     "family": "meal",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 2,
+     "answers": [
+      "chosen(g1,spinach_omelette)",
+      "chosen(g1,tomato_soup)"
+     ],
+     "ms": 9.691,
+     "cpu_ms": 9.619,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:meal_plan",
+      "lens:4380836268651449388"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 4659149930470880864,
+     "join_probes": 2,
+     "nodes_touched": 12,
+     "atoms_added": 6,
+     "oracles": 1
+    },
+    {
+     "id": "meal.2",
+     "family": "meal",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 3,
+     "answers": [
+      "chosen(g1,yogurt_bowl)",
+      "chosen(g1,spinach_omelette)",
+      "chosen(g1,tomato_soup)"
+     ],
+     "ms": 56.313,
+     "cpu_ms": 55.864,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:meal_plan",
+      "lens:4380836268651449388"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 567922120014773806,
+     "join_probes": 2,
+     "nodes_touched": 14,
+     "atoms_added": 7,
+     "oracles": 1
+    },
+    {
+     "id": "meal.3",
+     "family": "meal",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 2,
+     "answers": [
+      "chosen(g1,yogurt_bowl)",
+      "chosen(g1,tomato_soup)"
+     ],
+     "ms": 9.306,
+     "cpu_ms": 9.228,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:meal_plan",
+      "lens:4380836268651449388"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 16893917330057040460,
+     "join_probes": 2,
+     "nodes_touched": 12,
+     "atoms_added": 6,
+     "oracles": 1
+    },
+    {
+     "id": "basket.0",
+     "family": "purchase",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 3,
+     "answers": [
+      "basket_line(g1,milk,bulkhouse_milk,5)",
+      "basket_line(g1,bread,citymarket_bread,9)",
+      "basket_line(g1,eggs,bulkhouse_eggs,6)"
+     ],
+     "ms": 9.231,
+     "cpu_ms": 9.181,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:basket",
+      "lens:12137703908748789107"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 5230858141867135511,
+     "join_probes": 46,
+     "nodes_touched": 112,
+     "atoms_added": 56,
+     "oracles": 1
+    },
+    {
+     "id": "basket.1",
+     "family": "purchase",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 2,
+     "answers": [
+      "basket_line(g1,apples,corner_apples,3)",
+      "basket_line(g1,coffee,bulkhouse_coffee,3)"
+     ],
+     "ms": 5.492,
+     "cpu_ms": 5.448,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:basket",
+      "lens:12137703908748789107"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 13288316723926665428,
+     "join_probes": 6,
+     "nodes_touched": 14,
+     "atoms_added": 7,
+     "oracles": 1
+    },
+    {
+     "id": "basket.2",
+     "family": "purchase",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 3,
+     "answers": [
+      "basket_line(g1,olive_oil,citymarket_olive_oil,9)",
+      "basket_line(g1,tofu,citymarket_tofu,5)",
+      "basket_line(g1,pasta,corner_pasta,6)"
+     ],
+     "ms": 6.291,
+     "cpu_ms": 6.257,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:basket",
+      "lens:12137703908748789107"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 11648375090613809024,
+     "join_probes": 7,
+     "nodes_touched": 18,
+     "atoms_added": 9,
+     "oracles": 1
+    },
+    {
+     "id": "basket.3",
+     "family": "purchase",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 3,
+     "answers": [
+      "basket_line(g1,bananas,greenmart_bananas,12)",
+      "basket_line(g1,detergent,citymarket_detergent,10)",
+      "basket_line(g1,yogurt,greenmart_yogurt,10)"
+     ],
+     "ms": 6.235,
+     "cpu_ms": 6.173,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:basket",
+      "lens:12137703908748789107"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 13902051443781286545,
+     "join_probes": 7,
+     "nodes_touched": 18,
+     "atoms_added": 9,
+     "oracles": 1
+    },
+    {
+     "id": "route.0",
+     "family": "routing",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 2,
+     "answers": [
+      "route_leg(g1,0,L1,riverside,central,\"06:30\",\"06:48\")",
+      "route_leg(g1,1,L1,central,airport,\"07:30\",\"08:05\")"
+     ],
+     "ms": 12.603,
+     "cpu_ms": 12.501,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:route",
+      "lens:15830846607438475631"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 17912552351840855567,
+     "join_probes": 2,
+     "nodes_touched": 392,
+     "atoms_added": 196,
+     "oracles": 1
+    },
+    {
+     "id": "route.1",
+     "family": "routing",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 2,
+     "answers": [
+      "route_leg(g1,0,L1,riverside,central,\"06:30\",\"06:48\")",
+      "route_leg(g1,1,L1,central,airport,\"07:30\",\"08:05\")"
+     ],
+     "ms": 14.554,
+     "cpu_ms": 14.43,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:route",
+      "lens:15830846607438475631"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 880711146716423023,
+     "join_probes": 2,
+     "nodes_touched": 10,
+     "atoms_added": 5,
+     "oracles": 1
+    },
+    {
+     "id": "route.2",
+     "family": "routing",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "route_leg(g1,0,L1,central,airport,\"07:30\",\"08:05\")"
+     ],
+     "ms": 9.768,
+     "cpu_ms": 9.679,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:route",
+      "lens:15830846607438475631"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 4031621351497169473,
+     "join_probes": 2,
+     "nodes_touched": 8,
+     "atoms_added": 4,
+     "oracles": 1
+    },
+    {
+     "id": "route.3",
+     "family": "routing",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "route_leg(g1,0,L3,riverside,harbour,\"07:10\",\"07:35\")"
+     ],
+     "ms": 7.293,
+     "cpu_ms": 7.233,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:route",
+      "lens:15830846607438475631"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 13212696349230617002,
+     "join_probes": 2,
+     "nodes_touched": 8,
+     "atoms_added": 4,
+     "oracles": 1
+    },
+    {
+     "id": "oncall.0",
+     "family": "org",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "qualified_oncall(payments,\"2026-12-28\",alice)"
+     ],
+     "ms": 4.836,
+     "cpu_ms": 4.804,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 4,
+     "fingerprint": 13212696349230617002,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "oncall.1",
+     "family": "org",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "qualified_oncall(payments,\"2026-12-29\",alice)"
+     ],
+     "ms": 4.778,
+     "cpu_ms": 4.742,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 4,
+     "fingerprint": 13212696349230617002,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "oncall.2",
+     "family": "org",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "qualified_oncall(payments,\"2026-12-30\",alice)"
+     ],
+     "ms": 4.686,
+     "cpu_ms": 4.649,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 4,
+     "fingerprint": 13212696349230617002,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "oncall.3",
+     "family": "org",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "qualified_oncall(payments,\"2026-12-31\",alice)"
+     ],
+     "ms": 4.786,
+     "cpu_ms": 4.754,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 4,
+     "fingerprint": 13212696349230617002,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "org.0",
+     "family": "org",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "org_count(payments,10)"
+     ],
+     "ms": 6.168,
+     "cpu_ms": 6.105,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:org_stats",
+      "lens:12772454832730058691"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 8542619261517764702,
+     "join_probes": 2,
+     "nodes_touched": 12,
+     "atoms_added": 6,
+     "oracles": 1
+    },
+    {
+     "id": "org.1",
+     "family": "org",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "org_count(infra,6)"
+     ],
+     "ms": 5.9,
+     "cpu_ms": 5.868,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:org_stats",
+      "lens:12772454832730058691"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 6117716537426613259,
+     "join_probes": 2,
+     "nodes_touched": 12,
+     "atoms_added": 6,
+     "oracles": 1
+    },
+    {
+     "id": "org.2",
+     "family": "org",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "org_count(design,3)"
+     ],
+     "ms": 5.891,
+     "cpu_ms": 5.831,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:org_stats",
+      "lens:12772454832730058691"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 18288913745013365041,
+     "join_probes": 2,
+     "nodes_touched": 12,
+     "atoms_added": 6,
+     "oracles": 1
+    },
+    {
+     "id": "org.3",
+     "family": "org",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "org_count(data,5)"
+     ],
+     "ms": 6.011,
+     "cpu_ms": 5.951,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:org_stats",
+      "lens:12772454832730058691"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 17468640191951941879,
+     "join_probes": 2,
+     "nodes_touched": 12,
+     "atoms_added": 6,
+     "oracles": 1
+    },
+    {
+     "id": "streak.0",
+     "family": "logistics",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "streak(alice,walk,2)"
+     ],
+     "ms": 6.315,
+     "cpu_ms": 6.268,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:habit_streak",
+      "lens:17515439407776199852"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 7615826110777514149,
+     "join_probes": 18,
+     "nodes_touched": 64,
+     "atoms_added": 32,
+     "oracles": 1
+    },
+    {
+     "id": "streak.1",
+     "family": "logistics",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "streak(bob,walk,3)"
+     ],
+     "ms": 5.366,
+     "cpu_ms": 5.328,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:habit_streak",
+      "lens:17515439407776199852"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 6141067205937228933,
+     "join_probes": 2,
+     "nodes_touched": 8,
+     "atoms_added": 4,
+     "oracles": 1
+    },
+    {
+     "id": "streak.2",
+     "family": "logistics",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "streak(chen,walk,6)"
+     ],
+     "ms": 5.232,
+     "cpu_ms": 5.198,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:habit_streak",
+      "lens:17515439407776199852"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 11543618733926177282,
+     "join_probes": 2,
+     "nodes_touched": 8,
+     "atoms_added": 4,
+     "oracles": 1
+    },
+    {
+     "id": "remind.0",
+     "family": "logistics",
+     "compositional": false,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 3,
+     "answers": [
+      "reminder(vitamin_d,\"08:00\")",
+      "reminder(iron,\"09:00\")",
+      "reminder(antacid,\"20:00\")"
+     ],
+     "ms": 4.283,
+     "cpu_ms": 4.25,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 4,
+     "fingerprint": 11543618733926177282,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "q.0",
+     "family": "query",
+     "compositional": false,
+     "passed": true,
+     "why": "query allowed empty",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 0.113,
+     "cpu_ms": 0.114,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 0,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "meta.0",
+     "family": "meta",
+     "compositional": false,
+     "passed": true,
+     "why": "chat ok",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 0.82,
+     "cpu_ms": 0.816,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 0,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "up.0",
+     "family": "update",
+     "compositional": false,
+     "passed": true,
+     "why": "chat ok",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 0.714,
+     "cpu_ms": 0.709,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 0,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 1,
+     "atoms_added": 1,
+     "oracles": 0
+    },
+    {
+     "id": "s.cal.0",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "optimal_slot(req1,\"2026-12-28\",\"10:00\",\"10:45\")"
+     ],
+     "ms": 6.513,
+     "cpu_ms": 6.471,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 15138883728726791242,
+     "join_probes": 4,
+     "nodes_touched": 8,
+     "atoms_added": 4,
+     "oracles": 1
+    },
+    {
+     "id": "s.cal.1",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "optimal_slot(req1,\"2026-12-28\",\"09:00\",\"10:00\")"
+     ],
+     "ms": 6.105,
+     "cpu_ms": 6.056,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 8446628549860592726,
+     "join_probes": 4,
+     "nodes_touched": 8,
+     "atoms_added": 4,
+     "oracles": 1
+    },
+    {
+     "id": "s.cal.2",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "optimal_slot(req1,\"2026-12-29\",\"10:30\",\"11:00\")"
+     ],
+     "ms": 5.984,
+     "cpu_ms": 5.922,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 17919758888726776065,
+     "join_probes": 4,
+     "nodes_touched": 8,
+     "atoms_added": 4,
+     "oracles": 1
+    },
+    {
+     "id": "s.cal.3",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "optimal_slot(req1,\"2026-12-28\",\"09:30\",\"11:00\")"
+     ],
+     "ms": 6.053,
+     "cpu_ms": 5.995,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 11634904792885989997,
+     "join_probes": 4,
+     "nodes_touched": 8,
+     "atoms_added": 4,
+     "oracles": 1
+    },
+    {
+     "id": "s.cal.4",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "optimal_slot(req1,\"2026-12-28\",\"12:00\",\"14:00\")"
+     ],
+     "ms": 6.296,
+     "cpu_ms": 6.26,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 15468855960264353241,
+     "join_probes": 4,
+     "nodes_touched": 8,
+     "atoms_added": 4,
+     "oracles": 1
+    },
+    {
+     "id": "s.bill.0",
+     "family": "finance",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 3,
+     "answers": [
+      "settlement(b1,chen,160)",
+      "settlement(b1,alice,160)",
+      "settlement(b1,bob,160)"
+     ],
+     "ms": 6.679,
+     "cpu_ms": 6.646,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:split_bill",
+      "lens:2754397530158374893"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 14856542492595471947,
+     "join_probes": 4,
+     "nodes_touched": 12,
+     "atoms_added": 6,
+     "oracles": 1
+    },
+    {
+     "id": "s.bill.1",
+     "family": "finance",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 2,
+     "answers": [
+      "settlement(b1,alice,125/2)",
+      "settlement(b1,bob,125/2)"
+     ],
+     "ms": 5.868,
+     "cpu_ms": 5.826,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:split_bill",
+      "lens:2754397530158374893"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 6161274694066620162,
+     "join_probes": 4,
+     "nodes_touched": 10,
+     "atoms_added": 5,
+     "oracles": 1
+    },
+    {
+     "id": "s.bill.2",
+     "family": "finance",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 3,
+     "answers": [
+      "settlement(b1,chen,1000/3)",
+      "settlement(b1,frank,1000/3)",
+      "settlement(b1,dana,1000/3)"
+     ],
+     "ms": 5.965,
+     "cpu_ms": 5.924,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:split_bill",
+      "lens:2754397530158374893"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 14132143994227916118,
+     "join_probes": 4,
+     "nodes_touched": 12,
+     "atoms_added": 6,
+     "oracles": 1
+    },
+    {
+     "id": "s.bill.3",
+     "family": "finance",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 2,
+     "answers": [
+      "settlement(b1,frank,77/2)",
+      "settlement(b1,erin,77/2)"
+     ],
+     "ms": 5.864,
+     "cpu_ms": 5.823,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:split_bill",
+      "lens:2754397530158374893"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 15996715107766499345,
+     "join_probes": 4,
+     "nodes_touched": 10,
+     "atoms_added": 5,
+     "oracles": 1
+    }
+   ]
+  },
+  {
+   "system": "strata-naive",
+   "cold_start_ms": 127.48,
+   "total_wall_ms": 1453.48,
+   "total_cpu_ms": 1347.5,
+   "peak_rss_kb": 24236,
+   "accuracy": 100.0,
+   "n_pass": 57,
+   "n_tasks": 57,
+   "compositional_accuracy": 100.0,
+   "n_compositional": 49,
+   "integrity_rate": 100.0,
+   "latency": {
+    "mean": 15.431,
+    "p50": 12.682,
+    "p95": 29.503,
+    "max": 70.675,
+    "min": 0.097
+   },
+   "cpu": {
+    "mean": 15.307,
+    "p50": 12.587,
+    "p95": 29.202,
+    "max": 70.118,
+    "min": 0.097
+   },
+   "peak_alloc_kb": {
+    "mean": 465.167,
+    "p50": 380.5,
+    "p95": 886,
+    "max": 886,
+    "min": 282
+   },
+   "join_probes_total": 1277905,
+   "join_probes_per_task": 22419.4,
+   "nodes_touched_total": 0,
+   "oracles_total": 53,
+   "avg_plan_steps": 1.79,
+   "avg_activated_modules": 3.86,
+   "out_of_scope": [
+    {
+     "prompt": "please write a poem about the sea",
+     "ok": false,
+     "transparent": true,
+     "failure_kind": "no template matched",
+     "suggestions": 1
+    },
+    {
+     "prompt": "what is the meaning of life",
+     "ok": false,
+     "transparent": true,
+     "failure_kind": "no template matched",
+     "suggestions": 1
+    },
+    {
+     "prompt": "book me a flight to Paris tomorrow",
+     "ok": false,
+     "transparent": true,
+     "failure_kind": "no template matched",
+     "suggestions": 1
+    },
+    {
+     "prompt": "translate this paragraph into French",
+     "ok": false,
+     "transparent": true,
+     "failure_kind": "no template matched",
+     "suggestions": 1
+    },
+    {
+     "prompt": "predict the stock market next week",
+     "ok": false,
+     "transparent": true,
+     "failure_kind": "no template matched",
+     "suggestions": 1
+    },
+    {
+     "prompt": "summarise the attached PDF",
+     "ok": false,
+     "transparent": true,
+     "failure_kind": "no template matched",
+     "suggestions": 1
+    },
+    {
+     "prompt": "give me medical advice for a headache",
+     "ok": false,
+     "transparent": true,
+     "failure_kind": "no template matched",
+     "suggestions": 3
+    },
+    {
+     "prompt": "find a 45 minute slot for alice, bob and chen between 2099-01-01 and 2099-01-02",
+     "ok": false,
+     "transparent": false,
+     "failure_kind": null,
+     "suggestions": 0
+    }
+   ],
+   "transparent_failure_rate": 87.5,
+   "rows": [
+    {
+     "id": "cal.0",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "optimal_slot(req1,\"2026-12-28\",\"10:00\",\"10:45\")"
+     ],
+     "ms": 6.405,
+     "cpu_ms": 6.338,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 12746709552256209178,
+     "join_probes": 3156,
+     "nodes_touched": 0,
+     "atoms_added": 88,
+     "oracles": 1
+    },
+    {
+     "id": "cal.1",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "optimal_slot(req1,\"2026-12-28\",\"09:00\",\"10:00\")"
+     ],
+     "ms": 4.568,
+     "cpu_ms": 4.528,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 6640618905035579729,
+     "join_probes": 3276,
+     "nodes_touched": 0,
+     "atoms_added": 4,
+     "oracles": 1
+    },
+    {
+     "id": "cal.2",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "optimal_slot(req1,\"2026-12-29\",\"10:30\",\"11:00\")"
+     ],
+     "ms": 4.285,
+     "cpu_ms": 4.257,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 1661332810287029312,
+     "join_probes": 3276,
+     "nodes_touched": 0,
+     "atoms_added": 4,
+     "oracles": 1
+    },
+    {
+     "id": "cal.3",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "optimal_slot(req1,\"2026-12-28\",\"09:30\",\"11:00\")"
+     ],
+     "ms": 4.626,
+     "cpu_ms": 4.582,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 3309761316691261568,
+     "join_probes": 3276,
+     "nodes_touched": 0,
+     "atoms_added": 4,
+     "oracles": 1
+    },
+    {
+     "id": "cal.4",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "optimal_slot(req1,\"2026-12-28\",\"12:00\",\"14:00\")"
+     ],
+     "ms": 4.827,
+     "cpu_ms": 4.768,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 10234397279694592963,
+     "join_probes": 3276,
+     "nodes_touched": 0,
+     "atoms_added": 4,
+     "oracles": 1
+    },
+    {
+     "id": "meet.0",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "slot_detail(req1,\"2026-12-28\",\"10:00\",\"10:45\")"
+     ],
+     "ms": 20.764,
+     "cpu_ms": 20.61,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994",
+      "lens:11775597629393053682"
+     ],
+     "receipts": 3,
+     "activated": 5,
+     "fingerprint": 16138501015366142986,
+     "join_probes": 27363,
+     "nodes_touched": 0,
+     "atoms_added": 214,
+     "oracles": 1
+    },
+    {
+     "id": "meet.1",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "slot_detail(req1,\"2026-12-28\",\"09:30\",\"10:30\")"
+     ],
+     "ms": 21.833,
+     "cpu_ms": 21.669,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994",
+      "lens:11775597629393053682"
+     ],
+     "receipts": 3,
+     "activated": 5,
+     "fingerprint": 3490138047282730229,
+     "join_probes": 36916,
+     "nodes_touched": 0,
+     "atoms_added": 21,
+     "oracles": 1
+    },
+    {
+     "id": "meet.2",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "slot_detail(req1,\"2026-12-28\",\"10:00\",\"10:30\")"
+     ],
+     "ms": 22.095,
+     "cpu_ms": 21.945,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994",
+      "lens:11775597629393053682"
+     ],
+     "receipts": 3,
+     "activated": 5,
+     "fingerprint": 12789231582650040479,
+     "join_probes": 36660,
+     "nodes_touched": 0,
+     "atoms_added": 17,
+     "oracles": 1
+    },
+    {
+     "id": "meet.3",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "slot_detail(req1,\"2026-12-28\",\"09:00\",\"10:30\")"
+     ],
+     "ms": 21.558,
+     "cpu_ms": 21.408,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994",
+      "lens:11775597629393053682"
+     ],
+     "receipts": 3,
+     "activated": 5,
+     "fingerprint": 7407641589428807879,
+     "join_probes": 36404,
+     "nodes_touched": 0,
+     "atoms_added": 13,
+     "oracles": 1
+    },
+    {
+     "id": "bill.0",
+     "family": "finance",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 3,
+     "answers": [
+      "settlement(b1,chen,160)",
+      "settlement(b1,alice,160)",
+      "settlement(b1,bob,160)"
+     ],
+     "ms": 17.948,
+     "cpu_ms": 17.85,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:split_bill",
+      "lens:2754397530158374893"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 573523791537908962,
+     "join_probes": 20862,
+     "nodes_touched": 0,
+     "atoms_added": 298,
+     "oracles": 1
+    },
+    {
+     "id": "bill.1",
+     "family": "finance",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 2,
+     "answers": [
+      "settlement(b1,alice,125/2)",
+      "settlement(b1,bob,125/2)"
+     ],
+     "ms": 15.33,
+     "cpu_ms": 15.167,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:split_bill",
+      "lens:2754397530158374893"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 18397016108380991677,
+     "join_probes": 16154,
+     "nodes_touched": 0,
+     "atoms_added": 5,
+     "oracles": 1
+    },
+    {
+     "id": "bill.2",
+     "family": "finance",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 3,
+     "answers": [
+      "settlement(b1,chen,1000/3)",
+      "settlement(b1,frank,1000/3)",
+      "settlement(b1,dana,1000/3)"
+     ],
+     "ms": 17.209,
+     "cpu_ms": 17.057,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:split_bill",
+      "lens:2754397530158374893"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 17002763499058283078,
+     "join_probes": 16168,
+     "nodes_touched": 0,
+     "atoms_added": 6,
+     "oracles": 1
+    },
+    {
+     "id": "bill.3",
+     "family": "finance",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 2,
+     "answers": [
+      "settlement(b1,frank,77/2)",
+      "settlement(b1,erin,77/2)"
+     ],
+     "ms": 14.108,
+     "cpu_ms": 14.001,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:split_bill",
+      "lens:2754397530158374893"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 288842013034965112,
+     "join_probes": 16154,
+     "nodes_touched": 0,
+     "atoms_added": 5,
+     "oracles": 1
+    },
+    {
+     "id": "stats.0",
+     "family": "finance",
+     "compositional": false,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 6,
+     "answers": [
+      "category_total(groceries,6785)",
+      "category_total(transport,4340)",
+      "category_total(entertainment,3335)",
+      "category_total(utilities,5402)",
+      "category_total(rent,2892)",
+      "category_total(food,6405)"
+     ],
+     "ms": 10.653,
+     "cpu_ms": 10.552,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:ledger_stats"
+     ],
+     "receipts": 1,
+     "activated": 4,
+     "fingerprint": 3038341983208583365,
+     "join_probes": 12166,
+     "nodes_touched": 0,
+     "atoms_added": 14,
+     "oracles": 1
+    },
+    {
+     "id": "stats.1",
+     "family": "finance",
+     "compositional": false,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 6,
+     "answers": [
+      "category_total(utilities,3986)",
+      "category_total(rent,1434)",
+      "category_total(transport,1590)",
+      "category_total(entertainment,2519)",
+      "category_total(food,2995)",
+      "category_total(groceries,5340)"
+     ],
+     "ms": 10.333,
+     "cpu_ms": 10.271,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:ledger_stats"
+     ],
+     "receipts": 1,
+     "activated": 4,
+     "fingerprint": 13008392074161686596,
+     "join_probes": 12166,
+     "nodes_touched": 0,
+     "atoms_added": 14,
+     "oracles": 1
+    },
+    {
+     "id": "stats.2",
+     "family": "finance",
+     "compositional": false,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 6,
+     "answers": [
+      "category_total(utilities,3504)",
+      "category_total(groceries,3969)",
+      "category_total(rent,2010)",
+      "category_total(food,3583)",
+      "category_total(transport,2750)",
+      "category_total(entertainment,834)"
+     ],
+     "ms": 10.497,
+     "cpu_ms": 10.408,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:ledger_stats"
+     ],
+     "receipts": 1,
+     "activated": 4,
+     "fingerprint": 1686948482873033200,
+     "join_probes": 12166,
+     "nodes_touched": 0,
+     "atoms_added": 14,
+     "oracles": 1
+    },
+    {
+     "id": "stats.3",
+     "family": "finance",
+     "compositional": false,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 6,
+     "answers": [
+      "category_total(groceries,6785)",
+      "category_total(transport,4340)",
+      "category_total(entertainment,3335)",
+      "category_total(utilities,5402)",
+      "category_total(rent,2892)",
+      "category_total(food,6405)"
+     ],
+     "ms": 10.483,
+     "cpu_ms": 10.409,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:ledger_stats"
+     ],
+     "receipts": 1,
+     "activated": 4,
+     "fingerprint": 15286130039171740589,
+     "join_probes": 12166,
+     "nodes_touched": 0,
+     "atoms_added": 14,
+     "oracles": 1
+    },
+    {
+     "id": "exp.0",
+     "family": "finance",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "expense_report(b1,alice,2354)"
+     ],
+     "ms": 27.045,
+     "cpu_ms": 26.801,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:split_bill",
+      "oracle:ledger_stats",
+      "lens:15685873992106865777"
+     ],
+     "receipts": 3,
+     "activated": 4,
+     "fingerprint": 15972186808644074213,
+     "join_probes": 28557,
+     "nodes_touched": 0,
+     "atoms_added": 25,
+     "oracles": 2
+    },
+    {
+     "id": "exp.1",
+     "family": "finance",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "expense_report(b1,dana,2160)"
+     ],
+     "ms": 19.519,
+     "cpu_ms": 19.394,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:split_bill",
+      "oracle:ledger_stats",
+      "lens:15685873992106865777"
+     ],
+     "receipts": 3,
+     "activated": 4,
+     "fingerprint": 13217416054439273873,
+     "join_probes": 28557,
+     "nodes_touched": 0,
+     "atoms_added": 25,
+     "oracles": 2
+    },
+    {
+     "id": "exp.2",
+     "family": "finance",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "expense_report(b1,bob,955)"
+     ],
+     "ms": 28.432,
+     "cpu_ms": 28.147,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:split_bill",
+      "oracle:ledger_stats",
+      "lens:15685873992106865777"
+     ],
+     "receipts": 3,
+     "activated": 4,
+     "fingerprint": 11684054776679277355,
+     "join_probes": 28585,
+     "nodes_touched": 0,
+     "atoms_added": 26,
+     "oracles": 2
+    },
+    {
+     "id": "exp.3",
+     "family": "finance",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "expense_report(b1,frank,6671)"
+     ],
+     "ms": 24.015,
+     "cpu_ms": 23.795,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:split_bill",
+      "oracle:ledger_stats",
+      "lens:15685873992106865777"
+     ],
+     "receipts": 3,
+     "activated": 4,
+     "fingerprint": 7202556741705516839,
+     "join_probes": 28557,
+     "nodes_touched": 0,
+     "atoms_added": 25,
+     "oracles": 2
+    },
+    {
+     "id": "meal.0",
+     "family": "meal",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 3,
+     "answers": [
+      "chosen(g1,yogurt_bowl)",
+      "chosen(g1,spinach_omelette)",
+      "chosen(g1,tomato_soup)"
+     ],
+     "ms": 69.118,
+     "cpu_ms": 68.581,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:meal_plan",
+      "lens:4380836268651449388"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 12109282731700772498,
+     "join_probes": 24558,
+     "nodes_touched": 0,
+     "atoms_added": 168,
+     "oracles": 1
+    },
+    {
+     "id": "meal.1",
+     "family": "meal",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 2,
+     "answers": [
+      "chosen(g1,spinach_omelette)",
+      "chosen(g1,tomato_soup)"
+     ],
+     "ms": 19.2,
+     "cpu_ms": 19.075,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:meal_plan",
+      "lens:4380836268651449388"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 11757029843147806111,
+     "join_probes": 20676,
+     "nodes_touched": 0,
+     "atoms_added": 6,
+     "oracles": 1
+    },
+    {
+     "id": "meal.2",
+     "family": "meal",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 3,
+     "answers": [
+      "chosen(g1,yogurt_bowl)",
+      "chosen(g1,spinach_omelette)",
+      "chosen(g1,tomato_soup)"
+     ],
+     "ms": 70.675,
+     "cpu_ms": 70.118,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:meal_plan",
+      "lens:4380836268651449388"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 15726850447347935727,
+     "join_probes": 20690,
+     "nodes_touched": 0,
+     "atoms_added": 7,
+     "oracles": 1
+    },
+    {
+     "id": "meal.3",
+     "family": "meal",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 2,
+     "answers": [
+      "chosen(g1,yogurt_bowl)",
+      "chosen(g1,tomato_soup)"
+     ],
+     "ms": 18.311,
+     "cpu_ms": 18.186,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:meal_plan",
+      "lens:4380836268651449388"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 1098004599044744089,
+     "join_probes": 20676,
+     "nodes_touched": 0,
+     "atoms_added": 6,
+     "oracles": 1
+    },
+    {
+     "id": "basket.0",
+     "family": "purchase",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 3,
+     "answers": [
+      "basket_line(g1,milk,bulkhouse_milk,5)",
+      "basket_line(g1,bread,citymarket_bread,9)",
+      "basket_line(g1,eggs,bulkhouse_eggs,6)"
+     ],
+     "ms": 28.171,
+     "cpu_ms": 27.898,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:basket",
+      "lens:12137703908748789107"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 10099818811945097863,
+     "join_probes": 36411,
+     "nodes_touched": 0,
+     "atoms_added": 56,
+     "oracles": 1
+    },
+    {
+     "id": "basket.1",
+     "family": "purchase",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 2,
+     "answers": [
+      "basket_line(g1,apples,corner_apples,3)",
+      "basket_line(g1,coffee,bulkhouse_coffee,3)"
+     ],
+     "ms": 12.994,
+     "cpu_ms": 12.871,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:basket",
+      "lens:12137703908748789107"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 2854727427173126574,
+     "join_probes": 23571,
+     "nodes_touched": 0,
+     "atoms_added": 7,
+     "oracles": 1
+    },
+    {
+     "id": "basket.2",
+     "family": "purchase",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 3,
+     "answers": [
+      "basket_line(g1,olive_oil,citymarket_olive_oil,9)",
+      "basket_line(g1,tofu,citymarket_tofu,5)",
+      "basket_line(g1,pasta,corner_pasta,6)"
+     ],
+     "ms": 10.185,
+     "cpu_ms": 10.116,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:basket",
+      "lens:12137703908748789107"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 6139091357961958443,
+     "join_probes": 27526,
+     "nodes_touched": 0,
+     "atoms_added": 9,
+     "oracles": 1
+    },
+    {
+     "id": "basket.3",
+     "family": "purchase",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 3,
+     "answers": [
+      "basket_line(g1,bananas,greenmart_bananas,12)",
+      "basket_line(g1,detergent,citymarket_detergent,10)",
+      "basket_line(g1,yogurt,greenmart_yogurt,10)"
+     ],
+     "ms": 9.95,
+     "cpu_ms": 9.876,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:basket",
+      "lens:12137703908748789107"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 5720237911601008571,
+     "join_probes": 27526,
+     "nodes_touched": 0,
+     "atoms_added": 9,
+     "oracles": 1
+    },
+    {
+     "id": "route.0",
+     "family": "routing",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 2,
+     "answers": [
+      "route_leg(g1,0,L1,riverside,central,\"06:30\",\"06:48\")",
+      "route_leg(g1,1,L1,central,airport,\"07:30\",\"08:05\")"
+     ],
+     "ms": 18.119,
+     "cpu_ms": 17.958,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:route",
+      "lens:15830846607438475631"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 17255138732744899088,
+     "join_probes": 15631,
+     "nodes_touched": 0,
+     "atoms_added": 196,
+     "oracles": 1
+    },
+    {
+     "id": "route.1",
+     "family": "routing",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 2,
+     "answers": [
+      "route_leg(g1,0,L1,riverside,central,\"06:30\",\"06:48\")",
+      "route_leg(g1,1,L1,central,airport,\"07:30\",\"08:05\")"
+     ],
+     "ms": 29.503,
+     "cpu_ms": 29.202,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:route",
+      "lens:15830846607438475631"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 17869759297740012537,
+     "join_probes": 15612,
+     "nodes_touched": 0,
+     "atoms_added": 5,
+     "oracles": 1
+    },
+    {
+     "id": "route.2",
+     "family": "routing",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "route_leg(g1,0,L1,central,airport,\"07:30\",\"08:05\")"
+     ],
+     "ms": 13.877,
+     "cpu_ms": 13.785,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:route",
+      "lens:15830846607438475631"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 10906422242006693110,
+     "join_probes": 15604,
+     "nodes_touched": 0,
+     "atoms_added": 4,
+     "oracles": 1
+    },
+    {
+     "id": "route.3",
+     "family": "routing",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "route_leg(g1,0,L3,riverside,harbour,\"07:10\",\"07:35\")"
+     ],
+     "ms": 10.922,
+     "cpu_ms": 10.864,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:route",
+      "lens:15830846607438475631"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 14467674327423486040,
+     "join_probes": 15604,
+     "nodes_touched": 0,
+     "atoms_added": 4,
+     "oracles": 1
+    },
+    {
+     "id": "oncall.0",
+     "family": "org",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "qualified_oncall(payments,\"2026-12-28\",alice)"
+     ],
+     "ms": 6.761,
+     "cpu_ms": 6.72,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 4,
+     "fingerprint": 14467674327423486040,
+     "join_probes": 10703,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "oncall.1",
+     "family": "org",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "qualified_oncall(payments,\"2026-12-29\",alice)"
+     ],
+     "ms": 10.086,
+     "cpu_ms": 10.003,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 4,
+     "fingerprint": 14467674327423486040,
+     "join_probes": 10703,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "oncall.2",
+     "family": "org",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "qualified_oncall(payments,\"2026-12-30\",alice)"
+     ],
+     "ms": 10.519,
+     "cpu_ms": 10.432,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 4,
+     "fingerprint": 14467674327423486040,
+     "join_probes": 10703,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "oncall.3",
+     "family": "org",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "qualified_oncall(payments,\"2026-12-31\",alice)"
+     ],
+     "ms": 7.89,
+     "cpu_ms": 7.838,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 4,
+     "fingerprint": 14467674327423486040,
+     "join_probes": 10703,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "org.0",
+     "family": "org",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "org_count(payments,10)"
+     ],
+     "ms": 15.196,
+     "cpu_ms": 15.098,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:org_stats",
+      "lens:12772454832730058691"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 17448436669772045033,
+     "join_probes": 42956,
+     "nodes_touched": 0,
+     "atoms_added": 6,
+     "oracles": 1
+    },
+    {
+     "id": "org.1",
+     "family": "org",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "org_count(infra,6)"
+     ],
+     "ms": 22.727,
+     "cpu_ms": 22.539,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:org_stats",
+      "lens:12772454832730058691"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 6094191069184098527,
+     "join_probes": 42956,
+     "nodes_touched": 0,
+     "atoms_added": 6,
+     "oracles": 1
+    },
+    {
+     "id": "org.2",
+     "family": "org",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "org_count(design,3)"
+     ],
+     "ms": 21.825,
+     "cpu_ms": 21.641,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:org_stats",
+      "lens:12772454832730058691"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 196024968675542280,
+     "join_probes": 42956,
+     "nodes_touched": 0,
+     "atoms_added": 6,
+     "oracles": 1
+    },
+    {
+     "id": "org.3",
+     "family": "org",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "org_count(data,5)"
+     ],
+     "ms": 14.991,
+     "cpu_ms": 14.891,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:org_stats",
+      "lens:12772454832730058691"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 10889968013250327179,
+     "join_probes": 42956,
+     "nodes_touched": 0,
+     "atoms_added": 6,
+     "oracles": 1
+    },
+    {
+     "id": "streak.0",
+     "family": "logistics",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "streak(alice,walk,2)"
+     ],
+     "ms": 9.854,
+     "cpu_ms": 9.78,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:habit_streak",
+      "lens:17515439407776199852"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 6618769514665032419,
+     "join_probes": 42802,
+     "nodes_touched": 0,
+     "atoms_added": 32,
+     "oracles": 1
+    },
+    {
+     "id": "streak.1",
+     "family": "logistics",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "streak(bob,walk,3)"
+     ],
+     "ms": 7.942,
+     "cpu_ms": 7.871,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:habit_streak",
+      "lens:17515439407776199852"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 15394457136381502761,
+     "join_probes": 32104,
+     "nodes_touched": 0,
+     "atoms_added": 4,
+     "oracles": 1
+    },
+    {
+     "id": "streak.2",
+     "family": "logistics",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "streak(chen,walk,6)"
+     ],
+     "ms": 11.488,
+     "cpu_ms": 11.387,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:habit_streak",
+      "lens:17515439407776199852"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 6390563772051712870,
+     "join_probes": 32104,
+     "nodes_touched": 0,
+     "atoms_added": 4,
+     "oracles": 1
+    },
+    {
+     "id": "remind.0",
+     "family": "logistics",
+     "compositional": false,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 3,
+     "answers": [
+      "reminder(vitamin_d,\"08:00\")",
+      "reminder(iron,\"09:00\")",
+      "reminder(antacid,\"20:00\")"
+     ],
+     "ms": 7.214,
+     "cpu_ms": 7.128,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 4,
+     "fingerprint": 6390563772051712870,
+     "join_probes": 8008,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "q.0",
+     "family": "query",
+     "compositional": false,
+     "passed": true,
+     "why": "query allowed empty",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 0.097,
+     "cpu_ms": 0.097,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 0,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "meta.0",
+     "family": "meta",
+     "compositional": false,
+     "passed": true,
+     "why": "chat ok",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 0.826,
+     "cpu_ms": 0.821,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 0,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "up.0",
+     "family": "update",
+     "compositional": false,
+     "passed": true,
+     "why": "chat ok",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 1.686,
+     "cpu_ms": 1.67,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 0,
+     "fingerprint": 0,
+     "join_probes": 10020,
+     "nodes_touched": 0,
+     "atoms_added": 1,
+     "oracles": 0
+    },
+    {
+     "id": "s.cal.0",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "optimal_slot(req1,\"2026-12-28\",\"10:00\",\"10:45\")"
+     ],
+     "ms": 8.722,
+     "cpu_ms": 8.65,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 15568397966395931343,
+     "join_probes": 29123,
+     "nodes_touched": 0,
+     "atoms_added": 4,
+     "oracles": 1
+    },
+    {
+     "id": "s.cal.1",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "optimal_slot(req1,\"2026-12-28\",\"09:00\",\"10:00\")"
+     ],
+     "ms": 8.922,
+     "cpu_ms": 8.855,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 2234429598050877371,
+     "join_probes": 36144,
+     "nodes_touched": 0,
+     "atoms_added": 4,
+     "oracles": 1
+    },
+    {
+     "id": "s.cal.2",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "optimal_slot(req1,\"2026-12-29\",\"10:30\",\"11:00\")"
+     ],
+     "ms": 10.556,
+     "cpu_ms": 10.456,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 3546052953612219775,
+     "join_probes": 36144,
+     "nodes_touched": 0,
+     "atoms_added": 4,
+     "oracles": 1
+    },
+    {
+     "id": "s.cal.3",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "optimal_slot(req1,\"2026-12-28\",\"09:30\",\"11:00\")"
+     ],
+     "ms": 10.404,
+     "cpu_ms": 10.31,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 5681175209099520887,
+     "join_probes": 36144,
+     "nodes_touched": 0,
+     "atoms_added": 4,
+     "oracles": 1
+    },
+    {
+     "id": "s.cal.4",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "optimal_slot(req1,\"2026-12-28\",\"12:00\",\"14:00\")"
+     ],
+     "ms": 9.324,
+     "cpu_ms": 9.258,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 11682455935653646131,
+     "join_probes": 36144,
+     "nodes_touched": 0,
+     "atoms_added": 4,
+     "oracles": 1
+    },
+    {
+     "id": "s.bill.0",
+     "family": "finance",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 3,
+     "answers": [
+      "settlement(b1,chen,160)",
+      "settlement(b1,alice,160)",
+      "settlement(b1,bob,160)"
+     ],
+     "ms": 12.682,
+     "cpu_ms": 12.587,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:split_bill",
+      "lens:2754397530158374893"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 12034940405010912860,
+     "join_probes": 30158,
+     "nodes_touched": 0,
+     "atoms_added": 6,
+     "oracles": 1
+    },
+    {
+     "id": "s.bill.1",
+     "family": "finance",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 2,
+     "answers": [
+      "settlement(b1,alice,125/2)",
+      "settlement(b1,bob,125/2)"
+     ],
+     "ms": 13.956,
+     "cpu_ms": 13.853,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:split_bill",
+      "lens:2754397530158374893"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 9302434219615143918,
+     "join_probes": 28138,
+     "nodes_touched": 0,
+     "atoms_added": 5,
+     "oracles": 1
+    },
+    {
+     "id": "s.bill.2",
+     "family": "finance",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 3,
+     "answers": [
+      "settlement(b1,chen,1000/3)",
+      "settlement(b1,frank,1000/3)",
+      "settlement(b1,dana,1000/3)"
+     ],
+     "ms": 14.179,
+     "cpu_ms": 14.086,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:split_bill",
+      "lens:2754397530158374893"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 16141805431273181112,
+     "join_probes": 28152,
+     "nodes_touched": 0,
+     "atoms_added": 6,
+     "oracles": 1
+    },
+    {
+     "id": "s.bill.3",
+     "family": "finance",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 2,
+     "answers": [
+      "settlement(b1,frank,77/2)",
+      "settlement(b1,erin,77/2)"
+     ],
+     "ms": 14.142,
+     "cpu_ms": 14.049,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:split_bill",
+      "lens:2754397530158374893"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 14519859311040320998,
+     "join_probes": 28138,
+     "nodes_touched": 0,
+     "atoms_added": 5,
+     "oracles": 1
+    }
+   ]
+  },
+  {
+   "system": "strata-cold",
+   "cold_start_ms": 0.01,
+   "total_wall_ms": 7934.28,
+   "total_cpu_ms": 3163.02,
+   "peak_rss_kb": 24236,
+   "accuracy": 100.0,
+   "n_pass": 57,
+   "n_tasks": 57,
+   "compositional_accuracy": 100.0,
+   "n_compositional": 49,
+   "integrity_rate": 100.0,
+   "latency": {
+    "mean": 129.544,
+    "p50": 128.69,
+    "p95": 169.951,
+    "max": 240.428,
+    "min": 60.551
+   },
+   "cpu": {
+    "mean": 45.928,
+    "p50": 43.685,
+    "p95": 57.262,
+    "max": 104.818,
+    "min": 31.21
+   },
+   "peak_alloc_kb": {
+    "mean": 2065.333,
+    "p50": 2125.0,
+    "p95": 2128,
+    "max": 2128,
+    "min": 1594
+   },
+   "join_probes_total": 10799,
+   "join_probes_per_task": 189.5,
+   "nodes_touched_total": 21138,
+   "oracles_total": 53,
+   "avg_plan_steps": 1.79,
+   "avg_activated_modules": 3.86,
+   "out_of_scope": [
+    {
+     "prompt": "please write a poem about the sea",
+     "ok": false,
+     "transparent": true,
+     "failure_kind": "no template matched",
+     "suggestions": 1
+    },
+    {
+     "prompt": "what is the meaning of life",
+     "ok": false,
+     "transparent": true,
+     "failure_kind": "no template matched",
+     "suggestions": 1
+    },
+    {
+     "prompt": "book me a flight to Paris tomorrow",
+     "ok": false,
+     "transparent": true,
+     "failure_kind": "no template matched",
+     "suggestions": 1
+    },
+    {
+     "prompt": "translate this paragraph into French",
+     "ok": false,
+     "transparent": true,
+     "failure_kind": "no template matched",
+     "suggestions": 1
+    },
+    {
+     "prompt": "predict the stock market next week",
+     "ok": false,
+     "transparent": true,
+     "failure_kind": "no template matched",
+     "suggestions": 1
+    },
+    {
+     "prompt": "summarise the attached PDF",
+     "ok": false,
+     "transparent": true,
+     "failure_kind": "no template matched",
+     "suggestions": 1
+    },
+    {
+     "prompt": "give me medical advice for a headache",
+     "ok": false,
+     "transparent": true,
+     "failure_kind": "no template matched",
+     "suggestions": 3
+    },
+    {
+     "prompt": "find a 45 minute slot for alice, bob and chen between 2099-01-01 and 2099-01-02",
+     "ok": false,
+     "transparent": false,
+     "failure_kind": null,
+     "suggestions": 0
+    }
+   ],
+   "transparent_failure_rate": 87.5,
+   "rows": [
+    {
+     "id": "cal.0",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "optimal_slot(req1,\"2026-12-28\",\"10:00\",\"10:45\")"
+     ],
+     "ms": 111.081,
+     "cpu_ms": 38.861,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 15140693981080358288,
+     "join_probes": 26,
+     "nodes_touched": 186,
+     "atoms_added": 93,
+     "oracles": 1
+    },
+    {
+     "id": "cal.1",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "optimal_slot(req1,\"2026-12-28\",\"09:00\",\"10:00\")"
+     ],
+     "ms": 111.794,
+     "cpu_ms": 39.966,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 6328971549840288947,
+     "join_probes": 26,
+     "nodes_touched": 186,
+     "atoms_added": 93,
+     "oracles": 1
+    },
+    {
+     "id": "cal.2",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "optimal_slot(req1,\"2026-12-29\",\"10:30\",\"11:00\")"
+     ],
+     "ms": 96.44,
+     "cpu_ms": 31.21,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 8488353663084252885,
+     "join_probes": 26,
+     "nodes_touched": 186,
+     "atoms_added": 93,
+     "oracles": 1
+    },
+    {
+     "id": "cal.3",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "optimal_slot(req1,\"2026-12-28\",\"09:30\",\"11:00\")"
+     ],
+     "ms": 101.992,
+     "cpu_ms": 36.872,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 1695063487148516941,
+     "join_probes": 26,
+     "nodes_touched": 186,
+     "atoms_added": 93,
+     "oracles": 1
+    },
+    {
+     "id": "cal.4",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "optimal_slot(req1,\"2026-12-28\",\"12:00\",\"14:00\")"
+     ],
+     "ms": 89.311,
+     "cpu_ms": 39.14,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 2894834566673552565,
+     "join_probes": 26,
+     "nodes_touched": 186,
+     "atoms_added": 93,
+     "oracles": 1
+    },
+    {
+     "id": "meet.0",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "slot_detail(req1,\"2026-12-28\",\"10:00\",\"10:45\")"
+     ],
+     "ms": 152.49,
+     "cpu_ms": 54.982,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994",
+      "lens:11775597629393053682"
+     ],
+     "receipts": 3,
+     "activated": 5,
+     "fingerprint": 1560658029720712715,
+     "join_probes": 474,
+     "nodes_touched": 606,
+     "atoms_added": 303,
+     "oracles": 1
+    },
+    {
+     "id": "meet.1",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "slot_detail(req1,\"2026-12-28\",\"09:30\",\"10:30\")"
+     ],
+     "ms": 127.53,
+     "cpu_ms": 51.798,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994",
+      "lens:11775597629393053682"
+     ],
+     "receipts": 3,
+     "activated": 5,
+     "fingerprint": 7910711013654142368,
+     "join_probes": 474,
+     "nodes_touched": 606,
+     "atoms_added": 303,
+     "oracles": 1
+    },
+    {
+     "id": "meet.2",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "slot_detail(req1,\"2026-12-28\",\"10:00\",\"10:30\")"
+     ],
+     "ms": 145.7,
+     "cpu_ms": 52.096,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994",
+      "lens:11775597629393053682"
+     ],
+     "receipts": 3,
+     "activated": 5,
+     "fingerprint": 14312966025232892668,
+     "join_probes": 468,
+     "nodes_touched": 598,
+     "atoms_added": 299,
+     "oracles": 1
+    },
+    {
+     "id": "meet.3",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "slot_detail(req1,\"2026-12-28\",\"09:00\",\"10:30\")"
+     ],
+     "ms": 142.047,
+     "cpu_ms": 50.585,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994",
+      "lens:11775597629393053682"
+     ],
+     "receipts": 3,
+     "activated": 5,
+     "fingerprint": 1334565295576963866,
+     "join_probes": 462,
+     "nodes_touched": 590,
+     "atoms_added": 295,
+     "oracles": 1
+    },
+    {
+     "id": "bill.0",
+     "family": "finance",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 3,
+     "answers": [
+      "settlement(b1,chen,160)",
+      "settlement(b1,alice,160)",
+      "settlement(b1,bob,160)"
+     ],
+     "ms": 139.013,
+     "cpu_ms": 48.132,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:split_bill",
+      "lens:2754397530158374893"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 583514696541481376,
+     "join_probes": 244,
+     "nodes_touched": 606,
+     "atoms_added": 303,
+     "oracles": 1
+    },
+    {
+     "id": "bill.1",
+     "family": "finance",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 2,
+     "answers": [
+      "settlement(b1,alice,125/2)",
+      "settlement(b1,bob,125/2)"
+     ],
+     "ms": 168.29,
+     "cpu_ms": 47.211,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:split_bill",
+      "lens:2754397530158374893"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 10671204730240764302,
+     "join_probes": 244,
+     "nodes_touched": 604,
+     "atoms_added": 302,
+     "oracles": 1
+    },
+    {
+     "id": "bill.2",
+     "family": "finance",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 3,
+     "answers": [
+      "settlement(b1,chen,1000/3)",
+      "settlement(b1,frank,1000/3)",
+      "settlement(b1,dana,1000/3)"
+     ],
+     "ms": 129.875,
+     "cpu_ms": 49.57,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:split_bill",
+      "lens:2754397530158374893"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 1150727734813328180,
+     "join_probes": 244,
+     "nodes_touched": 606,
+     "atoms_added": 303,
+     "oracles": 1
+    },
+    {
+     "id": "bill.3",
+     "family": "finance",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 2,
+     "answers": [
+      "settlement(b1,frank,77/2)",
+      "settlement(b1,erin,77/2)"
+     ],
+     "ms": 142.78,
+     "cpu_ms": 54.263,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:split_bill",
+      "lens:2754397530158374893"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 238544563749357682,
+     "join_probes": 244,
+     "nodes_touched": 604,
+     "atoms_added": 302,
+     "oracles": 1
+    },
+    {
+     "id": "stats.0",
+     "family": "finance",
+     "compositional": false,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 6,
+     "answers": [
+      "category_total(groceries,6785)",
+      "category_total(transport,4340)",
+      "category_total(entertainment,3335)",
+      "category_total(utilities,5402)",
+      "category_total(rent,2892)",
+      "category_total(food,6405)"
+     ],
+     "ms": 127.592,
+     "cpu_ms": 49.685,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:ledger_stats"
+     ],
+     "receipts": 1,
+     "activated": 4,
+     "fingerprint": 4667451587203169941,
+     "join_probes": 253,
+     "nodes_touched": 622,
+     "atoms_added": 311,
+     "oracles": 1
+    },
+    {
+     "id": "stats.1",
+     "family": "finance",
+     "compositional": false,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 6,
+     "answers": [
+      "category_total(utilities,3986)",
+      "category_total(rent,1434)",
+      "category_total(transport,1590)",
+      "category_total(entertainment,2519)",
+      "category_total(food,2995)",
+      "category_total(groceries,5340)"
+     ],
+     "ms": 151.115,
+     "cpu_ms": 55.723,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:ledger_stats"
+     ],
+     "receipts": 1,
+     "activated": 4,
+     "fingerprint": 4753667295448799749,
+     "join_probes": 253,
+     "nodes_touched": 622,
+     "atoms_added": 311,
+     "oracles": 1
+    },
+    {
+     "id": "stats.2",
+     "family": "finance",
+     "compositional": false,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 6,
+     "answers": [
+      "category_total(utilities,3504)",
+      "category_total(groceries,3969)",
+      "category_total(rent,2010)",
+      "category_total(food,3583)",
+      "category_total(transport,2750)",
+      "category_total(entertainment,834)"
+     ],
+     "ms": 162.08,
+     "cpu_ms": 46.876,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:ledger_stats"
+     ],
+     "receipts": 1,
+     "activated": 4,
+     "fingerprint": 476231563315479869,
+     "join_probes": 253,
+     "nodes_touched": 622,
+     "atoms_added": 311,
+     "oracles": 1
+    },
+    {
+     "id": "stats.3",
+     "family": "finance",
+     "compositional": false,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 6,
+     "answers": [
+      "category_total(groceries,6785)",
+      "category_total(transport,4340)",
+      "category_total(entertainment,3335)",
+      "category_total(utilities,5402)",
+      "category_total(rent,2892)",
+      "category_total(food,6405)"
+     ],
+     "ms": 130.864,
+     "cpu_ms": 54.138,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:ledger_stats"
+     ],
+     "receipts": 1,
+     "activated": 4,
+     "fingerprint": 13710662975003746130,
+     "join_probes": 253,
+     "nodes_touched": 622,
+     "atoms_added": 311,
+     "oracles": 1
+    },
+    {
+     "id": "exp.0",
+     "family": "finance",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "expense_report(b1,alice,2354)"
+     ],
+     "ms": 145.883,
+     "cpu_ms": 56.156,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:split_bill",
+      "oracle:ledger_stats",
+      "lens:15685873992106865777"
+     ],
+     "receipts": 3,
+     "activated": 4,
+     "fingerprint": 14183814995513334594,
+     "join_probes": 257,
+     "nodes_touched": 644,
+     "atoms_added": 322,
+     "oracles": 2
+    },
+    {
+     "id": "exp.1",
+     "family": "finance",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "expense_report(b1,dana,2160)"
+     ],
+     "ms": 169.951,
+     "cpu_ms": 57.262,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:split_bill",
+      "oracle:ledger_stats",
+      "lens:15685873992106865777"
+     ],
+     "receipts": 3,
+     "activated": 4,
+     "fingerprint": 15691002222962847667,
+     "join_probes": 257,
+     "nodes_touched": 644,
+     "atoms_added": 322,
+     "oracles": 2
+    },
+    {
+     "id": "exp.2",
+     "family": "finance",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "expense_report(b1,bob,955)"
+     ],
+     "ms": 169.859,
+     "cpu_ms": 52.573,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:split_bill",
+      "oracle:ledger_stats",
+      "lens:15685873992106865777"
+     ],
+     "receipts": 3,
+     "activated": 4,
+     "fingerprint": 1671969808629263339,
+     "join_probes": 257,
+     "nodes_touched": 646,
+     "atoms_added": 323,
+     "oracles": 2
+    },
+    {
+     "id": "exp.3",
+     "family": "finance",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "expense_report(b1,frank,6671)"
+     ],
+     "ms": 129.254,
+     "cpu_ms": 50.94,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:split_bill",
+      "oracle:ledger_stats",
+      "lens:15685873992106865777"
+     ],
+     "receipts": 3,
+     "activated": 4,
+     "fingerprint": 16643618213733445197,
+     "join_probes": 257,
+     "nodes_touched": 644,
+     "atoms_added": 322,
+     "oracles": 2
+    },
+    {
+     "id": "meal.0",
+     "family": "meal",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 3,
+     "answers": [
+      "chosen(g1,yogurt_bowl)",
+      "chosen(g1,spinach_omelette)",
+      "chosen(g1,tomato_soup)"
+     ],
+     "ms": 240.428,
+     "cpu_ms": 91.145,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:meal_plan",
+      "lens:4380836268651449388"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 14151663514765599057,
+     "join_probes": 260,
+     "nodes_touched": 346,
+     "atoms_added": 173,
+     "oracles": 1
+    },
+    {
+     "id": "meal.1",
+     "family": "meal",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 2,
+     "answers": [
+      "chosen(g1,spinach_omelette)",
+      "chosen(g1,tomato_soup)"
+     ],
+     "ms": 154.386,
+     "cpu_ms": 46.833,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:meal_plan",
+      "lens:4380836268651449388"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 7450397677384795132,
+     "join_probes": 260,
+     "nodes_touched": 344,
+     "atoms_added": 172,
+     "oracles": 1
+    },
+    {
+     "id": "meal.2",
+     "family": "meal",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 3,
+     "answers": [
+      "chosen(g1,yogurt_bowl)",
+      "chosen(g1,spinach_omelette)",
+      "chosen(g1,tomato_soup)"
+     ],
+     "ms": 175.986,
+     "cpu_ms": 104.818,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:meal_plan",
+      "lens:4380836268651449388"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 13039065167275156767,
+     "join_probes": 260,
+     "nodes_touched": 346,
+     "atoms_added": 173,
+     "oracles": 1
+    },
+    {
+     "id": "meal.3",
+     "family": "meal",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 2,
+     "answers": [
+      "chosen(g1,yogurt_bowl)",
+      "chosen(g1,tomato_soup)"
+     ],
+     "ms": 113.968,
+     "cpu_ms": 48.221,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:meal_plan",
+      "lens:4380836268651449388"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 13143214539084739070,
+     "join_probes": 260,
+     "nodes_touched": 344,
+     "atoms_added": 172,
+     "oracles": 1
+    },
+    {
+     "id": "basket.0",
+     "family": "purchase",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 3,
+     "answers": [
+      "basket_line(g1,milk,bulkhouse_milk,5)",
+      "basket_line(g1,bread,citymarket_bread,9)",
+      "basket_line(g1,eggs,bulkhouse_eggs,6)"
+     ],
+     "ms": 115.749,
+     "cpu_ms": 35.801,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:basket",
+      "lens:12137703908748789107"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 9547444227294470737,
+     "join_probes": 46,
+     "nodes_touched": 122,
+     "atoms_added": 61,
+     "oracles": 1
+    },
+    {
+     "id": "basket.1",
+     "family": "purchase",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 2,
+     "answers": [
+      "basket_line(g1,apples,corner_apples,3)",
+      "basket_line(g1,coffee,bulkhouse_coffee,3)"
+     ],
+     "ms": 90.193,
+     "cpu_ms": 34.426,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:basket",
+      "lens:12137703908748789107"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 6550418993213411489,
+     "join_probes": 45,
+     "nodes_touched": 118,
+     "atoms_added": 59,
+     "oracles": 1
+    },
+    {
+     "id": "basket.2",
+     "family": "purchase",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 3,
+     "answers": [
+      "basket_line(g1,olive_oil,citymarket_olive_oil,9)",
+      "basket_line(g1,tofu,citymarket_tofu,5)",
+      "basket_line(g1,pasta,corner_pasta,6)"
+     ],
+     "ms": 95.148,
+     "cpu_ms": 35.385,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:basket",
+      "lens:12137703908748789107"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 3961856020483983284,
+     "join_probes": 46,
+     "nodes_touched": 122,
+     "atoms_added": 61,
+     "oracles": 1
+    },
+    {
+     "id": "basket.3",
+     "family": "purchase",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 3,
+     "answers": [
+      "basket_line(g1,bananas,greenmart_bananas,12)",
+      "basket_line(g1,detergent,citymarket_detergent,10)",
+      "basket_line(g1,yogurt,greenmart_yogurt,10)"
+     ],
+     "ms": 136.143,
+     "cpu_ms": 41.148,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:basket",
+      "lens:12137703908748789107"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 17633617432104451320,
+     "join_probes": 46,
+     "nodes_touched": 122,
+     "atoms_added": 61,
+     "oracles": 1
+    },
+    {
+     "id": "route.0",
+     "family": "routing",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 2,
+     "answers": [
+      "route_leg(g1,0,L1,riverside,central,\"06:30\",\"06:48\")",
+      "route_leg(g1,1,L1,central,airport,\"07:30\",\"08:05\")"
+     ],
+     "ms": 122.429,
+     "cpu_ms": 40.314,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:route",
+      "lens:15830846607438475631"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 1436952686100618321,
+     "join_probes": 2,
+     "nodes_touched": 402,
+     "atoms_added": 201,
+     "oracles": 1
+    },
+    {
+     "id": "route.1",
+     "family": "routing",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 2,
+     "answers": [
+      "route_leg(g1,0,L1,riverside,central,\"06:30\",\"06:48\")",
+      "route_leg(g1,1,L1,central,airport,\"07:30\",\"08:05\")"
+     ],
+     "ms": 151.623,
+     "cpu_ms": 47.637,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:route",
+      "lens:15830846607438475631"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 1513811925010819742,
+     "join_probes": 2,
+     "nodes_touched": 402,
+     "atoms_added": 201,
+     "oracles": 1
+    },
+    {
+     "id": "route.2",
+     "family": "routing",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "route_leg(g1,0,L1,central,airport,\"07:30\",\"08:05\")"
+     ],
+     "ms": 128.69,
+     "cpu_ms": 41.818,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:route",
+      "lens:15830846607438475631"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 849056002978072085,
+     "join_probes": 2,
+     "nodes_touched": 400,
+     "atoms_added": 200,
+     "oracles": 1
+    },
+    {
+     "id": "route.3",
+     "family": "routing",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "route_leg(g1,0,L3,riverside,harbour,\"07:10\",\"07:35\")"
+     ],
+     "ms": 143.648,
+     "cpu_ms": 45.597,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:route",
+      "lens:15830846607438475631"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 3331703609279953888,
+     "join_probes": 2,
+     "nodes_touched": 400,
+     "atoms_added": 200,
+     "oracles": 1
+    },
+    {
+     "id": "oncall.0",
+     "family": "org",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "qualified_oncall(payments,\"2026-12-28\",alice)"
+     ],
+     "ms": 110.56,
+     "cpu_ms": 41.012,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 4,
+     "fingerprint": 2052780699313755364,
+     "join_probes": 420,
+     "nodes_touched": 396,
+     "atoms_added": 198,
+     "oracles": 0
+    },
+    {
+     "id": "oncall.1",
+     "family": "org",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "qualified_oncall(payments,\"2026-12-29\",alice)"
+     ],
+     "ms": 89.303,
+     "cpu_ms": 38.025,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 4,
+     "fingerprint": 2052780699313755364,
+     "join_probes": 420,
+     "nodes_touched": 396,
+     "atoms_added": 198,
+     "oracles": 0
+    },
+    {
+     "id": "oncall.2",
+     "family": "org",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "qualified_oncall(payments,\"2026-12-30\",alice)"
+     ],
+     "ms": 139.805,
+     "cpu_ms": 43.685,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 4,
+     "fingerprint": 2052780699313755364,
+     "join_probes": 420,
+     "nodes_touched": 396,
+     "atoms_added": 198,
+     "oracles": 0
+    },
+    {
+     "id": "oncall.3",
+     "family": "org",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "qualified_oncall(payments,\"2026-12-31\",alice)"
+     ],
+     "ms": 116.576,
+     "cpu_ms": 40.393,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 4,
+     "fingerprint": 2052780699313755364,
+     "join_probes": 420,
+     "nodes_touched": 396,
+     "atoms_added": 198,
+     "oracles": 0
+    },
+    {
+     "id": "org.0",
+     "family": "org",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "org_count(payments,10)"
+     ],
+     "ms": 152.074,
+     "cpu_ms": 43.922,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:org_stats",
+      "lens:12772454832730058691"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 5248558664010443629,
+     "join_probes": 422,
+     "nodes_touched": 408,
+     "atoms_added": 204,
+     "oracles": 1
+    },
+    {
+     "id": "org.1",
+     "family": "org",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "org_count(infra,6)"
+     ],
+     "ms": 127.018,
+     "cpu_ms": 44.16,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:org_stats",
+      "lens:12772454832730058691"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 13041458047800802533,
+     "join_probes": 422,
+     "nodes_touched": 408,
+     "atoms_added": 204,
+     "oracles": 1
+    },
+    {
+     "id": "org.2",
+     "family": "org",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "org_count(design,3)"
+     ],
+     "ms": 100.743,
+     "cpu_ms": 41.423,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:org_stats",
+      "lens:12772454832730058691"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 5094173682193729124,
+     "join_probes": 422,
+     "nodes_touched": 408,
+     "atoms_added": 204,
+     "oracles": 1
+    },
+    {
+     "id": "org.3",
+     "family": "org",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "org_count(data,5)"
+     ],
+     "ms": 60.551,
+     "cpu_ms": 40.294,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:org_stats",
+      "lens:12772454832730058691"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 16565713335732585473,
+     "join_probes": 422,
+     "nodes_touched": 408,
+     "atoms_added": 204,
+     "oracles": 1
+    },
+    {
+     "id": "streak.0",
+     "family": "logistics",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "streak(alice,walk,2)"
+     ],
+     "ms": 109.276,
+     "cpu_ms": 34.654,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:habit_streak",
+      "lens:17515439407776199852"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 16198230678829877498,
+     "join_probes": 18,
+     "nodes_touched": 74,
+     "atoms_added": 37,
+     "oracles": 1
+    },
+    {
+     "id": "streak.1",
+     "family": "logistics",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "streak(bob,walk,3)"
+     ],
+     "ms": 99.541,
+     "cpu_ms": 35.881,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:habit_streak",
+      "lens:17515439407776199852"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 12982233713967529574,
+     "join_probes": 18,
+     "nodes_touched": 74,
+     "atoms_added": 37,
+     "oracles": 1
+    },
+    {
+     "id": "streak.2",
+     "family": "logistics",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "streak(chen,walk,6)"
+     ],
+     "ms": 134.091,
+     "cpu_ms": 37.848,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:habit_streak",
+      "lens:17515439407776199852"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 14134486897504487087,
+     "join_probes": 18,
+     "nodes_touched": 74,
+     "atoms_added": 37,
+     "oracles": 1
+    },
+    {
+     "id": "remind.0",
+     "family": "logistics",
+     "compositional": false,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 3,
+     "answers": [
+      "reminder(vitamin_d,\"08:00\")",
+      "reminder(iron,\"09:00\")",
+      "reminder(antacid,\"20:00\")"
+     ],
+     "ms": 120.123,
+     "cpu_ms": 36.661,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 4,
+     "fingerprint": 16265200339284350956,
+     "join_probes": 16,
+     "nodes_touched": 66,
+     "atoms_added": 33,
+     "oracles": 0
+    },
+    {
+     "id": "q.0",
+     "family": "query",
+     "compositional": false,
+     "passed": true,
+     "why": "query allowed empty",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 150.317,
+     "cpu_ms": 32.753,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 0,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "meta.0",
+     "family": "meta",
+     "compositional": false,
+     "passed": true,
+     "why": "chat ok",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 123.139,
+     "cpu_ms": 37.233,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 0,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "up.0",
+     "family": "update",
+     "compositional": false,
+     "passed": true,
+     "why": "chat ok",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 153.554,
+     "cpu_ms": 39.305,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 0,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "s.cal.0",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "optimal_slot(req1,\"2026-12-28\",\"10:00\",\"10:45\")"
+     ],
+     "ms": 118.287,
+     "cpu_ms": 42.497,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 15140693981080358288,
+     "join_probes": 26,
+     "nodes_touched": 186,
+     "atoms_added": 93,
+     "oracles": 1
+    },
+    {
+     "id": "s.cal.1",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "optimal_slot(req1,\"2026-12-28\",\"09:00\",\"10:00\")"
+     ],
+     "ms": 137.089,
+     "cpu_ms": 43.242,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 6328971549840288947,
+     "join_probes": 26,
+     "nodes_touched": 186,
+     "atoms_added": 93,
+     "oracles": 1
+    },
+    {
+     "id": "s.cal.2",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "optimal_slot(req1,\"2026-12-29\",\"10:30\",\"11:00\")"
+     ],
+     "ms": 122.137,
+     "cpu_ms": 41.278,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 8488353663084252885,
+     "join_probes": 26,
+     "nodes_touched": 186,
+     "atoms_added": 93,
+     "oracles": 1
+    },
+    {
+     "id": "s.cal.3",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "optimal_slot(req1,\"2026-12-28\",\"09:30\",\"11:00\")"
+     ],
+     "ms": 92.507,
+     "cpu_ms": 38.635,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 1695063487148516941,
+     "join_probes": 26,
+     "nodes_touched": 186,
+     "atoms_added": 93,
+     "oracles": 1
+    },
+    {
+     "id": "s.cal.4",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "optimal_slot(req1,\"2026-12-28\",\"12:00\",\"14:00\")"
+     ],
+     "ms": 104.485,
+     "cpu_ms": 34.485,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 2894834566673552565,
+     "join_probes": 26,
+     "nodes_touched": 186,
+     "atoms_added": 93,
+     "oracles": 1
+    },
+    {
+     "id": "s.bill.0",
+     "family": "finance",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 3,
+     "answers": [
+      "settlement(b1,chen,160)",
+      "settlement(b1,alice,160)",
+      "settlement(b1,bob,160)"
+     ],
+     "ms": 103.226,
+     "cpu_ms": 46.135,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:split_bill",
+      "lens:2754397530158374893"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 583514696541481376,
+     "join_probes": 244,
+     "nodes_touched": 606,
+     "atoms_added": 303,
+     "oracles": 1
+    },
+    {
+     "id": "s.bill.1",
+     "family": "finance",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 2,
+     "answers": [
+      "settlement(b1,alice,125/2)",
+      "settlement(b1,bob,125/2)"
+     ],
+     "ms": 83.127,
+     "cpu_ms": 47.278,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:split_bill",
+      "lens:2754397530158374893"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 10671204730240764302,
+     "join_probes": 244,
+     "nodes_touched": 604,
+     "atoms_added": 302,
+     "oracles": 1
+    },
+    {
+     "id": "s.bill.2",
+     "family": "finance",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 3,
+     "answers": [
+      "settlement(b1,chen,1000/3)",
+      "settlement(b1,frank,1000/3)",
+      "settlement(b1,dana,1000/3)"
+     ],
+     "ms": 161.562,
+     "cpu_ms": 49.3,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:split_bill",
+      "lens:2754397530158374893"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 1150727734813328180,
+     "join_probes": 244,
+     "nodes_touched": 606,
+     "atoms_added": 303,
+     "oracles": 1
+    },
+    {
+     "id": "s.bill.3",
+     "family": "finance",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 2,
+     "answers": [
+      "settlement(b1,frank,77/2)",
+      "settlement(b1,erin,77/2)"
+     ],
+     "ms": 161.602,
+     "cpu_ms": 56.605,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:split_bill",
+      "lens:2754397530158374893"
+     ],
+     "receipts": 2,
+     "activated": 4,
+     "fingerprint": 238544563749357682,
+     "join_probes": 244,
+     "nodes_touched": 604,
+     "atoms_added": 302,
+     "oracles": 1
+    }
+   ]
+  },
+  {
+   "system": "strata-unscoped",
+   "cold_start_ms": 828.47,
+   "total_wall_ms": 3289.91,
+   "total_cpu_ms": 2768.65,
+   "peak_rss_kb": 40236,
+   "accuracy": 100.0,
+   "n_pass": 57,
+   "n_tasks": 57,
+   "compositional_accuracy": 100.0,
+   "n_compositional": 49,
+   "integrity_rate": 100.0,
+   "latency": {
+    "mean": 21.49,
+    "p50": 19.498,
+    "p95": 30.941,
+    "max": 71.308,
+    "min": 0.116
+   },
+   "cpu": {
+    "mean": 21.326,
+    "p50": 19.392,
+    "p95": 30.593,
+    "max": 70.762,
+    "min": 0.115
+   },
+   "peak_alloc_kb": {
+    "mean": 796.333,
+    "p50": 800.0,
+    "p95": 922,
+    "max": 922,
+    "min": 587
+   },
+   "join_probes_total": 361,
+   "join_probes_per_task": 6.3,
+   "nodes_touched_total": 857,
+   "oracles_total": 53,
+   "avg_plan_steps": 1.79,
+   "avg_activated_modules": 23.68,
+   "out_of_scope": [
+    {
+     "prompt": "please write a poem about the sea",
+     "ok": false,
+     "transparent": true,
+     "failure_kind": "no template matched",
+     "suggestions": 1
+    },
+    {
+     "prompt": "what is the meaning of life",
+     "ok": false,
+     "transparent": true,
+     "failure_kind": "no template matched",
+     "suggestions": 1
+    },
+    {
+     "prompt": "book me a flight to Paris tomorrow",
+     "ok": false,
+     "transparent": true,
+     "failure_kind": "no template matched",
+     "suggestions": 1
+    },
+    {
+     "prompt": "translate this paragraph into French",
+     "ok": false,
+     "transparent": true,
+     "failure_kind": "no template matched",
+     "suggestions": 1
+    },
+    {
+     "prompt": "predict the stock market next week",
+     "ok": false,
+     "transparent": true,
+     "failure_kind": "no template matched",
+     "suggestions": 1
+    },
+    {
+     "prompt": "summarise the attached PDF",
+     "ok": false,
+     "transparent": true,
+     "failure_kind": "no template matched",
+     "suggestions": 1
+    },
+    {
+     "prompt": "give me medical advice for a headache",
+     "ok": false,
+     "transparent": true,
+     "failure_kind": "no template matched",
+     "suggestions": 3
+    },
+    {
+     "prompt": "find a 45 minute slot for alice, bob and chen between 2099-01-01 and 2099-01-02",
+     "ok": false,
+     "transparent": false,
+     "failure_kind": null,
+     "suggestions": 0
+    }
+   ],
+   "transparent_failure_rate": 87.5,
+   "rows": [
+    {
+     "id": "cal.0",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "optimal_slot(req1,\"2026-12-28\",\"10:00\",\"10:45\")"
+     ],
+     "ms": 19.71,
+     "cpu_ms": 19.472,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994"
+     ],
+     "receipts": 2,
+     "activated": 25,
+     "fingerprint": 10852240203045149430,
+     "join_probes": 4,
+     "nodes_touched": 8,
+     "atoms_added": 4,
+     "oracles": 1
+    },
+    {
+     "id": "cal.1",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "optimal_slot(req1,\"2026-12-28\",\"09:00\",\"10:00\")"
+     ],
+     "ms": 17.048,
+     "cpu_ms": 16.852,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994"
+     ],
+     "receipts": 2,
+     "activated": 25,
+     "fingerprint": 13684363249580895235,
+     "join_probes": 4,
+     "nodes_touched": 8,
+     "atoms_added": 4,
+     "oracles": 1
+    },
+    {
+     "id": "cal.2",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "optimal_slot(req1,\"2026-12-29\",\"10:30\",\"11:00\")"
+     ],
+     "ms": 16.066,
+     "cpu_ms": 15.967,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994"
+     ],
+     "receipts": 2,
+     "activated": 25,
+     "fingerprint": 3562068968839378279,
+     "join_probes": 4,
+     "nodes_touched": 8,
+     "atoms_added": 4,
+     "oracles": 1
+    },
+    {
+     "id": "cal.3",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "optimal_slot(req1,\"2026-12-28\",\"09:30\",\"11:00\")"
+     ],
+     "ms": 15.284,
+     "cpu_ms": 15.187,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994"
+     ],
+     "receipts": 2,
+     "activated": 25,
+     "fingerprint": 2894784858581710689,
+     "join_probes": 4,
+     "nodes_touched": 8,
+     "atoms_added": 4,
+     "oracles": 1
+    },
+    {
+     "id": "cal.4",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "optimal_slot(req1,\"2026-12-28\",\"12:00\",\"14:00\")"
+     ],
+     "ms": 15.84,
+     "cpu_ms": 15.757,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994"
+     ],
+     "receipts": 2,
+     "activated": 25,
+     "fingerprint": 11380960537184291388,
+     "join_probes": 4,
+     "nodes_touched": 8,
+     "atoms_added": 4,
+     "oracles": 1
+    },
+    {
+     "id": "meet.0",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "slot_detail(req1,\"2026-12-28\",\"10:00\",\"10:45\")"
+     ],
+     "ms": 21.35,
+     "cpu_ms": 21.213,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994",
+      "lens:11775597629393053682"
+     ],
+     "receipts": 3,
+     "activated": 25,
+     "fingerprint": 2868513274048800195,
+     "join_probes": 32,
+     "nodes_touched": 42,
+     "atoms_added": 21,
+     "oracles": 1
+    },
+    {
+     "id": "meet.1",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "slot_detail(req1,\"2026-12-28\",\"09:30\",\"10:30\")"
+     ],
+     "ms": 30.715,
+     "cpu_ms": 30.475,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994",
+      "lens:11775597629393053682"
+     ],
+     "receipts": 3,
+     "activated": 25,
+     "fingerprint": 5039007097485083200,
+     "join_probes": 32,
+     "nodes_touched": 42,
+     "atoms_added": 21,
+     "oracles": 1
+    },
+    {
+     "id": "meet.2",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "slot_detail(req1,\"2026-12-28\",\"10:00\",\"10:30\")"
+     ],
+     "ms": 22.913,
+     "cpu_ms": 22.675,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994",
+      "lens:11775597629393053682"
+     ],
+     "receipts": 3,
+     "activated": 25,
+     "fingerprint": 17542481319365193922,
+     "join_probes": 26,
+     "nodes_touched": 34,
+     "atoms_added": 17,
+     "oracles": 1
+    },
+    {
+     "id": "meet.3",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "slot_detail(req1,\"2026-12-28\",\"09:00\",\"10:30\")"
+     ],
+     "ms": 27.469,
+     "cpu_ms": 27.193,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994",
+      "lens:11775597629393053682"
+     ],
+     "receipts": 3,
+     "activated": 25,
+     "fingerprint": 9383602963869792772,
+     "join_probes": 20,
+     "nodes_touched": 26,
+     "atoms_added": 13,
+     "oracles": 1
+    },
+    {
+     "id": "bill.0",
+     "family": "finance",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 3,
+     "answers": [
+      "settlement(b1,chen,160)",
+      "settlement(b1,alice,160)",
+      "settlement(b1,bob,160)"
+     ],
+     "ms": 17.825,
+     "cpu_ms": 17.721,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:split_bill",
+      "lens:2754397530158374893"
+     ],
+     "receipts": 2,
+     "activated": 25,
+     "fingerprint": 16975786906903990356,
+     "join_probes": 4,
+     "nodes_touched": 12,
+     "atoms_added": 6,
+     "oracles": 1
+    },
+    {
+     "id": "bill.1",
+     "family": "finance",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 2,
+     "answers": [
+      "settlement(b1,alice,125/2)",
+      "settlement(b1,bob,125/2)"
+     ],
+     "ms": 21.715,
+     "cpu_ms": 21.547,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:split_bill",
+      "lens:2754397530158374893"
+     ],
+     "receipts": 2,
+     "activated": 25,
+     "fingerprint": 2907352610020556634,
+     "join_probes": 4,
+     "nodes_touched": 10,
+     "atoms_added": 5,
+     "oracles": 1
+    },
+    {
+     "id": "bill.2",
+     "family": "finance",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 3,
+     "answers": [
+      "settlement(b1,chen,1000/3)",
+      "settlement(b1,frank,1000/3)",
+      "settlement(b1,dana,1000/3)"
+     ],
+     "ms": 16.129,
+     "cpu_ms": 16.0,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:split_bill",
+      "lens:2754397530158374893"
+     ],
+     "receipts": 2,
+     "activated": 25,
+     "fingerprint": 17321798460454680975,
+     "join_probes": 4,
+     "nodes_touched": 12,
+     "atoms_added": 6,
+     "oracles": 1
+    },
+    {
+     "id": "bill.3",
+     "family": "finance",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 2,
+     "answers": [
+      "settlement(b1,frank,77/2)",
+      "settlement(b1,erin,77/2)"
+     ],
+     "ms": 23.457,
+     "cpu_ms": 23.281,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:split_bill",
+      "lens:2754397530158374893"
+     ],
+     "receipts": 2,
+     "activated": 25,
+     "fingerprint": 3900151323298796308,
+     "join_probes": 4,
+     "nodes_touched": 10,
+     "atoms_added": 5,
+     "oracles": 1
+    },
+    {
+     "id": "stats.0",
+     "family": "finance",
+     "compositional": false,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 6,
+     "answers": [
+      "category_total(groceries,6785)",
+      "category_total(transport,4340)",
+      "category_total(entertainment,3335)",
+      "category_total(utilities,5402)",
+      "category_total(rent,2892)",
+      "category_total(food,6405)"
+     ],
+     "ms": 19.498,
+     "cpu_ms": 19.392,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:ledger_stats"
+     ],
+     "receipts": 1,
+     "activated": 25,
+     "fingerprint": 17585640564797774192,
+     "join_probes": 13,
+     "nodes_touched": 28,
+     "atoms_added": 14,
+     "oracles": 1
+    },
+    {
+     "id": "stats.1",
+     "family": "finance",
+     "compositional": false,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 6,
+     "answers": [
+      "category_total(utilities,3986)",
+      "category_total(rent,1434)",
+      "category_total(transport,1590)",
+      "category_total(entertainment,2519)",
+      "category_total(food,2995)",
+      "category_total(groceries,5340)"
+     ],
+     "ms": 19.473,
+     "cpu_ms": 19.362,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:ledger_stats"
+     ],
+     "receipts": 1,
+     "activated": 25,
+     "fingerprint": 13669017392596124700,
+     "join_probes": 13,
+     "nodes_touched": 28,
+     "atoms_added": 14,
+     "oracles": 1
+    },
+    {
+     "id": "stats.2",
+     "family": "finance",
+     "compositional": false,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 6,
+     "answers": [
+      "category_total(utilities,3504)",
+      "category_total(groceries,3969)",
+      "category_total(rent,2010)",
+      "category_total(food,3583)",
+      "category_total(transport,2750)",
+      "category_total(entertainment,834)"
+     ],
+     "ms": 23.9,
+     "cpu_ms": 23.686,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:ledger_stats"
+     ],
+     "receipts": 1,
+     "activated": 25,
+     "fingerprint": 5569724131295853238,
+     "join_probes": 13,
+     "nodes_touched": 28,
+     "atoms_added": 14,
+     "oracles": 1
+    },
+    {
+     "id": "stats.3",
+     "family": "finance",
+     "compositional": false,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 6,
+     "answers": [
+      "category_total(groceries,6785)",
+      "category_total(transport,4340)",
+      "category_total(entertainment,3335)",
+      "category_total(utilities,5402)",
+      "category_total(rent,2892)",
+      "category_total(food,6405)"
+     ],
+     "ms": 18.48,
+     "cpu_ms": 18.371,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:ledger_stats"
+     ],
+     "receipts": 1,
+     "activated": 25,
+     "fingerprint": 292787669364504760,
+     "join_probes": 13,
+     "nodes_touched": 28,
+     "atoms_added": 14,
+     "oracles": 1
+    },
+    {
+     "id": "exp.0",
+     "family": "finance",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "expense_report(b1,alice,2354)"
+     ],
+     "ms": 29.78,
+     "cpu_ms": 29.527,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:split_bill",
+      "oracle:ledger_stats",
+      "lens:15685873992106865777"
+     ],
+     "receipts": 3,
+     "activated": 25,
+     "fingerprint": 18133185393079669370,
+     "join_probes": 17,
+     "nodes_touched": 50,
+     "atoms_added": 25,
+     "oracles": 2
+    },
+    {
+     "id": "exp.1",
+     "family": "finance",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "expense_report(b1,dana,2160)"
+     ],
+     "ms": 23.033,
+     "cpu_ms": 22.897,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:split_bill",
+      "oracle:ledger_stats",
+      "lens:15685873992106865777"
+     ],
+     "receipts": 3,
+     "activated": 25,
+     "fingerprint": 16474966807209950131,
+     "join_probes": 17,
+     "nodes_touched": 50,
+     "atoms_added": 25,
+     "oracles": 2
+    },
+    {
+     "id": "exp.2",
+     "family": "finance",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "expense_report(b1,bob,955)"
+     ],
+     "ms": 30.941,
+     "cpu_ms": 30.593,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:split_bill",
+      "oracle:ledger_stats",
+      "lens:15685873992106865777"
+     ],
+     "receipts": 3,
+     "activated": 25,
+     "fingerprint": 9272803305956900767,
+     "join_probes": 17,
+     "nodes_touched": 52,
+     "atoms_added": 26,
+     "oracles": 2
+    },
+    {
+     "id": "exp.3",
+     "family": "finance",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "expense_report(b1,frank,6671)"
+     ],
+     "ms": 22.704,
+     "cpu_ms": 22.576,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:split_bill",
+      "oracle:ledger_stats",
+      "lens:15685873992106865777"
+     ],
+     "receipts": 3,
+     "activated": 25,
+     "fingerprint": 8897358010432042799,
+     "join_probes": 17,
+     "nodes_touched": 50,
+     "atoms_added": 25,
+     "oracles": 2
+    },
+    {
+     "id": "meal.0",
+     "family": "meal",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 3,
+     "answers": [
+      "chosen(g1,yogurt_bowl)",
+      "chosen(g1,spinach_omelette)",
+      "chosen(g1,tomato_soup)"
+     ],
+     "ms": 69.136,
+     "cpu_ms": 68.7,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:meal_plan",
+      "lens:4380836268651449388"
+     ],
+     "receipts": 2,
+     "activated": 25,
+     "fingerprint": 5081564447482811222,
+     "join_probes": 2,
+     "nodes_touched": 14,
+     "atoms_added": 7,
+     "oracles": 1
+    },
+    {
+     "id": "meal.1",
+     "family": "meal",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 2,
+     "answers": [
+      "chosen(g1,spinach_omelette)",
+      "chosen(g1,tomato_soup)"
+     ],
+     "ms": 26.101,
+     "cpu_ms": 25.867,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:meal_plan",
+      "lens:4380836268651449388"
+     ],
+     "receipts": 2,
+     "activated": 25,
+     "fingerprint": 14866758201036529406,
+     "join_probes": 2,
+     "nodes_touched": 12,
+     "atoms_added": 6,
+     "oracles": 1
+    },
+    {
+     "id": "meal.2",
+     "family": "meal",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 3,
+     "answers": [
+      "chosen(g1,yogurt_bowl)",
+      "chosen(g1,spinach_omelette)",
+      "chosen(g1,tomato_soup)"
+     ],
+     "ms": 71.308,
+     "cpu_ms": 70.762,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:meal_plan",
+      "lens:4380836268651449388"
+     ],
+     "receipts": 2,
+     "activated": 25,
+     "fingerprint": 5103945601734959108,
+     "join_probes": 2,
+     "nodes_touched": 14,
+     "atoms_added": 7,
+     "oracles": 1
+    },
+    {
+     "id": "meal.3",
+     "family": "meal",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 2,
+     "answers": [
+      "chosen(g1,yogurt_bowl)",
+      "chosen(g1,tomato_soup)"
+     ],
+     "ms": 21.683,
+     "cpu_ms": 21.549,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:meal_plan",
+      "lens:4380836268651449388"
+     ],
+     "receipts": 2,
+     "activated": 25,
+     "fingerprint": 12588690241335331955,
+     "join_probes": 2,
+     "nodes_touched": 12,
+     "atoms_added": 6,
+     "oracles": 1
+    },
+    {
+     "id": "basket.0",
+     "family": "purchase",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 3,
+     "answers": [
+      "basket_line(g1,milk,bulkhouse_milk,5)",
+      "basket_line(g1,bread,citymarket_bread,9)",
+      "basket_line(g1,eggs,bulkhouse_eggs,6)"
+     ],
+     "ms": 29.479,
+     "cpu_ms": 29.167,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:basket",
+      "lens:12137703908748789107"
+     ],
+     "receipts": 2,
+     "activated": 25,
+     "fingerprint": 9007707213508925380,
+     "join_probes": 7,
+     "nodes_touched": 18,
+     "atoms_added": 9,
+     "oracles": 1
+    },
+    {
+     "id": "basket.1",
+     "family": "purchase",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 2,
+     "answers": [
+      "basket_line(g1,apples,corner_apples,3)",
+      "basket_line(g1,coffee,bulkhouse_coffee,3)"
+     ],
+     "ms": 18.613,
+     "cpu_ms": 18.482,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:basket",
+      "lens:12137703908748789107"
+     ],
+     "receipts": 2,
+     "activated": 25,
+     "fingerprint": 4675217069653194658,
+     "join_probes": 6,
+     "nodes_touched": 14,
+     "atoms_added": 7,
+     "oracles": 1
+    },
+    {
+     "id": "basket.2",
+     "family": "purchase",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 3,
+     "answers": [
+      "basket_line(g1,olive_oil,citymarket_olive_oil,9)",
+      "basket_line(g1,tofu,citymarket_tofu,5)",
+      "basket_line(g1,pasta,corner_pasta,6)"
+     ],
+     "ms": 24.585,
+     "cpu_ms": 24.356,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:basket",
+      "lens:12137703908748789107"
+     ],
+     "receipts": 2,
+     "activated": 25,
+     "fingerprint": 17783456899626959171,
+     "join_probes": 7,
+     "nodes_touched": 18,
+     "atoms_added": 9,
+     "oracles": 1
+    },
+    {
+     "id": "basket.3",
+     "family": "purchase",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 3,
+     "answers": [
+      "basket_line(g1,bananas,greenmart_bananas,12)",
+      "basket_line(g1,detergent,citymarket_detergent,10)",
+      "basket_line(g1,yogurt,greenmart_yogurt,10)"
+     ],
+     "ms": 20.133,
+     "cpu_ms": 19.988,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:basket",
+      "lens:12137703908748789107"
+     ],
+     "receipts": 2,
+     "activated": 25,
+     "fingerprint": 14490552992180309036,
+     "join_probes": 7,
+     "nodes_touched": 18,
+     "atoms_added": 9,
+     "oracles": 1
+    },
+    {
+     "id": "route.0",
+     "family": "routing",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 2,
+     "answers": [
+      "route_leg(g1,0,L1,riverside,central,\"06:30\",\"06:48\")",
+      "route_leg(g1,1,L1,central,airport,\"07:30\",\"08:05\")"
+     ],
+     "ms": 19.027,
+     "cpu_ms": 18.919,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:route",
+      "lens:15830846607438475631"
+     ],
+     "receipts": 2,
+     "activated": 25,
+     "fingerprint": 12133279497540351908,
+     "join_probes": 2,
+     "nodes_touched": 10,
+     "atoms_added": 5,
+     "oracles": 1
+    },
+    {
+     "id": "route.1",
+     "family": "routing",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 2,
+     "answers": [
+      "route_leg(g1,0,L1,riverside,central,\"06:30\",\"06:48\")",
+      "route_leg(g1,1,L1,central,airport,\"07:30\",\"08:05\")"
+     ],
+     "ms": 27.594,
+     "cpu_ms": 27.395,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:route",
+      "lens:15830846607438475631"
+     ],
+     "receipts": 2,
+     "activated": 25,
+     "fingerprint": 2943484894681494366,
+     "join_probes": 2,
+     "nodes_touched": 10,
+     "atoms_added": 5,
+     "oracles": 1
+    },
+    {
+     "id": "route.2",
+     "family": "routing",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "route_leg(g1,0,L1,central,airport,\"07:30\",\"08:05\")"
+     ],
+     "ms": 28.244,
+     "cpu_ms": 27.884,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:route",
+      "lens:15830846607438475631"
+     ],
+     "receipts": 2,
+     "activated": 25,
+     "fingerprint": 7924078634791018971,
+     "join_probes": 2,
+     "nodes_touched": 8,
+     "atoms_added": 4,
+     "oracles": 1
+    },
+    {
+     "id": "route.3",
+     "family": "routing",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "route_leg(g1,0,L3,riverside,harbour,\"07:10\",\"07:35\")"
+     ],
+     "ms": 23.121,
+     "cpu_ms": 22.944,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:route",
+      "lens:15830846607438475631"
+     ],
+     "receipts": 2,
+     "activated": 25,
+     "fingerprint": 18212983680290608087,
+     "join_probes": 2,
+     "nodes_touched": 8,
+     "atoms_added": 4,
+     "oracles": 1
+    },
+    {
+     "id": "oncall.0",
+     "family": "org",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "qualified_oncall(payments,\"2026-12-28\",alice)"
+     ],
+     "ms": 13.949,
+     "cpu_ms": 13.848,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 25,
+     "fingerprint": 18212983680290608087,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "oncall.1",
+     "family": "org",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "qualified_oncall(payments,\"2026-12-29\",alice)"
+     ],
+     "ms": 11.963,
+     "cpu_ms": 11.887,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 25,
+     "fingerprint": 18212983680290608087,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "oncall.2",
+     "family": "org",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "qualified_oncall(payments,\"2026-12-30\",alice)"
+     ],
+     "ms": 12.736,
+     "cpu_ms": 12.669,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 25,
+     "fingerprint": 18212983680290608087,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "oncall.3",
+     "family": "org",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "qualified_oncall(payments,\"2026-12-31\",alice)"
+     ],
+     "ms": 16.487,
+     "cpu_ms": 16.367,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 25,
+     "fingerprint": 18212983680290608087,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "org.0",
+     "family": "org",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "org_count(payments,10)"
+     ],
+     "ms": 18.119,
+     "cpu_ms": 18.016,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:org_stats",
+      "lens:12772454832730058691"
+     ],
+     "receipts": 2,
+     "activated": 25,
+     "fingerprint": 12132207505689720812,
+     "join_probes": 2,
+     "nodes_touched": 12,
+     "atoms_added": 6,
+     "oracles": 1
+    },
+    {
+     "id": "org.1",
+     "family": "org",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "org_count(infra,6)"
+     ],
+     "ms": 24.768,
+     "cpu_ms": 24.567,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:org_stats",
+      "lens:12772454832730058691"
+     ],
+     "receipts": 2,
+     "activated": 25,
+     "fingerprint": 14690889467789705624,
+     "join_probes": 2,
+     "nodes_touched": 12,
+     "atoms_added": 6,
+     "oracles": 1
+    },
+    {
+     "id": "org.2",
+     "family": "org",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "org_count(design,3)"
+     ],
+     "ms": 17.927,
+     "cpu_ms": 17.822,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:org_stats",
+      "lens:12772454832730058691"
+     ],
+     "receipts": 2,
+     "activated": 25,
+     "fingerprint": 16255779903787904843,
+     "join_probes": 2,
+     "nodes_touched": 12,
+     "atoms_added": 6,
+     "oracles": 1
+    },
+    {
+     "id": "org.3",
+     "family": "org",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "org_count(data,5)"
+     ],
+     "ms": 24.265,
+     "cpu_ms": 24.05,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:org_stats",
+      "lens:12772454832730058691"
+     ],
+     "receipts": 2,
+     "activated": 25,
+     "fingerprint": 12392228365732127492,
+     "join_probes": 2,
+     "nodes_touched": 12,
+     "atoms_added": 6,
+     "oracles": 1
+    },
+    {
+     "id": "streak.0",
+     "family": "logistics",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "streak(alice,walk,2)"
+     ],
+     "ms": 16.028,
+     "cpu_ms": 15.928,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:habit_streak",
+      "lens:17515439407776199852"
+     ],
+     "receipts": 2,
+     "activated": 25,
+     "fingerprint": 725689305125900708,
+     "join_probes": 2,
+     "nodes_touched": 8,
+     "atoms_added": 4,
+     "oracles": 1
+    },
+    {
+     "id": "streak.1",
+     "family": "logistics",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "streak(bob,walk,3)"
+     ],
+     "ms": 27.137,
+     "cpu_ms": 26.876,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:habit_streak",
+      "lens:17515439407776199852"
+     ],
+     "receipts": 2,
+     "activated": 25,
+     "fingerprint": 591649864093280644,
+     "join_probes": 2,
+     "nodes_touched": 8,
+     "atoms_added": 4,
+     "oracles": 1
+    },
+    {
+     "id": "streak.2",
+     "family": "logistics",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "streak(chen,walk,6)"
+     ],
+     "ms": 17.887,
+     "cpu_ms": 17.787,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:habit_streak",
+      "lens:17515439407776199852"
+     ],
+     "receipts": 2,
+     "activated": 25,
+     "fingerprint": 6922963283201188163,
+     "join_probes": 2,
+     "nodes_touched": 8,
+     "atoms_added": 4,
+     "oracles": 1
+    },
+    {
+     "id": "remind.0",
+     "family": "logistics",
+     "compositional": false,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 3,
+     "answers": [
+      "reminder(vitamin_d,\"08:00\")",
+      "reminder(iron,\"09:00\")",
+      "reminder(antacid,\"20:00\")"
+     ],
+     "ms": 17.265,
+     "cpu_ms": 17.127,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 25,
+     "fingerprint": 6922963283201188163,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "q.0",
+     "family": "query",
+     "compositional": false,
+     "passed": true,
+     "why": "query allowed empty",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 0.116,
+     "cpu_ms": 0.115,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 0,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "meta.0",
+     "family": "meta",
+     "compositional": false,
+     "passed": true,
+     "why": "chat ok",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 1.674,
+     "cpu_ms": 1.668,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 0,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "up.0",
+     "family": "update",
+     "compositional": false,
+     "passed": true,
+     "why": "chat ok",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 1.367,
+     "cpu_ms": 1.355,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 0,
+     "fingerprint": 0,
+     "join_probes": 2,
+     "nodes_touched": 3,
+     "atoms_added": 2,
+     "oracles": 0
+    },
+    {
+     "id": "s.cal.0",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "optimal_slot(req1,\"2026-12-28\",\"10:00\",\"10:45\")"
+     ],
+     "ms": 24.219,
+     "cpu_ms": 24.009,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994"
+     ],
+     "receipts": 2,
+     "activated": 25,
+     "fingerprint": 17830288785417727958,
+     "join_probes": 4,
+     "nodes_touched": 8,
+     "atoms_added": 4,
+     "oracles": 1
+    },
+    {
+     "id": "s.cal.1",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "optimal_slot(req1,\"2026-12-28\",\"09:00\",\"10:00\")"
+     ],
+     "ms": 17.616,
+     "cpu_ms": 17.526,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994"
+     ],
+     "receipts": 2,
+     "activated": 25,
+     "fingerprint": 13815033511247554461,
+     "join_probes": 4,
+     "nodes_touched": 8,
+     "atoms_added": 4,
+     "oracles": 1
+    },
+    {
+     "id": "s.cal.2",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "optimal_slot(req1,\"2026-12-29\",\"10:30\",\"11:00\")"
+     ],
+     "ms": 17.183,
+     "cpu_ms": 17.057,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994"
+     ],
+     "receipts": 2,
+     "activated": 25,
+     "fingerprint": 15098503180402083977,
+     "join_probes": 4,
+     "nodes_touched": 8,
+     "atoms_added": 4,
+     "oracles": 1
+    },
+    {
+     "id": "s.cal.3",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "optimal_slot(req1,\"2026-12-28\",\"09:30\",\"11:00\")"
+     ],
+     "ms": 16.099,
+     "cpu_ms": 15.992,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994"
+     ],
+     "receipts": 2,
+     "activated": 25,
+     "fingerprint": 5713953636099451577,
+     "join_probes": 4,
+     "nodes_touched": 8,
+     "atoms_added": 4,
+     "oracles": 1
+    },
+    {
+     "id": "s.cal.4",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 1,
+     "answers": [
+      "optimal_slot(req1,\"2026-12-28\",\"12:00\",\"14:00\")"
+     ],
+     "ms": 16.745,
+     "cpu_ms": 16.635,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:find_slot",
+      "lens:17768990673360448994"
+     ],
+     "receipts": 2,
+     "activated": 25,
+     "fingerprint": 16073497278298093150,
+     "join_probes": 4,
+     "nodes_touched": 8,
+     "atoms_added": 4,
+     "oracles": 1
+    },
+    {
+     "id": "s.bill.0",
+     "family": "finance",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 3,
+     "answers": [
+      "settlement(b1,chen,160)",
+      "settlement(b1,alice,160)",
+      "settlement(b1,bob,160)"
+     ],
+     "ms": 21.648,
+     "cpu_ms": 21.48,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:split_bill",
+      "lens:2754397530158374893"
+     ],
+     "receipts": 2,
+     "activated": 25,
+     "fingerprint": 4612015815561603812,
+     "join_probes": 4,
+     "nodes_touched": 12,
+     "atoms_added": 6,
+     "oracles": 1
+    },
+    {
+     "id": "s.bill.1",
+     "family": "finance",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 2,
+     "answers": [
+      "settlement(b1,alice,125/2)",
+      "settlement(b1,bob,125/2)"
+     ],
+     "ms": 16.705,
+     "cpu_ms": 16.621,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:split_bill",
+      "lens:2754397530158374893"
+     ],
+     "receipts": 2,
+     "activated": 25,
+     "fingerprint": 4676225580726124923,
+     "join_probes": 4,
+     "nodes_touched": 10,
+     "atoms_added": 5,
+     "oracles": 1
+    },
+    {
+     "id": "s.bill.2",
+     "family": "finance",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 3,
+     "answers": [
+      "settlement(b1,chen,1000/3)",
+      "settlement(b1,frank,1000/3)",
+      "settlement(b1,dana,1000/3)"
+     ],
+     "ms": 23.841,
+     "cpu_ms": 23.649,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:split_bill",
+      "lens:2754397530158374893"
+     ],
+     "receipts": 2,
+     "activated": 25,
+     "fingerprint": 11119947402337701900,
+     "join_probes": 4,
+     "nodes_touched": 12,
+     "atoms_added": 6,
+     "oracles": 1
+    },
+    {
+     "id": "s.bill.3",
+     "family": "finance",
+     "compositional": true,
+     "passed": true,
+     "why": "ok",
+     "n_answers": 2,
+     "answers": [
+      "settlement(b1,frank,77/2)",
+      "settlement(b1,erin,77/2)"
+     ],
+     "ms": 16.822,
+     "cpu_ms": 16.748,
+     "failure": "",
+     "integrity": true,
+     "plan": [
+      "oracle:split_bill",
+      "lens:2754397530158374893"
+     ],
+     "receipts": 2,
+     "activated": 25,
+     "fingerprint": 2416084210191387695,
+     "join_probes": 4,
+     "nodes_touched": 10,
+     "atoms_added": 5,
+     "oracles": 1
+    }
+   ]
+  },
+  {
+   "system": "flat-lookup",
+   "cold_start_ms": 116.02,
+   "total_wall_ms": 806.64,
+   "total_cpu_ms": 703.38,
+   "peak_rss_kb": 40236,
+   "accuracy": 1.75,
+   "n_pass": 1,
+   "n_tasks": 57,
+   "compositional_accuracy": 0.0,
+   "n_compositional": 49,
+   "integrity_rate": 92.98,
+   "latency": {
+    "mean": 7.118,
+    "p50": 7.716,
+    "p95": 8.475,
+    "max": 17.195,
+    "min": 0.04
+   },
+   "cpu": {
+    "mean": 7.067,
+    "p50": 7.671,
+    "p95": 8.395,
+    "max": 17.0,
+    "min": 0.039
+   },
+   "peak_alloc_kb": {
+    "mean": 70,
+    "p50": 19.0,
+    "p95": 632,
+    "max": 632,
+    "min": 18
+   },
+   "join_probes_total": 0,
+   "join_probes_per_task": 0,
+   "nodes_touched_total": 0,
+   "oracles_total": 0,
+   "avg_plan_steps": 0,
+   "avg_activated_modules": 0.89,
+   "out_of_scope": [],
+   "transparent_failure_rate": null,
+   "rows": [
+    {
+     "id": "cal.0",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": false,
+     "why": "only 0 results",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 17.195,
+     "cpu_ms": 17.0,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 1,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "cal.1",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": false,
+     "why": "only 0 results",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 7.752,
+     "cpu_ms": 7.674,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 1,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "cal.2",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": false,
+     "why": "only 0 results",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 7.75,
+     "cpu_ms": 7.696,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 1,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "cal.3",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": false,
+     "why": "only 0 results",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 8.005,
+     "cpu_ms": 7.955,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 1,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "cal.4",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": false,
+     "why": "only 0 results",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 7.901,
+     "cpu_ms": 7.807,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 1,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "meet.0",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": false,
+     "why": "only 0 results",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 7.755,
+     "cpu_ms": 7.687,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 1,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "meet.1",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": false,
+     "why": "only 0 results",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 7.591,
+     "cpu_ms": 7.523,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 1,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "meet.2",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": false,
+     "why": "only 0 results",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 7.664,
+     "cpu_ms": 7.622,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 1,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "meet.3",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": false,
+     "why": "only 0 results",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 7.433,
+     "cpu_ms": 7.393,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 1,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "bill.0",
+     "family": "finance",
+     "compositional": true,
+     "passed": false,
+     "why": "only 0 results",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 7.658,
+     "cpu_ms": 7.612,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 1,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "bill.1",
+     "family": "finance",
+     "compositional": true,
+     "passed": false,
+     "why": "only 0 results",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 7.716,
+     "cpu_ms": 7.672,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 1,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "bill.2",
+     "family": "finance",
+     "compositional": true,
+     "passed": false,
+     "why": "only 0 results",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 7.839,
+     "cpu_ms": 7.781,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 1,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "bill.3",
+     "family": "finance",
+     "compositional": true,
+     "passed": false,
+     "why": "only 0 results",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 7.817,
+     "cpu_ms": 7.77,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 1,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "stats.0",
+     "family": "finance",
+     "compositional": false,
+     "passed": false,
+     "why": "only 0 results",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 8.011,
+     "cpu_ms": 7.957,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 1,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "stats.1",
+     "family": "finance",
+     "compositional": false,
+     "passed": false,
+     "why": "only 0 results",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 7.541,
+     "cpu_ms": 7.494,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 1,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "stats.2",
+     "family": "finance",
+     "compositional": false,
+     "passed": false,
+     "why": "only 0 results",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 7.855,
+     "cpu_ms": 7.803,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 1,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "stats.3",
+     "family": "finance",
+     "compositional": false,
+     "passed": false,
+     "why": "only 0 results",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 7.726,
+     "cpu_ms": 7.676,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 1,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "exp.0",
+     "family": "finance",
+     "compositional": true,
+     "passed": false,
+     "why": "only 0 results",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 7.755,
+     "cpu_ms": 7.715,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 1,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "exp.1",
+     "family": "finance",
+     "compositional": true,
+     "passed": false,
+     "why": "only 0 results",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 7.731,
+     "cpu_ms": 7.68,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 1,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "exp.2",
+     "family": "finance",
+     "compositional": true,
+     "passed": false,
+     "why": "only 0 results",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 8.288,
+     "cpu_ms": 8.231,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 1,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "exp.3",
+     "family": "finance",
+     "compositional": true,
+     "passed": false,
+     "why": "only 0 results",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 8.096,
+     "cpu_ms": 8.02,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 1,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "meal.0",
+     "family": "meal",
+     "compositional": true,
+     "passed": false,
+     "why": "only 0 results",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 8.058,
+     "cpu_ms": 8.012,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 1,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "meal.1",
+     "family": "meal",
+     "compositional": true,
+     "passed": false,
+     "why": "only 0 results",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 7.799,
+     "cpu_ms": 7.756,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 1,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "meal.2",
+     "family": "meal",
+     "compositional": true,
+     "passed": false,
+     "why": "only 0 results",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 7.751,
+     "cpu_ms": 7.703,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 1,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "meal.3",
+     "family": "meal",
+     "compositional": true,
+     "passed": false,
+     "why": "only 0 results",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 7.751,
+     "cpu_ms": 7.712,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 1,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "basket.0",
+     "family": "purchase",
+     "compositional": true,
+     "passed": false,
+     "why": "only 0 results",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 0.061,
+     "cpu_ms": 0.059,
+     "failure": "AttributeError: 'S' object has no attribute 'atoms'",
+     "integrity": false,
+     "plan": [],
+     "receipts": 0,
+     "activated": 0,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "basket.1",
+     "family": "purchase",
+     "compositional": true,
+     "passed": false,
+     "why": "only 0 results",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 0.04,
+     "cpu_ms": 0.039,
+     "failure": "AttributeError: 'S' object has no attribute 'atoms'",
+     "integrity": false,
+     "plan": [],
+     "receipts": 0,
+     "activated": 0,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "basket.2",
+     "family": "purchase",
+     "compositional": true,
+     "passed": false,
+     "why": "only 0 results",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 0.051,
+     "cpu_ms": 0.05,
+     "failure": "AttributeError: 'S' object has no attribute 'atoms'",
+     "integrity": false,
+     "plan": [],
+     "receipts": 0,
+     "activated": 0,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "basket.3",
+     "family": "purchase",
+     "compositional": true,
+     "passed": false,
+     "why": "only 0 results",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 0.04,
+     "cpu_ms": 0.04,
+     "failure": "AttributeError: 'S' object has no attribute 'atoms'",
+     "integrity": false,
+     "plan": [],
+     "receipts": 0,
+     "activated": 0,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "route.0",
+     "family": "routing",
+     "compositional": true,
+     "passed": false,
+     "why": "only 0 results",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 7.791,
+     "cpu_ms": 7.743,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 1,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "route.1",
+     "family": "routing",
+     "compositional": true,
+     "passed": false,
+     "why": "only 0 results",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 7.648,
+     "cpu_ms": 7.597,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 1,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "route.2",
+     "family": "routing",
+     "compositional": true,
+     "passed": false,
+     "why": "only 0 results",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 7.751,
+     "cpu_ms": 7.698,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 1,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "route.3",
+     "family": "routing",
+     "compositional": true,
+     "passed": false,
+     "why": "only 0 results",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 7.615,
+     "cpu_ms": 7.555,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 1,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "oncall.0",
+     "family": "org",
+     "compositional": true,
+     "passed": false,
+     "why": "only 0 results",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 7.661,
+     "cpu_ms": 7.591,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 1,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "oncall.1",
+     "family": "org",
+     "compositional": true,
+     "passed": false,
+     "why": "only 0 results",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 7.982,
+     "cpu_ms": 7.937,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 1,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "oncall.2",
+     "family": "org",
+     "compositional": true,
+     "passed": false,
+     "why": "only 0 results",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 7.527,
+     "cpu_ms": 7.483,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 1,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "oncall.3",
+     "family": "org",
+     "compositional": true,
+     "passed": false,
+     "why": "only 0 results",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 7.525,
+     "cpu_ms": 7.488,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 1,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "org.0",
+     "family": "org",
+     "compositional": true,
+     "passed": false,
+     "why": "only 0 results",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 7.648,
+     "cpu_ms": 7.589,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 1,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "org.1",
+     "family": "org",
+     "compositional": true,
+     "passed": false,
+     "why": "only 0 results",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 7.419,
+     "cpu_ms": 7.358,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 1,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "org.2",
+     "family": "org",
+     "compositional": true,
+     "passed": false,
+     "why": "only 0 results",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 7.628,
+     "cpu_ms": 7.575,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 1,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "org.3",
+     "family": "org",
+     "compositional": true,
+     "passed": false,
+     "why": "only 0 results",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 7.99,
+     "cpu_ms": 7.932,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 1,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "streak.0",
+     "family": "logistics",
+     "compositional": true,
+     "passed": false,
+     "why": "only 0 results",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 7.716,
+     "cpu_ms": 7.598,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 1,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "streak.1",
+     "family": "logistics",
+     "compositional": true,
+     "passed": false,
+     "why": "only 0 results",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 7.671,
+     "cpu_ms": 7.632,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 1,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "streak.2",
+     "family": "logistics",
+     "compositional": true,
+     "passed": false,
+     "why": "only 0 results",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 7.478,
+     "cpu_ms": 7.434,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 1,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "remind.0",
+     "family": "logistics",
+     "compositional": false,
+     "passed": false,
+     "why": "only 0 results",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 7.519,
+     "cpu_ms": 7.477,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 1,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "q.0",
+     "family": "query",
+     "compositional": false,
+     "passed": true,
+     "why": "query allowed empty",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 7.715,
+     "cpu_ms": 7.673,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 1,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "meta.0",
+     "family": "meta",
+     "compositional": false,
+     "passed": false,
+     "why": "chat ok",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 0.058,
+     "cpu_ms": 0.057,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 0,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "up.0",
+     "family": "update",
+     "compositional": false,
+     "passed": false,
+     "why": "chat ok",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 0.1,
+     "cpu_ms": 0.1,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 0,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "s.cal.0",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": false,
+     "why": "only 0 results",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 7.633,
+     "cpu_ms": 7.583,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 1,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "s.cal.1",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": false,
+     "why": "only 0 results",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 7.717,
+     "cpu_ms": 7.671,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 1,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "s.cal.2",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": false,
+     "why": "only 0 results",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 7.618,
+     "cpu_ms": 7.565,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 1,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "s.cal.3",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": false,
+     "why": "only 0 results",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 7.564,
+     "cpu_ms": 7.526,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 1,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "s.cal.4",
+     "family": "scheduling",
+     "compositional": true,
+     "passed": false,
+     "why": "only 0 results",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 7.585,
+     "cpu_ms": 7.542,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 1,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "s.bill.0",
+     "family": "finance",
+     "compositional": true,
+     "passed": false,
+     "why": "only 0 results",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 7.699,
+     "cpu_ms": 7.652,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 1,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "s.bill.1",
+     "family": "finance",
+     "compositional": true,
+     "passed": false,
+     "why": "only 0 results",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 7.747,
+     "cpu_ms": 7.705,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 1,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "s.bill.2",
+     "family": "finance",
+     "compositional": true,
+     "passed": false,
+     "why": "only 0 results",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 8.609,
+     "cpu_ms": 8.546,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 1,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    },
+    {
+     "id": "s.bill.3",
+     "family": "finance",
+     "compositional": true,
+     "passed": false,
+     "why": "only 0 results",
+     "n_answers": 0,
+     "answers": [],
+     "ms": 8.475,
+     "cpu_ms": 8.395,
+     "failure": "",
+     "integrity": true,
+     "plan": [],
+     "receipts": 0,
+     "activated": 1,
+     "fingerprint": 0,
+     "join_probes": 0,
+     "nodes_touched": 0,
+     "atoms_added": 0,
+     "oracles": 0
+    }
+   ]
+  }
+ ],
+ "reliability": {
+  "determinism": {
+   "fresh_runs": 8,
+   "distinct_answer_sets": 1,
+   "distinct_trace_fingerprints": 1,
+   "distinct_state_roots_after_task": 1,
+   "deterministic": true,
+   "fresh_run_ms": {
+    "mean": 4.8,
+    "p50": 4.72,
+    "p95": 5.835,
+    "max": 5.835,
+    "min": 4.199
+   },
+   "steady_state_repeats": [
+    {
+     "answers": [
+      "optimal_slot(req1,\"2026-12-28\",\"10:00\",\"10:45\")"
+     ],
+     "fingerprint": 15140693981080358288,
+     "root": 6373933899070823488,
+     "ms": 5.059
+    },
+    {
+     "answers": [
+      "optimal_slot(req1,\"2026-12-28\",\"10:00\",\"10:45\")"
+     ],
+     "fingerprint": 10682784976399211929,
+     "root": 6373933899070823488,
+     "ms": 1.896
+    },
+    {
+     "answers": [
+      "optimal_slot(req1,\"2026-12-28\",\"10:00\",\"10:45\")"
+     ],
+     "fingerprint": 11315040405522056729,
+     "root": 6373933899070823488,
+     "ms": 1.753
+    },
+    {
+     "answers": [
+      "optimal_slot(req1,\"2026-12-28\",\"10:00\",\"10:45\")"
+     ],
+     "fingerprint": 10665381405641195025,
+     "root": 6373933899070823488,
+     "ms": 1.745
+    },
+    {
+     "answers": [
+      "optimal_slot(req1,\"2026-12-28\",\"10:00\",\"10:45\")"
+     ],
+     "fingerprint": 13341039903894377344,
+     "root": 6373933899070823488,
+     "ms": 1.845
+    }
+   ],
+   "steady_state_identical": true
+  },
+  "churn": {
+   "updates": 120,
+   "integrity_failures": 0,
+   "integrity_rate": 100.0,
+   "final_atoms": 1010,
+   "total_revokes": 24,
+   "update_ms": {
+    "mean": 3.157,
+    "p50": 2.961,
+    "p95": 4.138,
+    "max": 5.313,
+    "min": 2.502
+   },
+   "avg_new_atoms_per_step": 0.2
+  },
+  "certificates": {
+   "oracle_contracts": 8,
+   "genuine_results_accepted": 8,
+   "tampered_cases": 32,
+   "rejected": 32,
+   "detection_rate": 100.0,
+   "details": [
+    {
+     "oracle": "find_slot",
+     "tamper": "drop_output_atom",
+     "rejected": true,
+     "genuine_accepted": true
+    },
+    {
+     "oracle": "find_slot",
+     "tamper": "corrupt_value",
+     "rejected": true,
+     "genuine_accepted": true
+    },
+    {
+     "oracle": "find_slot",
+     "tamper": "inject_extra_atom",
+     "rejected": true,
+     "genuine_accepted": true
+    },
+    {
+     "oracle": "find_slot",
+     "tamper": "falsify_certificate",
+     "rejected": true,
+     "genuine_accepted": true
+    },
+    {
+     "oracle": "split_bill",
+     "tamper": "drop_output_atom",
+     "rejected": true,
+     "genuine_accepted": true
+    },
+    {
+     "oracle": "split_bill",
+     "tamper": "corrupt_value",
+     "rejected": true,
+     "genuine_accepted": true
+    },
+    {
+     "oracle": "split_bill",
+     "tamper": "inject_extra_atom",
+     "rejected": true,
+     "genuine_accepted": true
+    },
+    {
+     "oracle": "split_bill",
+     "tamper": "falsify_certificate",
+     "rejected": true,
+     "genuine_accepted": true
+    },
+    {
+     "oracle": "ledger_stats",
+     "tamper": "drop_output_atom",
+     "rejected": true,
+     "genuine_accepted": true
+    },
+    {
+     "oracle": "ledger_stats",
+     "tamper": "corrupt_value",
+     "rejected": true,
+     "genuine_accepted": true
+    },
+    {
+     "oracle": "ledger_stats",
+     "tamper": "inject_extra_atom",
+     "rejected": true,
+     "genuine_accepted": true
+    },
+    {
+     "oracle": "ledger_stats",
+     "tamper": "falsify_certificate",
+     "rejected": true,
+     "genuine_accepted": true
+    },
+    {
+     "oracle": "meal_plan",
+     "tamper": "drop_output_atom",
+     "rejected": true,
+     "genuine_accepted": true
+    },
+    {
+     "oracle": "meal_plan",
+     "tamper": "corrupt_value",
+     "rejected": true,
+     "genuine_accepted": true
+    },
+    {
+     "oracle": "meal_plan",
+     "tamper": "inject_extra_atom",
+     "rejected": true,
+     "genuine_accepted": true
+    },
+    {
+     "oracle": "meal_plan",
+     "tamper": "falsify_certificate",
+     "rejected": true,
+     "genuine_accepted": true
+    },
+    {
+     "oracle": "basket",
+     "tamper": "drop_output_atom",
+     "rejected": true,
+     "genuine_accepted": true
+    },
+    {
+     "oracle": "basket",
+     "tamper": "corrupt_value",
+     "rejected": true,
+     "genuine_accepted": true
+    },
+    {
+     "oracle": "basket",
+     "tamper": "inject_extra_atom",
+     "rejected": true,
+     "genuine_accepted": true
+    },
+    {
+     "oracle": "basket",
+     "tamper": "falsify_certificate",
+     "rejected": true,
+     "genuine_accepted": true
+    },
+    {
+     "oracle": "route",
+     "tamper": "drop_output_atom",
+     "rejected": true,
+     "genuine_accepted": true
+    },
+    {
+     "oracle": "route",
+     "tamper": "corrupt_value",
+     "rejected": true,
+     "genuine_accepted": true
+    },
+    {
+     "oracle": "route",
+     "tamper": "inject_extra_atom",
+     "rejected": true,
+     "genuine_accepted": true
+    },
+    {
+     "oracle": "route",
+     "tamper": "falsify_certificate",
+     "rejected": true,
+     "genuine_accepted": true
+    },
+    {
+     "oracle": "org_stats",
+     "tamper": "drop_output_atom",
+     "rejected": true,
+     "genuine_accepted": true
+    },
+    {
+     "oracle": "org_stats",
+     "tamper": "corrupt_value",
+     "rejected": true,
+     "genuine_accepted": true
+    },
+    {
+     "oracle": "org_stats",
+     "tamper": "inject_extra_atom",
+     "rejected": true,
+     "genuine_accepted": true
+    },
+    {
+     "oracle": "org_stats",
+     "tamper": "falsify_certificate",
+     "rejected": true,
+     "genuine_accepted": true
+    },
+    {
+     "oracle": "habit_streak",
+     "tamper": "drop_output_atom",
+     "rejected": true,
+     "genuine_accepted": true
+    },
+    {
+     "oracle": "habit_streak",
+     "tamper": "corrupt_value",
+     "rejected": true,
+     "genuine_accepted": true
+    },
+    {
+     "oracle": "habit_streak",
+     "tamper": "inject_extra_atom",
+     "rejected": true,
+     "genuine_accepted": true
+    },
+    {
+     "oracle": "habit_streak",
+     "tamper": "falsify_certificate",
+     "rejected": true,
+     "genuine_accepted": true
+    }
+   ]
+  },
+  "transparent_failures": {
+   "n": 8,
+   "guesses": 0,
+   "structured": 7,
+   "rows": [
+    {
+     "prompt": "please write a poem about the sea",
+     "answered_with_guess": false,
+     "structured_failure": true,
+     "closest_capabilities": [
+      "meta"
+     ],
+     "suggestions": [
+      "learn from the last tasks"
+     ],
+     "reason": "no template matched"
+    },
+    {
+     "prompt": "what is the meaning of life",
+     "answered_with_guess": false,
+     "structured_failure": true,
+     "closest_capabilities": [
+      "meta"
+     ],
+     "suggestions": [
+      "learn from the last tasks"
+     ],
+     "reason": "no template matched"
+    },
+    {
+     "prompt": "book me a flight to Paris tomorrow",
+     "answered_with_guess": false,
+     "structured_failure": true,
+     "closest_capabilities": [
+      "routing"
+     ],
+     "suggestions": [
+      "route from riverside to airport arriving before 09:30 with at most 1 transfers"
+     ],
+     "reason": "no template matched"
+    },
+    {
+     "prompt": "translate this paragraph into French",
+     "answered_with_guess": false,
+     "structured_failure": true,
+     "closest_capabilities": [],
+     "suggestions": [
+      "find a 45 minute slot for alice, bob and chen between 2026-12-28 and 2026-12-30"
+     ],
+     "reason": "no template matched"
+    },
+    {
+     "prompt": "predict the stock market next week",
+     "answered_with_guess": false,
+     "structured_failure": true,
+     "closest_capabilities": [
+      "meta"
+     ],
+     "suggestions": [
+      "learn from the last tasks"
+     ],
+     "reason": "no template matched"
+    },
+    {
+     "prompt": "summarise the attached PDF",
+     "answered_with_guess": false,
+     "structured_failure": true,
+     "closest_capabilities": [
+      "meta"
+     ],
+     "suggestions": [
+      "learn from the last tasks"
+     ],
+     "reason": "no template matched"
+    },
+    {
+     "prompt": "give me medical advice for a headache",
+     "answered_with_guess": false,
+     "structured_failure": true,
+     "closest_capabilities": [
+      "scheduling",
+      "org",
+      "logistics",
+      "finance",
+      "meal"
+     ],
+     "suggestions": [
+      "find a 45 minute slot for alice, bob and chen between 2026-12-28 and 2026-12-30",
+      "schedule a 45 minute meeting for alice and bob between 2026-12-28 and 2026-12-30 for 4 people",
+      "who is on call for payments on 2026-12-28 and knows postgres"
+     ],
+     "reason": "no template matched"
+    },
+    {
+     "prompt": "find a 45 minute slot for alice, bob and chen between 2099-01-01 and 2099-01-02",
+     "answered_with_guess": false,
+     "structured_failure": false,
+     "closest_capabilities": [],
+     "suggestions": [],
+     "reason": null
+    }
+   ]
+  },
+  "proof_tamper": {
+   "forged_atom": "optimal_slot(req1,\"2026-12-28\",\"00:00\",\"00:01\")",
+   "detected": true,
+   "errors": [
+    "optimal_slot(req1,\"2026-12-28\",\"00:00\",\"00:01\"): oracle provenance not backed by a verified certificate"
+   ],
+   "verifier": "Store.verify re-executes every ticket"
+  }
+ },
+ "learning": {
+  "training_episodes": 4,
+  "induced_generalised_lenses": 1,
+  "induced_macros": 11,
+  "rejected_candidates": 4,
+  "authored_rule_retracted": 1,
+  "held_out_day": "2027-01-01",
+  "held_out_answer": [
+   "qualified_oncall(payments,\"2027-01-01\",alice)"
+  ],
+  "generalised": true,
+  "proof": "- qualified_oncall(payments,2027-01-01,alice)   [via induced_qualified_oncall]\n  - oncall(alice,payments,2027-01-01)   [via fact]\n  - required_skill(payments,postgres)   [via fact]\n  - skill(alice,postgres)   [via fact]\n",
+  "integrity_after_learning": true,
+  "episode_lens": "L(oncall(alice,payments,?G1),required_skill(payments,postgres),skill(alice,postgres)||+qualified_oncall(payments,?G1,alice)|-|s1|p-10|learned|induced:org_lookup)"
+ },
+ "locality": {
+  "steps": 30,
+  "incremental": {
+   "revoked_per_update": 2,
+   "nodes_touched_per_update": 4,
+   "join_probes_per_update": 1,
+   "ms": {
+    "mean": 0.285,
+    "p50": 0.271,
+    "p95": 0.357,
+    "max": 0.647,
+    "min": 0.239
+   }
+  },
+  "naive": {
+   "revoked_per_update": 2,
+   "nodes_touched_per_update": 0,
+   "join_probes_per_update": 10211,
+   "ms": {
+    "mean": 6.696,
+    "p50": 5.608,
+    "p95": 7.701,
+    "max": 33.211,
+    "min": 4.767
+   }
+  },
+  "probe_ratio": 10211.0
+ },
+ "scaling": [
+  {
+   "extra_shards": 0,
+   "modules": 9,
+   "lenses": 762,
+   "cold_start_ms": 184.5,
+   "task_ms": 6.31,
+   "active_modules": 4,
+   "join_probes": 26,
+   "watchers_active": 9,
+   "ok": true
+  },
+  {
+   "extra_shards": 5,
+   "modules": 14,
+   "lenses": 1002,
+   "cold_start_ms": 177.79,
+   "task_ms": 8.33,
+   "active_modules": 4,
+   "join_probes": 26,
+   "watchers_active": 9,
+   "ok": true
+  },
+  {
+   "extra_shards": 10,
+   "modules": 19,
+   "lenses": 1242,
+   "cold_start_ms": 139.63,
+   "task_ms": 5.94,
+   "active_modules": 4,
+   "join_probes": 26,
+   "watchers_active": 9,
+   "ok": true
+  },
+  {
+   "extra_shards": 15,
+   "modules": 24,
+   "lenses": 1482,
+   "cold_start_ms": 242.71,
+   "task_ms": 5.69,
+   "active_modules": 4,
+   "join_probes": 26,
+   "watchers_active": 9,
+   "ok": true
+  }
+ ]
+}

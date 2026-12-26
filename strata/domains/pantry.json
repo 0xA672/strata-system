@@ -1,0 +1,202 @@
+{
+ "always": false,
+ "facts": [
+  "pantry(rice,10,ml)",
+  "pantry(pasta,11,ml)",
+  "pantry(tomato,4,ml)",
+  "pantry(egg,10,g)",
+  "pantry(chicken,8,ml)",
+  "pantry(tofu,2,pcs)",
+  "pantry(milk,4,ml)",
+  "pantry(onion,0,ml)",
+  "pantry(garlic,0,ml)",
+  "pantry(cheese,11,g)",
+  "pantry(spinach,8,pcs)",
+  "pantry(potato,6,pcs)",
+  "pantry(beans,1,ml)",
+  "pantry(bread,8,ml)",
+  "pantry(yogurt,8,ml)",
+  "pantry(peanut,0,pcs)",
+  "pantry(shrimp,2,g)",
+  "pantry(broccoli,5,ml)",
+  "pantry(carrot,0,pcs)",
+  "pantry(flour,10,ml)",
+  "pantry(oil,1,ml)",
+  "pantry(soy_sauce,4,pcs)",
+  "pantry(mushroom,4,pcs)",
+  "pantry(beef,3,g)",
+  "pantry(oats,0,g)",
+  "pantry(banana,8,g)",
+  "recipe(tomato_pasta,18,14,none)",
+  "needs(tomato_pasta,shrimp,2)",
+  "needs(tomato_pasta,oil,1)",
+  "needs(tomato_pasta,onion,2)",
+  "recipe(chicken_rice,32,38,none)",
+  "needs(chicken_rice,beans,2)",
+  "needs(chicken_rice,mushroom,2)",
+  "needs(chicken_rice,garlic,3)",
+  "recipe(tofu_stirfry,14,24,soy)",
+  "needs(tofu_stirfry,mushroom,2)",
+  "needs(tofu_stirfry,bread,1)",
+  "needs(tofu_stirfry,yogurt,3)",
+  "recipe(peanut_noodles,16,18,peanut)",
+  "needs(peanut_noodles,yogurt,3)",
+  "needs(peanut_noodles,onion,3)",
+  "needs(peanut_noodles,bread,3)",
+  "recipe(shrimp_fried_rice,36,34,shellfish)",
+  "needs(shrimp_fried_rice,egg,1)",
+  "needs(shrimp_fried_rice,yogurt,3)",
+  "needs(shrimp_fried_rice,oats,2)",
+  "recipe(spinach_omelette,12,20,none)",
+  "needs(spinach_omelette,cheese,3)",
+  "needs(spinach_omelette,rice,1)",
+  "needs(spinach_omelette,flour,3)",
+  "recipe(bean_chili,15,22,none)",
+  "needs(bean_chili,beans,3)",
+  "needs(bean_chili,broccoli,1)",
+  "needs(bean_chili,spinach,1)",
+  "recipe(mushroom_pasta,22,16,none)",
+  "needs(mushroom_pasta,banana,1)",
+  "needs(mushroom_pasta,peanut,2)",
+  "needs(mushroom_pasta,broccoli,1)",
+  "recipe(beef_stew,48,42,none)",
+  "needs(beef_stew,peanut,2)",
+  "needs(beef_stew,banana,2)",
+  "needs(beef_stew,yogurt,2)",
+  "recipe(cheese_toast,9,12,dairy)",
+  "needs(cheese_toast,soy_sauce,3)",
+  "needs(cheese_toast,shrimp,2)",
+  "needs(cheese_toast,peanut,2)",
+  "recipe(yogurt_bowl,8,11,dairy)",
+  "needs(yogurt_bowl,cheese,2)",
+  "needs(yogurt_bowl,shrimp,2)",
+  "needs(yogurt_bowl,potato,2)",
+  "recipe(potato_curries,17,13,none)",
+  "needs(potato_curries,garlic,2)",
+  "needs(potato_curries,carrot,3)",
+  "needs(potato_curries,flour,3)",
+  "recipe(garlic_bread,7,6,none)",
+  "needs(garlic_bread,shrimp,2)",
+  "needs(garlic_bread,beans,3)",
+  "needs(garlic_bread,bread,2)",
+  "recipe(broccoli_soup,11,9,none)",
+  "needs(broccoli_soup,spinach,1)",
+  "needs(broccoli_soup,oil,1)",
+  "needs(broccoli_soup,carrot,1)",
+  "recipe(carrot_salad,6,4,none)",
+  "needs(carrot_salad,cheese,3)",
+  "needs(carrot_salad,onion,3)",
+  "needs(carrot_salad,flour,3)",
+  "recipe(oat_porridge,5,8,none)",
+  "needs(oat_porridge,milk,1)",
+  "needs(oat_porridge,oil,2)",
+  "needs(oat_porridge,peanut,1)",
+  "recipe(egg_fried_rice,13,19,none)",
+  "needs(egg_fried_rice,peanut,3)",
+  "needs(egg_fried_rice,broccoli,1)",
+  "needs(egg_fried_rice,flour,3)",
+  "recipe(baked_chicken,34,40,none)",
+  "needs(baked_chicken,chicken,2)",
+  "needs(baked_chicken,tomato,3)",
+  "needs(baked_chicken,oil,3)",
+  "recipe(tomato_soup,10,7,none)",
+  "needs(tomato_soup,bread,2)",
+  "needs(tomato_soup,rice,1)",
+  "needs(tomato_soup,oil,1)",
+  "recipe(bean_burger,19,21,none)",
+  "needs(bean_burger,flour,1)",
+  "needs(bean_burger,yogurt,3)",
+  "needs(bean_burger,beef,3)",
+  "recipe(pasta_primavera,20,12,none)",
+  "needs(pasta_primavera,mushroom,1)",
+  "needs(pasta_primavera,garlic,3)",
+  "needs(pasta_primavera,beans,3)",
+  "recipe(tofu_curry,21,25,none)",
+  "needs(tofu_curry,tofu,2)",
+  "needs(tofu_curry,chicken,1)",
+  "needs(tofu_curry,cheese,3)",
+  "recipe(milk_shake,9,10,dairy)",
+  "needs(milk_shake,chicken,3)",
+  "needs(milk_shake,tofu,3)",
+  "needs(milk_shake,egg,2)",
+  "recipe(banana_pancake,12,11,none)",
+  "needs(banana_pancake,potato,3)",
+  "needs(banana_pancake,oil,3)",
+  "needs(banana_pancake,milk,3)",
+  "recipe(cheese_pasta,23,17,dairy)",
+  "needs(cheese_pasta,tomato,1)",
+  "needs(cheese_pasta,potato,1)",
+  "needs(cheese_pasta,carrot,1)",
+  "allergy(chen,peanut)",
+  "allergy(dana,shellfish)",
+  "allergy(frank,dairy)",
+  "unit(g)",
+  "unit(pcs)",
+  "unit(ml)"
+ ],
+ "name": "pantry",
+ "oracles": [
+  "meal_plan"
+ ],
+ "provides": [
+  "pantry",
+  "meal"
+ ],
+ "requires": [
+  "core"
+ ],
+ "rules": [
+  {
+   "add": [
+    "unsafe_recipe(?R,?Who,?A)"
+   ],
+   "constraints": [],
+   "del": [],
+   "guard": [
+    "recipe(?R,?C,?P,?A)",
+    "allergy(?Who,?A)"
+   ],
+   "name": "recipe_has_allergen",
+   "priority": 0,
+   "stratum": 0,
+   "tags": [
+    "meal"
+   ]
+  },
+  {
+   "add": [
+    "short_ingredient(?R,?I)"
+   ],
+   "constraints": [
+    "?Have < ?Q"
+   ],
+   "del": [],
+   "guard": [
+    "needs(?R,?I,?Q)",
+    "pantry(?I,?Have,?U)"
+   ],
+   "name": "pantry_short",
+   "priority": 0,
+   "stratum": 0,
+   "tags": [
+    "meal"
+   ]
+  },
+  {
+   "add": [
+    "meal_planned(?G)"
+   ],
+   "constraints": [],
+   "del": [],
+   "guard": [
+    "plan_cost(?G,?C)"
+   ],
+   "name": "meal_planned",
+   "priority": 0,
+   "stratum": 0,
+   "tags": [
+    "meal"
+   ]
+  }
+ ]
+}

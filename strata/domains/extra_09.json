@@ -1,0 +1,96 @@
+{
+ "always": false,
+ "facts": [
+  "culinary_fact(culinary0,450,a)",
+  "culinary_fact(culinary1,933,c)",
+  "culinary_fact(culinary2,985,a)",
+  "culinary_fact(culinary3,593,a)",
+  "culinary_fact(culinary4,779,b)",
+  "culinary_fact(culinary5,296,c)",
+  "culinary_fact(culinary6,953,a)",
+  "culinary_fact(culinary7,808,b)",
+  "culinary_fact(culinary8,582,c)",
+  "culinary_fact(culinary9,265,a)",
+  "culinary_fact(culinary10,558,b)",
+  "culinary_fact(culinary11,109,c)",
+  "culinary_fact(culinary12,613,b)",
+  "culinary_fact(culinary13,905,b)",
+  "culinary_fact(culinary14,819,b)",
+  "culinary_fact(culinary15,587,c)",
+  "culinary_fact(culinary16,735,c)",
+  "culinary_fact(culinary17,675,b)",
+  "culinary_fact(culinary18,877,c)",
+  "culinary_fact(culinary19,47,b)",
+  "culinary_fact(culinary20,743,c)",
+  "culinary_fact(culinary21,604,a)",
+  "culinary_fact(culinary22,172,b)",
+  "culinary_fact(culinary23,876,a)",
+  "culinary_fact(culinary24,305,b)",
+  "culinary_fact(culinary25,139,c)",
+  "culinary_fact(culinary26,408,a)",
+  "culinary_fact(culinary27,33,b)",
+  "culinary_fact(culinary28,533,c)",
+  "culinary_fact(culinary29,284,a)",
+  "culinary_fact(culinary30,846,c)",
+  "culinary_fact(culinary31,569,a)",
+  "culinary_fact(culinary32,17,c)",
+  "culinary_fact(culinary33,732,a)",
+  "culinary_fact(culinary34,35,a)",
+  "culinary_fact(culinary35,255,a)",
+  "culinary_fact(culinary36,750,a)",
+  "culinary_fact(culinary37,246,a)",
+  "culinary_fact(culinary38,200,b)",
+  "culinary_fact(culinary39,585,a)",
+  "culinary_link(culinary0,culinary7)",
+  "culinary_link(culinary1,culinary8)",
+  "culinary_link(culinary2,culinary9)",
+  "culinary_link(culinary3,culinary10)",
+  "culinary_link(culinary4,culinary11)",
+  "culinary_link(culinary5,culinary12)"
+ ],
+ "name": "extra_09",
+ "oracles": [],
+ "provides": [
+  "culinary"
+ ],
+ "requires": [
+  "core"
+ ],
+ "rules": [
+  {
+   "add": [
+    "culinary_derived(?Y,?V)"
+   ],
+   "constraints": [],
+   "del": [],
+   "guard": [
+    "culinary_fact(?X,?V,?C)",
+    "culinary_link(?X,?Y)"
+   ],
+   "name": "culinary_infer",
+   "priority": 0,
+   "stratum": 0,
+   "tags": [
+    "culinary"
+   ]
+  },
+  {
+   "add": [
+    "culinary_big(?X)"
+   ],
+   "constraints": [
+    "?V >= 700"
+   ],
+   "del": [],
+   "guard": [
+    "culinary_fact(?X,?V,?C)"
+   ],
+   "name": "culinary_large",
+   "priority": 0,
+   "stratum": 0,
+   "tags": [
+    "culinary"
+   ]
+  }
+ ]
+}

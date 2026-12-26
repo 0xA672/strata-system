@@ -1,0 +1,96 @@
+{
+ "always": false,
+ "facts": [
+  "botany_fact(botany0,692,c)",
+  "botany_fact(botany1,48,a)",
+  "botany_fact(botany2,393,c)",
+  "botany_fact(botany3,961,c)",
+  "botany_fact(botany4,388,c)",
+  "botany_fact(botany5,58,c)",
+  "botany_fact(botany6,322,c)",
+  "botany_fact(botany7,208,c)",
+  "botany_fact(botany8,688,c)",
+  "botany_fact(botany9,541,c)",
+  "botany_fact(botany10,928,c)",
+  "botany_fact(botany11,467,a)",
+  "botany_fact(botany12,792,a)",
+  "botany_fact(botany13,246,b)",
+  "botany_fact(botany14,125,a)",
+  "botany_fact(botany15,22,b)",
+  "botany_fact(botany16,64,a)",
+  "botany_fact(botany17,500,c)",
+  "botany_fact(botany18,276,b)",
+  "botany_fact(botany19,73,c)",
+  "botany_fact(botany20,519,b)",
+  "botany_fact(botany21,466,b)",
+  "botany_fact(botany22,539,b)",
+  "botany_fact(botany23,903,c)",
+  "botany_fact(botany24,642,b)",
+  "botany_fact(botany25,298,b)",
+  "botany_fact(botany26,228,b)",
+  "botany_fact(botany27,13,b)",
+  "botany_fact(botany28,23,b)",
+  "botany_fact(botany29,689,c)",
+  "botany_fact(botany30,439,b)",
+  "botany_fact(botany31,91,c)",
+  "botany_fact(botany32,308,a)",
+  "botany_fact(botany33,816,b)",
+  "botany_fact(botany34,301,c)",
+  "botany_fact(botany35,879,a)",
+  "botany_fact(botany36,641,a)",
+  "botany_fact(botany37,32,a)",
+  "botany_fact(botany38,36,b)",
+  "botany_fact(botany39,666,b)",
+  "botany_link(botany0,botany7)",
+  "botany_link(botany1,botany8)",
+  "botany_link(botany2,botany9)",
+  "botany_link(botany3,botany10)",
+  "botany_link(botany4,botany11)",
+  "botany_link(botany5,botany12)"
+ ],
+ "name": "extra_01",
+ "oracles": [],
+ "provides": [
+  "botany"
+ ],
+ "requires": [
+  "core"
+ ],
+ "rules": [
+  {
+   "add": [
+    "botany_derived(?Y,?V)"
+   ],
+   "constraints": [],
+   "del": [],
+   "guard": [
+    "botany_fact(?X,?V,?C)",
+    "botany_link(?X,?Y)"
+   ],
+   "name": "botany_infer",
+   "priority": 0,
+   "stratum": 0,
+   "tags": [
+    "botany"
+   ]
+  },
+  {
+   "add": [
+    "botany_big(?X)"
+   ],
+   "constraints": [
+    "?V >= 700"
+   ],
+   "del": [],
+   "guard": [
+    "botany_fact(?X,?V,?C)"
+   ],
+   "name": "botany_large",
+   "priority": 0,
+   "stratum": 0,
+   "tags": [
+    "botany"
+   ]
+  }
+ ]
+}

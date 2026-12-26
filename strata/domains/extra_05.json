@@ -1,0 +1,96 @@
+{
+ "always": false,
+ "facts": [
+  "literature_fact(literature0,118,c)",
+  "literature_fact(literature1,265,b)",
+  "literature_fact(literature2,282,a)",
+  "literature_fact(literature3,223,c)",
+  "literature_fact(literature4,649,a)",
+  "literature_fact(literature5,913,b)",
+  "literature_fact(literature6,809,c)",
+  "literature_fact(literature7,853,c)",
+  "literature_fact(literature8,11,c)",
+  "literature_fact(literature9,255,b)",
+  "literature_fact(literature10,793,c)",
+  "literature_fact(literature11,820,a)",
+  "literature_fact(literature12,169,c)",
+  "literature_fact(literature13,489,a)",
+  "literature_fact(literature14,293,a)",
+  "literature_fact(literature15,498,a)",
+  "literature_fact(literature16,291,a)",
+  "literature_fact(literature17,910,b)",
+  "literature_fact(literature18,529,a)",
+  "literature_fact(literature19,674,c)",
+  "literature_fact(literature20,956,c)",
+  "literature_fact(literature21,351,b)",
+  "literature_fact(literature22,241,c)",
+  "literature_fact(literature23,551,b)",
+  "literature_fact(literature24,231,b)",
+  "literature_fact(literature25,492,a)",
+  "literature_fact(literature26,284,b)",
+  "literature_fact(literature27,292,b)",
+  "literature_fact(literature28,275,a)",
+  "literature_fact(literature29,218,a)",
+  "literature_fact(literature30,571,c)",
+  "literature_fact(literature31,146,a)",
+  "literature_fact(literature32,594,b)",
+  "literature_fact(literature33,984,c)",
+  "literature_fact(literature34,232,a)",
+  "literature_fact(literature35,888,a)",
+  "literature_fact(literature36,331,a)",
+  "literature_fact(literature37,678,b)",
+  "literature_fact(literature38,572,c)",
+  "literature_fact(literature39,762,b)",
+  "literature_link(literature0,literature7)",
+  "literature_link(literature1,literature8)",
+  "literature_link(literature2,literature9)",
+  "literature_link(literature3,literature10)",
+  "literature_link(literature4,literature11)",
+  "literature_link(literature5,literature12)"
+ ],
+ "name": "extra_05",
+ "oracles": [],
+ "provides": [
+  "literature"
+ ],
+ "requires": [
+  "core"
+ ],
+ "rules": [
+  {
+   "add": [
+    "literature_derived(?Y,?V)"
+   ],
+   "constraints": [],
+   "del": [],
+   "guard": [
+    "literature_fact(?X,?V,?C)",
+    "literature_link(?X,?Y)"
+   ],
+   "name": "literature_infer",
+   "priority": 0,
+   "stratum": 0,
+   "tags": [
+    "literature"
+   ]
+  },
+  {
+   "add": [
+    "literature_big(?X)"
+   ],
+   "constraints": [
+    "?V >= 700"
+   ],
+   "del": [],
+   "guard": [
+    "literature_fact(?X,?V,?C)"
+   ],
+   "name": "literature_large",
+   "priority": 0,
+   "stratum": 0,
+   "tags": [
+    "literature"
+   ]
+  }
+ ]
+}

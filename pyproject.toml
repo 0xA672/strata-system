@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "strata-substrate"
+version = "1.0.0"
+description = "STRATA: a deterministic, incrementally maintained symbolic intelligence substrate with a compatible OpenAI endpoint"
+requires-python = ">=3.10"
+readme = "README.md"
+license = {text = "MIT"}
+dependencies = []
+
+[project.optional-dependencies]
+endpoint = []
+dev = ["httpx", "matplotlib"]
+
+[project.scripts]
+strata = "strata.cli:main"
+
+[tool.setuptools]
+packages = ["strata"]
+
+[tool.setuptools.package-data]
+strata = ["domains/*.json"]

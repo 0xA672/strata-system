@@ -1,0 +1,96 @@
+{
+ "always": false,
+ "facts": [
+  "geology_fact(geology0,40,a)",
+  "geology_fact(geology1,929,a)",
+  "geology_fact(geology2,358,b)",
+  "geology_fact(geology3,559,b)",
+  "geology_fact(geology4,358,a)",
+  "geology_fact(geology5,747,c)",
+  "geology_fact(geology6,69,b)",
+  "geology_fact(geology7,982,b)",
+  "geology_fact(geology8,429,c)",
+  "geology_fact(geology9,172,c)",
+  "geology_fact(geology10,78,c)",
+  "geology_fact(geology11,534,c)",
+  "geology_fact(geology12,117,b)",
+  "geology_fact(geology13,99,a)",
+  "geology_fact(geology14,724,b)",
+  "geology_fact(geology15,743,b)",
+  "geology_fact(geology16,918,c)",
+  "geology_fact(geology17,39,a)",
+  "geology_fact(geology18,335,c)",
+  "geology_fact(geology19,354,b)",
+  "geology_fact(geology20,196,b)",
+  "geology_fact(geology21,842,a)",
+  "geology_fact(geology22,180,a)",
+  "geology_fact(geology23,632,c)",
+  "geology_fact(geology24,260,c)",
+  "geology_fact(geology25,838,a)",
+  "geology_fact(geology26,242,a)",
+  "geology_fact(geology27,936,a)",
+  "geology_fact(geology28,465,c)",
+  "geology_fact(geology29,131,c)",
+  "geology_fact(geology30,930,a)",
+  "geology_fact(geology31,321,b)",
+  "geology_fact(geology32,227,a)",
+  "geology_fact(geology33,443,c)",
+  "geology_fact(geology34,841,c)",
+  "geology_fact(geology35,556,b)",
+  "geology_fact(geology36,523,c)",
+  "geology_fact(geology37,736,a)",
+  "geology_fact(geology38,622,c)",
+  "geology_fact(geology39,747,c)",
+  "geology_link(geology0,geology7)",
+  "geology_link(geology1,geology8)",
+  "geology_link(geology2,geology9)",
+  "geology_link(geology3,geology10)",
+  "geology_link(geology4,geology11)",
+  "geology_link(geology5,geology12)"
+ ],
+ "name": "extra_13",
+ "oracles": [],
+ "provides": [
+  "geology"
+ ],
+ "requires": [
+  "core"
+ ],
+ "rules": [
+  {
+   "add": [
+    "geology_derived(?Y,?V)"
+   ],
+   "constraints": [],
+   "del": [],
+   "guard": [
+    "geology_fact(?X,?V,?C)",
+    "geology_link(?X,?Y)"
+   ],
+   "name": "geology_infer",
+   "priority": 0,
+   "stratum": 0,
+   "tags": [
+    "geology"
+   ]
+  },
+  {
+   "add": [
+    "geology_big(?X)"
+   ],
+   "constraints": [
+    "?V >= 700"
+   ],
+   "del": [],
+   "guard": [
+    "geology_fact(?X,?V,?C)"
+   ],
+   "name": "geology_large",
+   "priority": 0,
+   "stratum": 0,
+   "tags": [
+    "geology"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "always": false,
+ "facts": [
+  "astronomy_fact(astronomy0,216,b)",
+  "astronomy_fact(astronomy1,546,a)",
+  "astronomy_fact(astronomy2,764,b)",
+  "astronomy_fact(astronomy3,77,a)",
+  "astronomy_fact(astronomy4,303,a)",
+  "astronomy_fact(astronomy5,309,b)",
+  "astronomy_fact(astronomy6,982,a)",
+  "astronomy_fact(astronomy7,506,a)",
+  "astronomy_fact(astronomy8,407,c)",
+  "astronomy_fact(astronomy9,131,a)",
+  "astronomy_fact(astronomy10,388,a)",
+  "astronomy_fact(astronomy11,338,c)",
+  "astronomy_fact(astronomy12,45,b)",
+  "astronomy_fact(astronomy13,337,a)",
+  "astronomy_fact(astronomy14,126,c)",
+  "astronomy_fact(astronomy15,260,a)",
+  "astronomy_fact(astronomy16,161,a)",
+  "astronomy_fact(astronomy17,209,c)",
+  "astronomy_fact(astronomy18,731,c)",
+  "astronomy_fact(astronomy19,933,c)",
+  "astronomy_fact(astronomy20,128,a)",
+  "astronomy_fact(astronomy21,135,c)",
+  "astronomy_fact(astronomy22,927,b)",
+  "astronomy_fact(astronomy23,220,a)",
+  "astronomy_fact(astronomy24,939,b)",
+  "astronomy_fact(astronomy25,298,b)",
+  "astronomy_fact(astronomy26,532,c)",
+  "astronomy_fact(astronomy27,296,c)",
+  "astronomy_fact(astronomy28,373,c)",
+  "astronomy_fact(astronomy29,297,a)",
+  "astronomy_fact(astronomy30,813,a)",
+  "astronomy_fact(astronomy31,520,c)",
+  "astronomy_fact(astronomy32,932,a)",
+  "astronomy_fact(astronomy33,41,a)",
+  "astronomy_fact(astronomy34,921,a)",
+  "astronomy_fact(astronomy35,327,b)",
+  "astronomy_fact(astronomy36,494,c)",
+  "astronomy_fact(astronomy37,92,c)",
+  "astronomy_fact(astronomy38,409,a)",
+  "astronomy_fact(astronomy39,211,a)",
+  "astronomy_link(astronomy0,astronomy7)",
+  "astronomy_link(astronomy1,astronomy8)",
+  "astronomy_link(astronomy2,astronomy9)",
+  "astronomy_link(astronomy3,astronomy10)",
+  "astronomy_link(astronomy4,astronomy11)",
+  "astronomy_link(astronomy5,astronomy12)"
+ ],
+ "name": "extra_00",
+ "oracles": [],
+ "provides": [
+  "astronomy"
+ ],
+ "requires": [
+  "core"
+ ],
+ "rules": [
+  {
+   "add": [
+    "astronomy_derived(?Y,?V)"
+   ],
+   "constraints": [],
+   "del": [],
+   "guard": [
+    "astronomy_fact(?X,?V,?C)",
+    "astronomy_link(?X,?Y)"
+   ],
+   "name": "astronomy_infer",
+   "priority": 0,
+   "stratum": 0,
+   "tags": [
+    "astronomy"
+   ]
+  },
+  {
+   "add": [
+    "astronomy_big(?X)"
+   ],
+   "constraints": [
+    "?V >= 700"
+   ],
+   "del": [],
+   "guard": [
+    "astronomy_fact(?X,?V,?C)"
+   ],
+   "name": "astronomy_large",
+   "priority": 0,
+   "stratum": 0,
+   "tags": [
+    "astronomy"
+   ]
+  }
+ ]
+}

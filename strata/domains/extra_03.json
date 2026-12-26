@@ -1,0 +1,96 @@
+{
+ "always": false,
+ "facts": [
+  "geography_fact(geography0,601,a)",
+  "geography_fact(geography1,742,c)",
+  "geography_fact(geography2,801,b)",
+  "geography_fact(geography3,645,c)",
+  "geography_fact(geography4,154,b)",
+  "geography_fact(geography5,984,a)",
+  "geography_fact(geography6,957,a)",
+  "geography_fact(geography7,752,a)",
+  "geography_fact(geography8,473,b)",
+  "geography_fact(geography9,106,c)",
+  "geography_fact(geography10,787,a)",
+  "geography_fact(geography11,354,c)",
+  "geography_fact(geography12,553,b)",
+  "geography_fact(geography13,853,c)",
+  "geography_fact(geography14,888,b)",
+  "geography_fact(geography15,337,a)",
+  "geography_fact(geography16,84,c)",
+  "geography_fact(geography17,446,a)",
+  "geography_fact(geography18,142,b)",
+  "geography_fact(geography19,95,c)",
+  "geography_fact(geography20,438,c)",
+  "geography_fact(geography21,311,b)",
+  "geography_fact(geography22,161,c)",
+  "geography_fact(geography23,966,a)",
+  "geography_fact(geography24,876,a)",
+  "geography_fact(geography25,749,c)",
+  "geography_fact(geography26,199,a)",
+  "geography_fact(geography27,946,c)",
+  "geography_fact(geography28,717,c)",
+  "geography_fact(geography29,507,b)",
+  "geography_fact(geography30,492,b)",
+  "geography_fact(geography31,298,b)",
+  "geography_fact(geography32,265,c)",
+  "geography_fact(geography33,995,a)",
+  "geography_fact(geography34,179,b)",
+  "geography_fact(geography35,484,b)",
+  "geography_fact(geography36,894,b)",
+  "geography_fact(geography37,721,b)",
+  "geography_fact(geography38,354,b)",
+  "geography_fact(geography39,592,a)",
+  "geography_link(geography0,geography7)",
+  "geography_link(geography1,geography8)",
+  "geography_link(geography2,geography9)",
+  "geography_link(geography3,geography10)",
+  "geography_link(geography4,geography11)",
+  "geography_link(geography5,geography12)"
+ ],
+ "name": "extra_03",
+ "oracles": [],
+ "provides": [
+  "geography"
+ ],
+ "requires": [
+  "core"
+ ],
+ "rules": [
+  {
+   "add": [
+    "geography_derived(?Y,?V)"
+   ],
+   "constraints": [],
+   "del": [],
+   "guard": [
+    "geography_fact(?X,?V,?C)",
+    "geography_link(?X,?Y)"
+   ],
+   "name": "geography_infer",
+   "priority": 0,
+   "stratum": 0,
+   "tags": [
+    "geography"
+   ]
+  },
+  {
+   "add": [
+    "geography_big(?X)"
+   ],
+   "constraints": [
+    "?V >= 700"
+   ],
+   "del": [],
+   "guard": [
+    "geography_fact(?X,?V,?C)"
+   ],
+   "name": "geography_large",
+   "priority": 0,
+   "stratum": 0,
+   "tags": [
+    "geography"
+   ]
+  }
+ ]
+}

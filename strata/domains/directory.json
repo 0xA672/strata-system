@@ -1,0 +1,242 @@
+{
+ "always": false,
+ "facts": [
+  "employee(alice,payments,designer)",
+  "skill(alice,kubernetes)",
+  "skill(alice,go)",
+  "skill(alice,sql)",
+  "contact(alice,alice@example.com,555-1000)",
+  "employee(bob,infra,engineer)",
+  "skill(bob,go)",
+  "skill(bob,figma)",
+  "skill(bob,postgres)",
+  "contact(bob,bob@example.com,555-1001)",
+  "employee(chen,infra,designer)",
+  "skill(chen,rust)",
+  "skill(chen,sql)",
+  "skill(chen,kubernetes)",
+  "contact(chen,chen@example.com,555-1002)",
+  "employee(dana,design,designer)",
+  "skill(dana,sql)",
+  "skill(dana,python)",
+  "contact(dana,dana@example.com,555-1003)",
+  "employee(erin,infra,analyst)",
+  "skill(erin,rust)",
+  "skill(erin,postgres)",
+  "skill(erin,kubernetes)",
+  "contact(erin,erin@example.com,555-1004)",
+  "employee(frank,payments,analyst)",
+  "skill(frank,go)",
+  "skill(frank,sql)",
+  "contact(frank,frank@example.com,555-1005)",
+  "employee(staff00,payments,analyst)",
+  "skill(staff00,python)",
+  "contact(staff00,staff00@example.com,555-2000)",
+  "employee(staff01,data,engineer)",
+  "skill(staff01,python)",
+  "skill(staff01,go)",
+  "contact(staff01,staff01@example.com,555-2001)",
+  "employee(staff02,payments,analyst)",
+  "skill(staff02,figma)",
+  "contact(staff02,staff02@example.com,555-2002)",
+  "employee(staff03,data,designer)",
+  "skill(staff03,figma)",
+  "contact(staff03,staff03@example.com,555-2003)",
+  "employee(staff04,payments,lead)",
+  "skill(staff04,postgres)",
+  "skill(staff04,python)",
+  "skill(staff04,kubernetes)",
+  "contact(staff04,staff04@example.com,555-2004)",
+  "employee(staff05,infra,engineer)",
+  "skill(staff05,sql)",
+  "skill(staff05,figma)",
+  "skill(staff05,rust)",
+  "contact(staff05,staff05@example.com,555-2005)",
+  "employee(staff06,infra,designer)",
+  "skill(staff06,python)",
+  "skill(staff06,sql)",
+  "contact(staff06,staff06@example.com,555-2006)",
+  "employee(staff07,payments,analyst)",
+  "skill(staff07,figma)",
+  "skill(staff07,go)",
+  "contact(staff07,staff07@example.com,555-2007)",
+  "employee(staff08,payments,analyst)",
+  "skill(staff08,figma)",
+  "skill(staff08,kubernetes)",
+  "skill(staff08,postgres)",
+  "contact(staff08,staff08@example.com,555-2008)",
+  "employee(staff09,design,analyst)",
+  "skill(staff09,rust)",
+  "skill(staff09,sql)",
+  "contact(staff09,staff09@example.com,555-2009)",
+  "employee(staff10,infra,lead)",
+  "skill(staff10,go)",
+  "skill(staff10,postgres)",
+  "contact(staff10,staff10@example.com,555-2010)",
+  "employee(staff11,payments,analyst)",
+  "skill(staff11,figma)",
+  "skill(staff11,sql)",
+  "skill(staff11,kubernetes)",
+  "contact(staff11,staff11@example.com,555-2011)",
+  "employee(staff12,design,analyst)",
+  "skill(staff12,go)",
+  "contact(staff12,staff12@example.com,555-2012)",
+  "employee(staff13,data,designer)",
+  "skill(staff13,sql)",
+  "contact(staff13,staff13@example.com,555-2013)",
+  "employee(staff14,payments,analyst)",
+  "skill(staff14,kubernetes)",
+  "skill(staff14,sql)",
+  "skill(staff14,rust)",
+  "contact(staff14,staff14@example.com,555-2014)",
+  "employee(staff15,data,lead)",
+  "skill(staff15,postgres)",
+  "contact(staff15,staff15@example.com,555-2015)",
+  "employee(staff16,payments,lead)",
+  "skill(staff16,postgres)",
+  "skill(staff16,python)",
+  "contact(staff16,staff16@example.com,555-2016)",
+  "employee(staff17,data,engineer)",
+  "skill(staff17,kubernetes)",
+  "skill(staff17,postgres)",
+  "contact(staff17,staff17@example.com,555-2017)",
+  "oncall(staff14,payments,2026-12-28)",
+  "oncall(dana,payments,2026-12-29)",
+  "oncall(alice,payments,2026-12-30)",
+  "oncall(staff06,payments,2026-12-31)",
+  "oncall(erin,payments,2027-01-01)",
+  "oncall(staff02,infra,2026-12-28)",
+  "oncall(staff03,infra,2026-12-29)",
+  "oncall(erin,infra,2026-12-30)",
+  "oncall(staff17,infra,2026-12-31)",
+  "oncall(staff10,infra,2027-01-01)",
+  "oncall(staff03,design,2026-12-28)",
+  "oncall(staff15,design,2026-12-29)",
+  "oncall(erin,design,2026-12-30)",
+  "oncall(staff13,design,2026-12-31)",
+  "oncall(staff13,design,2027-01-01)",
+  "oncall(staff11,data,2026-12-28)",
+  "oncall(staff01,data,2026-12-29)",
+  "oncall(staff08,data,2026-12-30)",
+  "oncall(bob,data,2026-12-31)",
+  "oncall(staff07,data,2027-01-01)",
+  "room(room0,20,3)",
+  "room(room1,8,2)",
+  "room(room2,12,4)",
+  "room(room3,20,2)",
+  "room(room4,20,1)",
+  "room(room5,20,1)",
+  "room(room6,12,4)",
+  "room(room7,8,2)",
+  "device(laptop7,laptop,alice)",
+  "device(phone3,phone,bob)",
+  "device(tablet2,tablet,chen)",
+  "skill(alice,postgres)",
+  "oncall(alice,payments,2026-12-28)",
+  "oncall(alice,payments,2026-12-29)",
+  "oncall(alice,payments,2026-12-30)",
+  "oncall(alice,payments,2026-12-31)",
+  "required_skill(payments,postgres)",
+  "required_skill(infra,kubernetes)",
+  "required_skill(data,sql)"
+ ],
+ "name": "directory",
+ "oracles": [
+  "org_stats"
+ ],
+ "provides": [
+  "directory",
+  "org"
+ ],
+ "requires": [
+  "core"
+ ],
+ "rules": [
+  {
+   "add": [
+    "qualified_oncall(?T,?D,?P)"
+   ],
+   "constraints": [],
+   "del": [],
+   "guard": [
+    "oncall(?P,?T,?D)",
+    "skill(?P,?S)",
+    "required_skill(?T,?S)"
+   ],
+   "name": "qualified_oncall",
+   "priority": 0,
+   "stratum": 0,
+   "tags": [
+    "directory"
+   ]
+  },
+  {
+   "add": [
+    "member(?P,?T)"
+   ],
+   "constraints": [],
+   "del": [],
+   "guard": [
+    "employee(?P,?T,?R)"
+   ],
+   "name": "team_member",
+   "priority": 0,
+   "stratum": 0,
+   "tags": [
+    "directory"
+   ]
+  },
+  {
+   "add": [
+    "contactable(?P,?E)"
+   ],
+   "constraints": [],
+   "del": [],
+   "guard": [
+    "employee(?P,?T,?R)",
+    "contact(?P,?E,?Ph)"
+   ],
+   "name": "contactable",
+   "priority": 0,
+   "stratum": 0,
+   "tags": [
+    "directory"
+   ]
+  },
+  {
+   "add": [
+    "room_ok(?R,?G)"
+   ],
+   "constraints": [
+    "?C >= ?N"
+   ],
+   "del": [],
+   "guard": [
+    "room(?R,?C,?F)",
+    "headcount_need(?G,?N)"
+   ],
+   "name": "room_fits",
+   "priority": 0,
+   "stratum": 0,
+   "tags": [
+    "directory"
+   ]
+  },
+  {
+   "add": [
+    "org_reported(?T)"
+   ],
+   "constraints": [],
+   "del": [],
+   "guard": [
+    "org_count(?T,?N)"
+   ],
+   "name": "org_reported",
+   "priority": 0,
+   "stratum": 0,
+   "tags": [
+    "org"
+   ]
+  }
+ ]
+}

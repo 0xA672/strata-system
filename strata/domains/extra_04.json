@@ -1,0 +1,96 @@
+{
+ "always": false,
+ "facts": [
+  "music_fact(music0,731,c)",
+  "music_fact(music1,407,a)",
+  "music_fact(music2,559,a)",
+  "music_fact(music3,704,c)",
+  "music_fact(music4,595,a)",
+  "music_fact(music5,362,b)",
+  "music_fact(music6,31,c)",
+  "music_fact(music7,449,b)",
+  "music_fact(music8,333,c)",
+  "music_fact(music9,876,b)",
+  "music_fact(music10,233,b)",
+  "music_fact(music11,111,a)",
+  "music_fact(music12,930,b)",
+  "music_fact(music13,425,c)",
+  "music_fact(music14,71,a)",
+  "music_fact(music15,590,c)",
+  "music_fact(music16,566,c)",
+  "music_fact(music17,682,a)",
+  "music_fact(music18,21,a)",
+  "music_fact(music19,802,b)",
+  "music_fact(music20,146,c)",
+  "music_fact(music21,774,b)",
+  "music_fact(music22,142,c)",
+  "music_fact(music23,380,c)",
+  "music_fact(music24,610,c)",
+  "music_fact(music25,262,a)",
+  "music_fact(music26,879,b)",
+  "music_fact(music27,11,c)",
+  "music_fact(music28,528,a)",
+  "music_fact(music29,963,a)",
+  "music_fact(music30,881,a)",
+  "music_fact(music31,473,c)",
+  "music_fact(music32,784,a)",
+  "music_fact(music33,207,c)",
+  "music_fact(music34,239,b)",
+  "music_fact(music35,102,c)",
+  "music_fact(music36,250,b)",
+  "music_fact(music37,801,a)",
+  "music_fact(music38,255,a)",
+  "music_fact(music39,775,b)",
+  "music_link(music0,music7)",
+  "music_link(music1,music8)",
+  "music_link(music2,music9)",
+  "music_link(music3,music10)",
+  "music_link(music4,music11)",
+  "music_link(music5,music12)"
+ ],
+ "name": "extra_04",
+ "oracles": [],
+ "provides": [
+  "music"
+ ],
+ "requires": [
+  "core"
+ ],
+ "rules": [
+  {
+   "add": [
+    "music_derived(?Y,?V)"
+   ],
+   "constraints": [],
+   "del": [],
+   "guard": [
+    "music_fact(?X,?V,?C)",
+    "music_link(?X,?Y)"
+   ],
+   "name": "music_infer",
+   "priority": 0,
+   "stratum": 0,
+   "tags": [
+    "music"
+   ]
+  },
+  {
+   "add": [
+    "music_big(?X)"
+   ],
+   "constraints": [
+    "?V >= 700"
+   ],
+   "del": [],
+   "guard": [
+    "music_fact(?X,?V,?C)"
+   ],
+   "name": "music_large",
+   "priority": 0,
+   "stratum": 0,
+   "tags": [
+    "music"
+   ]
+  }
+ ]
+}

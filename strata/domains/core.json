@@ -1,0 +1,52 @@
+{
+ "always": true,
+ "facts": [
+  "timegrid(15)",
+  "today(2026-12-26)",
+  "currency(cny)",
+  "system(strata)",
+  "version(1)"
+ ],
+ "name": "core",
+ "oracles": [],
+ "provides": [
+  "core"
+ ],
+ "requires": [
+  "core"
+ ],
+ "rules": [
+  {
+   "add": [
+    "weekend(?D)"
+   ],
+   "constraints": [],
+   "del": [],
+   "guard": [
+    "day_type(?D,weekend)"
+   ],
+   "name": "weekend_from_daytype",
+   "priority": 0,
+   "stratum": 0,
+   "tags": [
+    "core"
+   ]
+  },
+  {
+   "add": [
+    "weekday(?D)"
+   ],
+   "constraints": [],
+   "del": [],
+   "guard": [
+    "day_type(?D,weekday)"
+   ],
+   "name": "weekday_from_daytype",
+   "priority": 0,
+   "stratum": 0,
+   "tags": [
+    "core"
+   ]
+  }
+ ]
+}

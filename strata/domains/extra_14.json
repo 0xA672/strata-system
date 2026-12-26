@@ -1,0 +1,96 @@
+{
+ "always": false,
+ "facts": [
+  "philately_fact(philately0,176,c)",
+  "philately_fact(philately1,345,b)",
+  "philately_fact(philately2,323,c)",
+  "philately_fact(philately3,162,a)",
+  "philately_fact(philately4,750,c)",
+  "philately_fact(philately5,101,c)",
+  "philately_fact(philately6,13,a)",
+  "philately_fact(philately7,958,a)",
+  "philately_fact(philately8,964,c)",
+  "philately_fact(philately9,55,c)",
+  "philately_fact(philately10,249,a)",
+  "philately_fact(philately11,977,a)",
+  "philately_fact(philately12,914,c)",
+  "philately_fact(philately13,496,b)",
+  "philately_fact(philately14,587,b)",
+  "philately_fact(philately15,157,b)",
+  "philately_fact(philately16,829,b)",
+  "philately_fact(philately17,779,b)",
+  "philately_fact(philately18,127,c)",
+  "philately_fact(philately19,425,b)",
+  "philately_fact(philately20,841,b)",
+  "philately_fact(philately21,815,b)",
+  "philately_fact(philately22,895,c)",
+  "philately_fact(philately23,159,b)",
+  "philately_fact(philately24,417,c)",
+  "philately_fact(philately25,839,c)",
+  "philately_fact(philately26,383,b)",
+  "philately_fact(philately27,302,a)",
+  "philately_fact(philately28,708,c)",
+  "philately_fact(philately29,73,c)",
+  "philately_fact(philately30,729,a)",
+  "philately_fact(philately31,942,c)",
+  "philately_fact(philately32,850,c)",
+  "philately_fact(philately33,638,a)",
+  "philately_fact(philately34,898,a)",
+  "philately_fact(philately35,737,b)",
+  "philately_fact(philately36,427,a)",
+  "philately_fact(philately37,607,a)",
+  "philately_fact(philately38,513,c)",
+  "philately_fact(philately39,236,a)",
+  "philately_link(philately0,philately7)",
+  "philately_link(philately1,philately8)",
+  "philately_link(philately2,philately9)",
+  "philately_link(philately3,philately10)",
+  "philately_link(philately4,philately11)",
+  "philately_link(philately5,philately12)"
+ ],
+ "name": "extra_14",
+ "oracles": [],
+ "provides": [
+  "philately"
+ ],
+ "requires": [
+  "core"
+ ],
+ "rules": [
+  {
+   "add": [
+    "philately_derived(?Y,?V)"
+   ],
+   "constraints": [],
+   "del": [],
+   "guard": [
+    "philately_fact(?X,?V,?C)",
+    "philately_link(?X,?Y)"
+   ],
+   "name": "philately_infer",
+   "priority": 0,
+   "stratum": 0,
+   "tags": [
+    "philately"
+   ]
+  },
+  {
+   "add": [
+    "philately_big(?X)"
+   ],
+   "constraints": [
+    "?V >= 700"
+   ],
+   "del": [],
+   "guard": [
+    "philately_fact(?X,?V,?C)"
+   ],
+   "name": "philately_large",
+   "priority": 0,
+   "stratum": 0,
+   "tags": [
+    "philately"
+   ]
+  }
+ ]
+}

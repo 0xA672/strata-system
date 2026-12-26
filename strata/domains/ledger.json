@@ -1,0 +1,218 @@
+{
+ "always": false,
+ "facts": [
+  "account(alice)",
+  "account(bob)",
+  "account(chen)",
+  "account(dana)",
+  "account(erin)",
+  "account(frank)",
+  "tx(t000,alice,12,2027-01-01,entertainment)",
+  "tx(t001,erin,240,2026-12-28,food)",
+  "tx(t002,bob,18,2026-12-30,food)",
+  "tx(t003,alice,24,2026-12-31,utilities)",
+  "tx(t004,chen,88,2027-01-01,groceries)",
+  "tx(t005,bob,35,2026-12-30,food)",
+  "tx(t006,erin,1250,2026-12-30,groceries)",
+  "tx(t007,chen,18,2026-12-28,rent)",
+  "tx(t008,erin,24,2026-12-28,food)",
+  "tx(t009,erin,88,2026-12-28,transport)",
+  "tx(t010,dana,24,2026-12-31,groceries)",
+  "tx(t011,frank,1250,2026-12-30,groceries)",
+  "tx(t012,frank,35,2026-12-29,entertainment)",
+  "tx(t013,chen,120,2026-12-30,utilities)",
+  "tx(t014,erin,120,2026-12-28,rent)",
+  "tx(t015,bob,120,2027-01-01,food)",
+  "tx(t016,erin,1250,2027-01-01,transport)",
+  "tx(t017,dana,360,2026-12-28,entertainment)",
+  "tx(t018,frank,1250,2026-12-31,rent)",
+  "tx(t019,chen,360,2026-12-29,utilities)",
+  "tx(t020,bob,12,2026-12-29,transport)",
+  "tx(t021,erin,88,2026-12-29,entertainment)",
+  "tx(t022,erin,120,2027-01-01,transport)",
+  "tx(t023,chen,24,2026-12-30,groceries)",
+  "tx(t024,erin,60,2026-12-31,groceries)",
+  "tx(t025,alice,88,2027-01-01,groceries)",
+  "tx(t026,frank,24,2026-12-31,food)",
+  "tx(t027,chen,12,2026-12-28,rent)",
+  "tx(t028,chen,18,2026-12-31,utilities)",
+  "tx(t029,frank,18,2026-12-31,rent)",
+  "tx(t030,frank,1250,2026-12-28,entertainment)",
+  "tx(t031,frank,240,2026-12-29,food)",
+  "tx(t032,chen,1250,2026-12-28,groceries)",
+  "tx(t033,dana,60,2026-12-29,utilities)",
+  "tx(t034,dana,120,2026-12-30,food)",
+  "tx(t035,alice,240,2026-12-28,transport)",
+  "tx(t036,bob,60,2026-12-30,rent)",
+  "tx(t037,alice,360,2026-12-31,entertainment)",
+  "tx(t038,chen,24,2026-12-29,groceries)",
+  "tx(t039,chen,12,2026-12-31,groceries)",
+  "tx(t040,alice,18,2027-01-01,transport)",
+  "tx(t041,frank,88,2026-12-31,rent)",
+  "tx(t042,frank,240,2027-01-01,food)",
+  "tx(t043,erin,1250,2026-12-28,food)",
+  "tx(t044,bob,60,2026-12-28,groceries)",
+  "tx(t045,bob,240,2026-12-28,food)",
+  "tx(t046,erin,120,2027-01-01,food)",
+  "tx(t047,chen,24,2026-12-31,entertainment)",
+  "tx(t048,bob,60,2026-12-31,groceries)",
+  "tx(t049,frank,60,2026-12-31,transport)",
+  "tx(t050,alice,240,2026-12-29,entertainment)",
+  "tx(t051,erin,88,2026-12-30,utilities)",
+  "tx(t052,erin,1250,2026-12-28,utilities)",
+  "tx(t053,chen,1250,2026-12-28,groceries)",
+  "tx(t054,bob,120,2026-12-29,utilities)",
+  "tx(t055,erin,60,2026-12-31,transport)",
+  "tx(t056,alice,120,2026-12-28,groceries)",
+  "tx(t057,chen,24,2026-12-31,utilities)",
+  "tx(t058,alice,12,2026-12-31,utilities)",
+  "tx(t059,chen,12,2026-12-29,food)",
+  "tx(t060,frank,60,2026-12-28,utilities)",
+  "tx(t061,chen,360,2026-12-29,food)",
+  "tx(t062,chen,18,2026-12-30,utilities)",
+  "tx(t063,frank,12,2026-12-28,food)",
+  "tx(t064,alice,18,2026-12-28,rent)",
+  "tx(t065,erin,24,2026-12-29,entertainment)",
+  "tx(t066,erin,240,2027-01-01,food)",
+  "tx(t067,bob,18,2026-12-30,entertainment)",
+  "tx(t068,dana,48,2026-12-28,utilities)",
+  "tx(t069,frank,18,2026-12-31,transport)",
+  "tx(t070,chen,24,2026-12-31,rent)",
+  "tx(t071,bob,18,2027-01-01,food)",
+  "tx(t072,dana,360,2026-12-31,transport)",
+  "tx(t073,dana,240,2026-12-30,utilities)",
+  "tx(t074,alice,60,2026-12-29,rent)",
+  "tx(t075,dana,12,2026-12-28,rent)",
+  "tx(t076,alice,240,2026-12-29,food)",
+  "tx(t077,alice,12,2026-12-30,rent)",
+  "tx(t078,chen,240,2026-12-28,rent)",
+  "tx(t079,chen,1250,2026-12-31,food)",
+  "tx(t080,alice,88,2026-12-31,groceries)",
+  "tx(t081,chen,1250,2027-01-01,food)",
+  "tx(t082,alice,18,2026-12-29,rent)",
+  "tx(t083,chen,60,2026-12-29,food)",
+  "tx(t084,dana,120,2026-12-31,transport)",
+  "tx(t085,dana,12,2026-12-31,groceries)",
+  "tx(t086,erin,1250,2027-01-01,utilities)",
+  "tx(t087,erin,88,2027-01-01,utilities)",
+  "tx(t088,dana,120,2026-12-30,utilities)",
+  "tx(t089,alice,48,2026-12-31,food)",
+  "tx(t090,erin,360,2026-12-31,entertainment)",
+  "tx(t091,frank,1250,2026-12-29,transport)",
+  "tx(t092,erin,24,2027-01-01,transport)",
+  "tx(t093,alice,120,2026-12-29,food)",
+  "tx(t094,erin,24,2026-12-29,groceries)",
+  "tx(t095,dana,120,2026-12-31,groceries)",
+  "tx(t096,frank,12,2026-12-30,utilities)",
+  "tx(t097,erin,1250,2026-12-30,utilities)",
+  "tx(t098,alice,240,2027-01-01,groceries)",
+  "tx(t099,dana,120,2026-12-30,rent)",
+  "tx(t100,bob,18,2027-01-01,groceries)",
+  "tx(t101,bob,88,2027-01-01,food)",
+  "tx(t102,chen,360,2026-12-30,rent)",
+  "tx(t103,dana,360,2026-12-31,transport)",
+  "tx(t104,bob,88,2026-12-28,groceries)",
+  "tx(t105,chen,60,2026-12-31,entertainment)",
+  "tx(t106,frank,240,2026-12-30,utilities)",
+  "tx(t107,frank,360,2026-12-31,transport)",
+  "tx(t108,erin,18,2027-01-01,rent)",
+  "tx(t109,dana,60,2027-01-01,rent)",
+  "tx(t110,chen,240,2026-12-29,entertainment)",
+  "tx(t111,alice,12,2026-12-31,food)",
+  "tx(t112,frank,240,2027-01-01,groceries)",
+  "tx(t113,erin,35,2027-01-01,groceries)",
+  "tx(t114,frank,24,2026-12-29,rent)",
+  "tx(t115,erin,240,2026-12-29,entertainment)",
+  "tx(t116,chen,360,2027-01-01,groceries)",
+  "tx(t117,alice,360,2026-12-28,rent)",
+  "tx(t118,alice,24,2026-12-29,food)",
+  "tx(t119,dana,24,2026-12-29,entertainment)",
+  "category(food)",
+  "category(transport)",
+  "category(groceries)",
+  "category(utilities)",
+  "category(entertainment)",
+  "category(rent)"
+ ],
+ "name": "ledger",
+ "oracles": [
+  "split_bill",
+  "ledger_stats"
+ ],
+ "provides": [
+  "ledger",
+  "finance"
+ ],
+ "requires": [
+  "core"
+ ],
+ "rules": [
+  {
+   "add": [
+    "spend(?Id,?P,?A,?C)"
+   ],
+   "constraints": [],
+   "del": [],
+   "guard": [
+    "tx(?Id,?P,?A,?D,?C)"
+   ],
+   "name": "tx_is_spend",
+   "priority": 0,
+   "stratum": 0,
+   "tags": [
+    "ledger"
+   ]
+  },
+  {
+   "add": [
+    "large_spend(?Id,?P,?A)"
+   ],
+   "constraints": [
+    "?A >= 200"
+   ],
+   "del": [],
+   "guard": [
+    "tx(?Id,?P,?A,?D,?C)"
+   ],
+   "name": "large_spend",
+   "priority": 0,
+   "stratum": 0,
+   "tags": [
+    "ledger"
+   ]
+  },
+  {
+   "add": [
+    "settled(?R)"
+   ],
+   "constraints": [],
+   "del": [],
+   "guard": [
+    "check(?R,?T)"
+   ],
+   "name": "bill_settled",
+   "priority": 0,
+   "stratum": 0,
+   "tags": [
+    "finance"
+   ]
+  },
+  {
+   "add": [
+    "expense_report(?R,?P,?A)"
+   ],
+   "constraints": [],
+   "del": [],
+   "guard": [
+    "check(?R,?T)",
+    "balance(?P,?A)"
+   ],
+   "name": "expense_report",
+   "priority": 0,
+   "stratum": 0,
+   "tags": [
+    "finance"
+   ]
+  }
+ ]
+}

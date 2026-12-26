@@ -1,0 +1,96 @@
+{
+ "always": false,
+ "facts": [
+  "sports_fact(sports0,862,a)",
+  "sports_fact(sports1,627,a)",
+  "sports_fact(sports2,561,b)",
+  "sports_fact(sports3,254,b)",
+  "sports_fact(sports4,140,c)",
+  "sports_fact(sports5,306,c)",
+  "sports_fact(sports6,939,c)",
+  "sports_fact(sports7,245,c)",
+  "sports_fact(sports8,738,b)",
+  "sports_fact(sports9,976,c)",
+  "sports_fact(sports10,913,b)",
+  "sports_fact(sports11,443,b)",
+  "sports_fact(sports12,213,c)",
+  "sports_fact(sports13,484,b)",
+  "sports_fact(sports14,982,b)",
+  "sports_fact(sports15,955,b)",
+  "sports_fact(sports16,732,a)",
+  "sports_fact(sports17,811,b)",
+  "sports_fact(sports18,364,c)",
+  "sports_fact(sports19,165,a)",
+  "sports_fact(sports20,950,c)",
+  "sports_fact(sports21,828,a)",
+  "sports_fact(sports22,986,a)",
+  "sports_fact(sports23,564,b)",
+  "sports_fact(sports24,969,a)",
+  "sports_fact(sports25,122,a)",
+  "sports_fact(sports26,284,b)",
+  "sports_fact(sports27,979,a)",
+  "sports_fact(sports28,112,c)",
+  "sports_fact(sports29,511,c)",
+  "sports_fact(sports30,940,a)",
+  "sports_fact(sports31,405,c)",
+  "sports_fact(sports32,960,c)",
+  "sports_fact(sports33,498,a)",
+  "sports_fact(sports34,793,a)",
+  "sports_fact(sports35,970,b)",
+  "sports_fact(sports36,384,c)",
+  "sports_fact(sports37,504,a)",
+  "sports_fact(sports38,880,b)",
+  "sports_fact(sports39,555,b)",
+  "sports_link(sports0,sports7)",
+  "sports_link(sports1,sports8)",
+  "sports_link(sports2,sports9)",
+  "sports_link(sports3,sports10)",
+  "sports_link(sports4,sports11)",
+  "sports_link(sports5,sports12)"
+ ],
+ "name": "extra_02",
+ "oracles": [],
+ "provides": [
+  "sports"
+ ],
+ "requires": [
+  "core"
+ ],
+ "rules": [
+  {
+   "add": [
+    "sports_derived(?Y,?V)"
+   ],
+   "constraints": [],
+   "del": [],
+   "guard": [
+    "sports_fact(?X,?V,?C)",
+    "sports_link(?X,?Y)"
+   ],
+   "name": "sports_infer",
+   "priority": 0,
+   "stratum": 0,
+   "tags": [
+    "sports"
+   ]
+  },
+  {
+   "add": [
+    "sports_big(?X)"
+   ],
+   "constraints": [
+    "?V >= 700"
+   ],
+   "del": [],
+   "guard": [
+    "sports_fact(?X,?V,?C)"
+   ],
+   "name": "sports_large",
+   "priority": 0,
+   "stratum": 0,
+   "tags": [
+    "sports"
+   ]
+  }
+ ]
+}

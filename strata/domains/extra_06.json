@@ -1,0 +1,96 @@
+{
+ "always": false,
+ "facts": [
+  "chemistry_fact(chemistry0,447,c)",
+  "chemistry_fact(chemistry1,825,c)",
+  "chemistry_fact(chemistry2,120,c)",
+  "chemistry_fact(chemistry3,191,c)",
+  "chemistry_fact(chemistry4,526,a)",
+  "chemistry_fact(chemistry5,326,b)",
+  "chemistry_fact(chemistry6,103,c)",
+  "chemistry_fact(chemistry7,208,a)",
+  "chemistry_fact(chemistry8,582,a)",
+  "chemistry_fact(chemistry9,156,b)",
+  "chemistry_fact(chemistry10,595,a)",
+  "chemistry_fact(chemistry11,982,a)",
+  "chemistry_fact(chemistry12,861,c)",
+  "chemistry_fact(chemistry13,193,a)",
+  "chemistry_fact(chemistry14,179,a)",
+  "chemistry_fact(chemistry15,997,a)",
+  "chemistry_fact(chemistry16,127,c)",
+  "chemistry_fact(chemistry17,300,c)",
+  "chemistry_fact(chemistry18,279,b)",
+  "chemistry_fact(chemistry19,72,c)",
+  "chemistry_fact(chemistry20,460,a)",
+  "chemistry_fact(chemistry21,599,a)",
+  "chemistry_fact(chemistry22,952,b)",
+  "chemistry_fact(chemistry23,213,c)",
+  "chemistry_fact(chemistry24,246,a)",
+  "chemistry_fact(chemistry25,312,c)",
+  "chemistry_fact(chemistry26,471,b)",
+  "chemistry_fact(chemistry27,260,c)",
+  "chemistry_fact(chemistry28,135,b)",
+  "chemistry_fact(chemistry29,818,c)",
+  "chemistry_fact(chemistry30,273,a)",
+  "chemistry_fact(chemistry31,3,a)",
+  "chemistry_fact(chemistry32,753,a)",
+  "chemistry_fact(chemistry33,568,b)",
+  "chemistry_fact(chemistry34,5,a)",
+  "chemistry_fact(chemistry35,670,b)",
+  "chemistry_fact(chemistry36,15,a)",
+  "chemistry_fact(chemistry37,5,b)",
+  "chemistry_fact(chemistry38,625,b)",
+  "chemistry_fact(chemistry39,88,b)",
+  "chemistry_link(chemistry0,chemistry7)",
+  "chemistry_link(chemistry1,chemistry8)",
+  "chemistry_link(chemistry2,chemistry9)",
+  "chemistry_link(chemistry3,chemistry10)",
+  "chemistry_link(chemistry4,chemistry11)",
+  "chemistry_link(chemistry5,chemistry12)"
+ ],
+ "name": "extra_06",
+ "oracles": [],
+ "provides": [
+  "chemistry"
+ ],
+ "requires": [
+  "core"
+ ],
+ "rules": [
+  {
+   "add": [
+    "chemistry_derived(?Y,?V)"
+   ],
+   "constraints": [],
+   "del": [],
+   "guard": [
+    "chemistry_fact(?X,?V,?C)",
+    "chemistry_link(?X,?Y)"
+   ],
+   "name": "chemistry_infer",
+   "priority": 0,
+   "stratum": 0,
+   "tags": [
+    "chemistry"
+   ]
+  },
+  {
+   "add": [
+    "chemistry_big(?X)"
+   ],
+   "constraints": [
+    "?V >= 700"
+   ],
+   "del": [],
+   "guard": [
+    "chemistry_fact(?X,?V,?C)"
+   ],
+   "name": "chemistry_large",
+   "priority": 0,
+   "stratum": 0,
+   "tags": [
+    "chemistry"
+   ]
+  }
+ ]
+}

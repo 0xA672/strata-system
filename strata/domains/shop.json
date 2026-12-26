@@ -1,0 +1,101 @@
+{
+ "always": false,
+ "facts": [
+  "offer(greenmart_milk,milk,20,16,greenmart)",
+  "offer(citymarket_milk,milk,16,29,citymarket)",
+  "offer(corner_milk,milk,12,7,corner)",
+  "offer(bulkhouse_milk,milk,5,18,bulkhouse)",
+  "offer(greenmart_bread,bread,13,6,greenmart)",
+  "offer(citymarket_bread,bread,9,23,citymarket)",
+  "offer(corner_bread,bread,9,16,corner)",
+  "offer(greenmart_eggs,eggs,11,4,greenmart)",
+  "offer(citymarket_eggs,eggs,12,12,citymarket)",
+  "offer(corner_eggs,eggs,21,17,corner)",
+  "offer(bulkhouse_eggs,eggs,6,17,bulkhouse)",
+  "offer(citymarket_rice,rice,16,25,citymarket)",
+  "offer(bulkhouse_rice,rice,21,22,bulkhouse)",
+  "offer(greenmart_coffee,coffee,14,29,greenmart)",
+  "offer(citymarket_coffee,coffee,21,19,citymarket)",
+  "offer(corner_coffee,coffee,8,24,corner)",
+  "offer(bulkhouse_coffee,coffee,3,8,bulkhouse)",
+  "offer(greenmart_apples,apples,16,7,greenmart)",
+  "offer(citymarket_apples,apples,5,22,citymarket)",
+  "offer(corner_apples,apples,3,26,corner)",
+  "offer(citymarket_detergent,detergent,10,10,citymarket)",
+  "offer(corner_detergent,detergent,13,7,corner)",
+  "offer(bulkhouse_detergent,detergent,20,29,bulkhouse)",
+  "offer(greenmart_pasta,pasta,19,9,greenmart)",
+  "offer(citymarket_pasta,pasta,21,28,citymarket)",
+  "offer(corner_pasta,pasta,6,7,corner)",
+  "offer(bulkhouse_pasta,pasta,10,21,bulkhouse)",
+  "offer(citymarket_olive_oil,olive_oil,9,12,citymarket)",
+  "offer(bulkhouse_olive_oil,olive_oil,21,30,bulkhouse)",
+  "offer(greenmart_yogurt,yogurt,10,1,greenmart)",
+  "offer(citymarket_yogurt,yogurt,14,14,citymarket)",
+  "offer(corner_yogurt,yogurt,11,29,corner)",
+  "offer(bulkhouse_yogurt,yogurt,19,24,bulkhouse)",
+  "offer(greenmart_tofu,tofu,9,26,greenmart)",
+  "offer(citymarket_tofu,tofu,5,4,citymarket)",
+  "offer(bulkhouse_tofu,tofu,14,12,bulkhouse)",
+  "offer(greenmart_bananas,bananas,12,3,greenmart)",
+  "offer(corner_bananas,bananas,18,0,corner)",
+  "offer(bulkhouse_bananas,bananas,14,14,bulkhouse)",
+  "coupon(greenmart,30,5)",
+  "coupon(citymarket,50,8)",
+  "coupon(bulkhouse,25,3)",
+  "store(greenmart)",
+  "store(citymarket)",
+  "store(corner)",
+  "store(bulkhouse)"
+ ],
+ "name": "shop",
+ "oracles": [
+  "basket"
+ ],
+ "provides": [
+  "shop",
+  "purchase"
+ ],
+ "requires": [
+  "core"
+ ],
+ "rules": [
+  {
+   "add": [
+    "unavailable(?S,?G)"
+   ],
+   "constraints": [
+    "?Q = 0"
+   ],
+   "del": [],
+   "guard": [
+    "offer(?S,?G,?P,?Q,?St)"
+   ],
+   "name": "out_of_stock",
+   "priority": 0,
+   "stratum": 0,
+   "tags": [
+    "purchase"
+   ]
+  },
+  {
+   "add": [
+    "basket_ready(?G)"
+   ],
+   "constraints": [
+    "?C <= ?L"
+   ],
+   "del": [],
+   "guard": [
+    "basket_total(?G,?C)",
+    "budget(?G,?L)"
+   ],
+   "name": "basket_ready",
+   "priority": 0,
+   "stratum": 0,
+   "tags": [
+    "purchase"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "always": false,
+ "facts": [
+  "meteorology_fact(meteorology0,614,c)",
+  "meteorology_fact(meteorology1,849,c)",
+  "meteorology_fact(meteorology2,615,c)",
+  "meteorology_fact(meteorology3,500,c)",
+  "meteorology_fact(meteorology4,679,c)",
+  "meteorology_fact(meteorology5,137,c)",
+  "meteorology_fact(meteorology6,384,b)",
+  "meteorology_fact(meteorology7,923,c)",
+  "meteorology_fact(meteorology8,893,c)",
+  "meteorology_fact(meteorology9,65,b)",
+  "meteorology_fact(meteorology10,259,a)",
+  "meteorology_fact(meteorology11,350,a)",
+  "meteorology_fact(meteorology12,453,b)",
+  "meteorology_fact(meteorology13,617,a)",
+  "meteorology_fact(meteorology14,986,c)",
+  "meteorology_fact(meteorology15,643,c)",
+  "meteorology_fact(meteorology16,231,a)",
+  "meteorology_fact(meteorology17,990,a)",
+  "meteorology_fact(meteorology18,411,a)",
+  "meteorology_fact(meteorology19,308,c)",
+  "meteorology_fact(meteorology20,358,c)",
+  "meteorology_fact(meteorology21,74,b)",
+  "meteorology_fact(meteorology22,581,c)",
+  "meteorology_fact(meteorology23,689,a)",
+  "meteorology_fact(meteorology24,283,b)",
+  "meteorology_fact(meteorology25,784,a)",
+  "meteorology_fact(meteorology26,655,c)",
+  "meteorology_fact(meteorology27,520,b)",
+  "meteorology_fact(meteorology28,464,b)",
+  "meteorology_fact(meteorology29,514,c)",
+  "meteorology_fact(meteorology30,601,a)",
+  "meteorology_fact(meteorology31,553,b)",
+  "meteorology_fact(meteorology32,209,c)",
+  "meteorology_fact(meteorology33,613,a)",
+  "meteorology_fact(meteorology34,974,a)",
+  "meteorology_fact(meteorology35,425,c)",
+  "meteorology_fact(meteorology36,231,c)",
+  "meteorology_fact(meteorology37,654,b)",
+  "meteorology_fact(meteorology38,707,b)",
+  "meteorology_fact(meteorology39,394,c)",
+  "meteorology_link(meteorology0,meteorology7)",
+  "meteorology_link(meteorology1,meteorology8)",
+  "meteorology_link(meteorology2,meteorology9)",
+  "meteorology_link(meteorology3,meteorology10)",
+  "meteorology_link(meteorology4,meteorology11)",
+  "meteorology_link(meteorology5,meteorology12)"
+ ],
+ "name": "extra_07",
+ "oracles": [],
+ "provides": [
+  "meteorology"
+ ],
+ "requires": [
+  "core"
+ ],
+ "rules": [
+  {
+   "add": [
+    "meteorology_derived(?Y,?V)"
+   ],
+   "constraints": [],
+   "del": [],
+   "guard": [
+    "meteorology_fact(?X,?V,?C)",
+    "meteorology_link(?X,?Y)"
+   ],
+   "name": "meteorology_infer",
+   "priority": 0,
+   "stratum": 0,
+   "tags": [
+    "meteorology"
+   ]
+  },
+  {
+   "add": [
+    "meteorology_big(?X)"
+   ],
+   "constraints": [
+    "?V >= 700"
+   ],
+   "del": [],
+   "guard": [
+    "meteorology_fact(?X,?V,?C)"
+   ],
+   "name": "meteorology_large",
+   "priority": 0,
+   "stratum": 0,
+   "tags": [
+    "meteorology"
+   ]
+  }
+ ]
+}

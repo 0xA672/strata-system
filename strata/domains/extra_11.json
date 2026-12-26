@@ -1,0 +1,96 @@
+{
+ "always": false,
+ "facts": [
+  "maritime_fact(maritime0,767,b)",
+  "maritime_fact(maritime1,522,a)",
+  "maritime_fact(maritime2,640,a)",
+  "maritime_fact(maritime3,971,c)",
+  "maritime_fact(maritime4,783,c)",
+  "maritime_fact(maritime5,266,c)",
+  "maritime_fact(maritime6,340,a)",
+  "maritime_fact(maritime7,609,c)",
+  "maritime_fact(maritime8,910,b)",
+  "maritime_fact(maritime9,79,b)",
+  "maritime_fact(maritime10,386,b)",
+  "maritime_fact(maritime11,106,a)",
+  "maritime_fact(maritime12,388,a)",
+  "maritime_fact(maritime13,935,b)",
+  "maritime_fact(maritime14,786,c)",
+  "maritime_fact(maritime15,268,c)",
+  "maritime_fact(maritime16,655,a)",
+  "maritime_fact(maritime17,591,c)",
+  "maritime_fact(maritime18,234,a)",
+  "maritime_fact(maritime19,882,b)",
+  "maritime_fact(maritime20,210,b)",
+  "maritime_fact(maritime21,614,c)",
+  "maritime_fact(maritime22,964,a)",
+  "maritime_fact(maritime23,60,b)",
+  "maritime_fact(maritime24,420,c)",
+  "maritime_fact(maritime25,83,c)",
+  "maritime_fact(maritime26,300,a)",
+  "maritime_fact(maritime27,701,b)",
+  "maritime_fact(maritime28,184,b)",
+  "maritime_fact(maritime29,832,a)",
+  "maritime_fact(maritime30,237,c)",
+  "maritime_fact(maritime31,952,c)",
+  "maritime_fact(maritime32,982,b)",
+  "maritime_fact(maritime33,114,c)",
+  "maritime_fact(maritime34,504,c)",
+  "maritime_fact(maritime35,632,b)",
+  "maritime_fact(maritime36,466,a)",
+  "maritime_fact(maritime37,127,a)",
+  "maritime_fact(maritime38,259,a)",
+  "maritime_fact(maritime39,115,c)",
+  "maritime_link(maritime0,maritime7)",
+  "maritime_link(maritime1,maritime8)",
+  "maritime_link(maritime2,maritime9)",
+  "maritime_link(maritime3,maritime10)",
+  "maritime_link(maritime4,maritime11)",
+  "maritime_link(maritime5,maritime12)"
+ ],
+ "name": "extra_11",
+ "oracles": [],
+ "provides": [
+  "maritime"
+ ],
+ "requires": [
+  "core"
+ ],
+ "rules": [
+  {
+   "add": [
+    "maritime_derived(?Y,?V)"
+   ],
+   "constraints": [],
+   "del": [],
+   "guard": [
+    "maritime_fact(?X,?V,?C)",
+    "maritime_link(?X,?Y)"
+   ],
+   "name": "maritime_infer",
+   "priority": 0,
+   "stratum": 0,
+   "tags": [
+    "maritime"
+   ]
+  },
+  {
+   "add": [
+    "maritime_big(?X)"
+   ],
+   "constraints": [
+    "?V >= 700"
+   ],
+   "del": [],
+   "guard": [
+    "maritime_fact(?X,?V,?C)"
+   ],
+   "name": "maritime_large",
+   "priority": 0,
+   "stratum": 0,
+   "tags": [
+    "maritime"
+   ]
+  }
+ ]
+}

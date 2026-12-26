@@ -1,0 +1,96 @@
+{
+ "always": false,
+ "facts": [
+  "med(vitamin_d,morning,08:00,with_food)",
+  "med(antacid,evening,20:00,empty_stomach)",
+  "med(iron,morning,09:00,empty_stomach)",
+  "slot_time(morning,08:00)",
+  "slot_time(evening,20:00)",
+  "food_window(08:00,10:00)",
+  "food_window(18:00,21:00)",
+  "habit_log(alice,walk,2026-12-28,1)",
+  "habit_log(alice,walk,2026-12-30,1)",
+  "habit_log(alice,walk,2027-01-02,1)",
+  "habit_log(alice,walk,2027-01-03,1)",
+  "habit_log(bob,walk,2026-12-30,1)",
+  "habit_log(bob,walk,2026-12-31,1)",
+  "habit_log(bob,walk,2027-01-01,1)",
+  "habit_log(bob,walk,2027-01-03,1)",
+  "habit_log(chen,walk,2026-12-28,1)",
+  "habit_log(chen,walk,2026-12-29,1)",
+  "habit_log(chen,walk,2026-12-30,1)",
+  "habit_log(chen,walk,2026-12-31,1)",
+  "habit_log(chen,walk,2027-01-01,1)",
+  "habit_log(chen,walk,2027-01-02,1)",
+  "habit(walk)",
+  "habit(stretch)",
+  "conflict(iron,08:00)"
+ ],
+ "name": "habits",
+ "oracles": [
+  "habit_streak"
+ ],
+ "provides": [
+  "habits",
+  "logistics"
+ ],
+ "requires": [
+  "core"
+ ],
+ "rules": [
+  {
+   "add": [
+    "reminder(?M,?T)"
+   ],
+   "constraints": [],
+   "del": [],
+   "guard": [
+    "med(?M,?S,?T,?F)",
+    "slot_time(?S,?T2)",
+    "not conflict(?M,?T)"
+   ],
+   "name": "dose_reminder",
+   "priority": 0,
+   "stratum": 1,
+   "tags": [
+    "habits"
+   ]
+  },
+  {
+   "add": [
+    "food_ok(?M,?F)"
+   ],
+   "constraints": [
+    "to_min(?T) >= to_min(?F)",
+    "to_min(?T) <= to_min(?E)"
+   ],
+   "del": [],
+   "guard": [
+    "med(?M,?S,?T,with_food)",
+    "food_window(?F,?E)"
+   ],
+   "name": "with_food_check",
+   "priority": 0,
+   "stratum": 0,
+   "tags": [
+    "habits"
+   ]
+  },
+  {
+   "add": [
+    "streak_reported(?P,?H)"
+   ],
+   "constraints": [],
+   "del": [],
+   "guard": [
+    "streak(?P,?H,?N)"
+   ],
+   "name": "streak_reported",
+   "priority": 0,
+   "stratum": 0,
+   "tags": [
+    "habits"
+   ]
+  }
+ ]
+}

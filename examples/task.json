@@ -1,0 +1,15 @@
+{
+  "id": "demo",
+  "family": "scheduling",
+  "assert": [
+    "meeting_request(req1,45,2026-12-28,2026-12-30,alice:bob:chen)"
+  ],
+  "goal": [
+    "slot_found(req1)"
+  ],
+  "query": "optimal_slot(req1,?D,?S,?E)",
+  "tags": [
+    "calendar",
+    "scheduling"
+  ]
+}

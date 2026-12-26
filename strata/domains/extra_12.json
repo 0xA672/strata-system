@@ -1,0 +1,96 @@
+{
+ "always": false,
+ "facts": [
+  "entomology_fact(entomology0,136,b)",
+  "entomology_fact(entomology1,927,c)",
+  "entomology_fact(entomology2,53,c)",
+  "entomology_fact(entomology3,324,b)",
+  "entomology_fact(entomology4,182,c)",
+  "entomology_fact(entomology5,162,a)",
+  "entomology_fact(entomology6,619,a)",
+  "entomology_fact(entomology7,80,c)",
+  "entomology_fact(entomology8,441,c)",
+  "entomology_fact(entomology9,585,a)",
+  "entomology_fact(entomology10,833,b)",
+  "entomology_fact(entomology11,401,c)",
+  "entomology_fact(entomology12,359,c)",
+  "entomology_fact(entomology13,784,b)",
+  "entomology_fact(entomology14,591,a)",
+  "entomology_fact(entomology15,791,a)",
+  "entomology_fact(entomology16,770,a)",
+  "entomology_fact(entomology17,646,a)",
+  "entomology_fact(entomology18,979,b)",
+  "entomology_fact(entomology19,48,c)",
+  "entomology_fact(entomology20,1,b)",
+  "entomology_fact(entomology21,210,b)",
+  "entomology_fact(entomology22,982,b)",
+  "entomology_fact(entomology23,187,b)",
+  "entomology_fact(entomology24,339,c)",
+  "entomology_fact(entomology25,642,b)",
+  "entomology_fact(entomology26,548,a)",
+  "entomology_fact(entomology27,520,b)",
+  "entomology_fact(entomology28,353,a)",
+  "entomology_fact(entomology29,924,b)",
+  "entomology_fact(entomology30,363,c)",
+  "entomology_fact(entomology31,858,a)",
+  "entomology_fact(entomology32,695,a)",
+  "entomology_fact(entomology33,208,a)",
+  "entomology_fact(entomology34,69,a)",
+  "entomology_fact(entomology35,941,c)",
+  "entomology_fact(entomology36,328,a)",
+  "entomology_fact(entomology37,969,a)",
+  "entomology_fact(entomology38,897,b)",
+  "entomology_fact(entomology39,984,b)",
+  "entomology_link(entomology0,entomology7)",
+  "entomology_link(entomology1,entomology8)",
+  "entomology_link(entomology2,entomology9)",
+  "entomology_link(entomology3,entomology10)",
+  "entomology_link(entomology4,entomology11)",
+  "entomology_link(entomology5,entomology12)"
+ ],
+ "name": "extra_12",
+ "oracles": [],
+ "provides": [
+  "entomology"
+ ],
+ "requires": [
+  "core"
+ ],
+ "rules": [
+  {
+   "add": [
+    "entomology_derived(?Y,?V)"
+   ],
+   "constraints": [],
+   "del": [],
+   "guard": [
+    "entomology_fact(?X,?V,?C)",
+    "entomology_link(?X,?Y)"
+   ],
+   "name": "entomology_infer",
+   "priority": 0,
+   "stratum": 0,
+   "tags": [
+    "entomology"
+   ]
+  },
+  {
+   "add": [
+    "entomology_big(?X)"
+   ],
+   "constraints": [
+    "?V >= 700"
+   ],
+   "del": [],
+   "guard": [
+    "entomology_fact(?X,?V,?C)"
+   ],
+   "name": "entomology_large",
+   "priority": 0,
+   "stratum": 0,
+   "tags": [
+    "entomology"
+   ]
+  }
+ ]
+}

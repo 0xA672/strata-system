@@ -1,0 +1,96 @@
+{
+ "always": false,
+ "facts": [
+  "architecture_fact(architecture0,694,a)",
+  "architecture_fact(architecture1,435,a)",
+  "architecture_fact(architecture2,123,a)",
+  "architecture_fact(architecture3,642,b)",
+  "architecture_fact(architecture4,188,c)",
+  "architecture_fact(architecture5,459,c)",
+  "architecture_fact(architecture6,249,c)",
+  "architecture_fact(architecture7,463,c)",
+  "architecture_fact(architecture8,220,b)",
+  "architecture_fact(architecture9,435,b)",
+  "architecture_fact(architecture10,492,c)",
+  "architecture_fact(architecture11,181,c)",
+  "architecture_fact(architecture12,467,b)",
+  "architecture_fact(architecture13,509,a)",
+  "architecture_fact(architecture14,909,c)",
+  "architecture_fact(architecture15,433,b)",
+  "architecture_fact(architecture16,645,a)",
+  "architecture_fact(architecture17,765,a)",
+  "architecture_fact(architecture18,734,b)",
+  "architecture_fact(architecture19,337,a)",
+  "architecture_fact(architecture20,739,b)",
+  "architecture_fact(architecture21,930,c)",
+  "architecture_fact(architecture22,64,a)",
+  "architecture_fact(architecture23,74,b)",
+  "architecture_fact(architecture24,898,c)",
+  "architecture_fact(architecture25,54,c)",
+  "architecture_fact(architecture26,627,a)",
+  "architecture_fact(architecture27,11,b)",
+  "architecture_fact(architecture28,283,c)",
+  "architecture_fact(architecture29,796,b)",
+  "architecture_fact(architecture30,755,a)",
+  "architecture_fact(architecture31,851,a)",
+  "architecture_fact(architecture32,336,c)",
+  "architecture_fact(architecture33,25,c)",
+  "architecture_fact(architecture34,179,a)",
+  "architecture_fact(architecture35,648,b)",
+  "architecture_fact(architecture36,580,a)",
+  "architecture_fact(architecture37,571,c)",
+  "architecture_fact(architecture38,11,c)",
+  "architecture_fact(architecture39,617,b)",
+  "architecture_link(architecture0,architecture7)",
+  "architecture_link(architecture1,architecture8)",
+  "architecture_link(architecture2,architecture9)",
+  "architecture_link(architecture3,architecture10)",
+  "architecture_link(architecture4,architecture11)",
+  "architecture_link(architecture5,architecture12)"
+ ],
+ "name": "extra_10",
+ "oracles": [],
+ "provides": [
+  "architecture"
+ ],
+ "requires": [
+  "core"
+ ],
+ "rules": [
+  {
+   "add": [
+    "architecture_derived(?Y,?V)"
+   ],
+   "constraints": [],
+   "del": [],
+   "guard": [
+    "architecture_fact(?X,?V,?C)",
+    "architecture_link(?X,?Y)"
+   ],
+   "name": "architecture_infer",
+   "priority": 0,
+   "stratum": 0,
+   "tags": [
+    "architecture"
+   ]
+  },
+  {
+   "add": [
+    "architecture_big(?X)"
+   ],
+   "constraints": [
+    "?V >= 700"
+   ],
+   "del": [],
+   "guard": [
+    "architecture_fact(?X,?V,?C)"
+   ],
+   "name": "architecture_large",
+   "priority": 0,
+   "stratum": 0,
+   "tags": [
+    "architecture"
+   ]
+  }
+ ]
+}

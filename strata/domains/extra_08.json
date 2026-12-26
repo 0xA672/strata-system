@@ -1,0 +1,96 @@
+{
+ "always": false,
+ "facts": [
+  "linguistics_fact(linguistics0,157,a)",
+  "linguistics_fact(linguistics1,823,c)",
+  "linguistics_fact(linguistics2,108,b)",
+  "linguistics_fact(linguistics3,466,a)",
+  "linguistics_fact(linguistics4,458,b)",
+  "linguistics_fact(linguistics5,439,b)",
+  "linguistics_fact(linguistics6,44,c)",
+  "linguistics_fact(linguistics7,680,b)",
+  "linguistics_fact(linguistics8,422,b)",
+  "linguistics_fact(linguistics9,534,c)",
+  "linguistics_fact(linguistics10,361,b)",
+  "linguistics_fact(linguistics11,284,c)",
+  "linguistics_fact(linguistics12,885,b)",
+  "linguistics_fact(linguistics13,87,c)",
+  "linguistics_fact(linguistics14,894,a)",
+  "linguistics_fact(linguistics15,137,a)",
+  "linguistics_fact(linguistics16,836,c)",
+  "linguistics_fact(linguistics17,436,b)",
+  "linguistics_fact(linguistics18,139,c)",
+  "linguistics_fact(linguistics19,898,a)",
+  "linguistics_fact(linguistics20,68,a)",
+  "linguistics_fact(linguistics21,578,b)",
+  "linguistics_fact(linguistics22,73,a)",
+  "linguistics_fact(linguistics23,62,c)",
+  "linguistics_fact(linguistics24,687,a)",
+  "linguistics_fact(linguistics25,3,b)",
+  "linguistics_fact(linguistics26,699,c)",
+  "linguistics_fact(linguistics27,490,b)",
+  "linguistics_fact(linguistics28,561,a)",
+  "linguistics_fact(linguistics29,450,a)",
+  "linguistics_fact(linguistics30,317,b)",
+  "linguistics_fact(linguistics31,159,a)",
+  "linguistics_fact(linguistics32,966,a)",
+  "linguistics_fact(linguistics33,320,c)",
+  "linguistics_fact(linguistics34,113,a)",
+  "linguistics_fact(linguistics35,861,b)",
+  "linguistics_fact(linguistics36,172,b)",
+  "linguistics_fact(linguistics37,830,c)",
+  "linguistics_fact(linguistics38,703,a)",
+  "linguistics_fact(linguistics39,63,b)",
+  "linguistics_link(linguistics0,linguistics7)",
+  "linguistics_link(linguistics1,linguistics8)",
+  "linguistics_link(linguistics2,linguistics9)",
+  "linguistics_link(linguistics3,linguistics10)",
+  "linguistics_link(linguistics4,linguistics11)",
+  "linguistics_link(linguistics5,linguistics12)"
+ ],
+ "name": "extra_08",
+ "oracles": [],
+ "provides": [
+  "linguistics"
+ ],
+ "requires": [
+  "core"
+ ],
+ "rules": [
+  {
+   "add": [
+    "linguistics_derived(?Y,?V)"
+   ],
+   "constraints": [],
+   "del": [],
+   "guard": [
+    "linguistics_fact(?X,?V,?C)",
+    "linguistics_link(?X,?Y)"
+   ],
+   "name": "linguistics_infer",
+   "priority": 0,
+   "stratum": 0,
+   "tags": [
+    "linguistics"
+   ]
+  },
+  {
+   "add": [
+    "linguistics_big(?X)"
+   ],
+   "constraints": [
+    "?V >= 700"
+   ],
+   "del": [],
+   "guard": [
+    "linguistics_fact(?X,?V,?C)"
+   ],
+   "name": "linguistics_large",
+   "priority": 0,
+   "stratum": 0,
+   "tags": [
+    "linguistics"
+   ]
+  }
+ ]
+}
