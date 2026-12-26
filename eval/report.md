@@ -1,27 +1,27 @@
 # STRATA evaluation report
 
-Generated on 2026-12-26 20:15:15 · Python 3.12.12 · Linux-6.6.69-cube.guest.3.3.1.2-gb0027f4cd117-x86_64-with-glibc2.35 · 3 CPUs · 4.62 GB RAM (ordinary hardware, no GPU)
+Generated on 2026-12-26 22:11:29 · Python 3.12.12 · Linux-6.6.69-cube.guest.3.3.1.2-gb0027f4cd117-x86_64-with-glibc2.35 · 3 CPUs · 4.62 GB RAM (ordinary hardware, no GPU)
 
 ## Headline
 
-On **57 everyday tasks** spanning scheduling, finance, meal planning, shopping, routing, directory queries and habit logistics, the shipped substrate solves **57/57 (100.0%)**, including **100.0%** of tasks requiring multi-step composition. Median task latency **5.9 ms**, p95 **21.03 ms**, with **23.8 join probes** per task and **100.0%** proof-weave integrity. Cold start is **92.26 ms**, peak process RSS **23.5 MB**.
+On **57 everyday tasks** spanning scheduling, finance, meal planning, shopping, routing, directory queries and habit logistics, the shipped substrate solves **57/57 (100.0%)**, including **100.0%** of tasks requiring multi-step composition. Median task latency **10.315 ms**, p95 **33.351 ms**, with **23.8 join probes** per task and **100.0%** proof-weave integrity. Cold start is **66.71 ms**, peak process RSS **23.8 MB**.
 
 ## Systems compared
 
 | System | Accuracy | Compositional | p50 ms | p95 ms | Join probes/task | Cold ms | CPU ms total |
 |---|---|---|---|---|---|---|---|
-| `strata-incremental` | 100.0% | 100.0% | 5.9 | 21.03 | 23.8 | 92.26 | 769 |
-| `strata-naive` | 100.0% | 100.0% | 12.682 | 29.503 | 22419.4 | 127.48 | 1348 |
-| `strata-cold` | 100.0% | 100.0% | 128.69 | 169.951 | 189.5 | 0.01 | 3163 |
-| `strata-unscoped` | 100.0% | 100.0% | 19.498 | 30.941 | 6.3 | 828.47 | 2769 |
-| `flat-lookup` | 1.75% | 0.0% | 7.716 | 8.475 | 0 | 116.02 | 703 |
+| `strata-incremental` | 100.0% | 100.0% | 10.315 | 33.351 | 23.8 | 66.71 | 1125 |
+| `strata-naive` | 100.0% | 100.0% | 20.396 | 39.049 | 22419.4 | 58.99 | 1724 |
+| `strata-cold` | 100.0% | 100.0% | 81.684 | 98.463 | 189.5 | 0.01 | 3821 |
+| `strata-unscoped` | 100.0% | 100.0% | 18.963 | 34.14 | 6.3 | 942.64 | 2455 |
+| `flat-lookup` | 1.75% | 0.0% | 14.483 | 14.988 | 0 | 56.53 | 989 |
 
 - `strata-naive`: same knowledge, same certified solvers, full fixpoint recomputation instead of delta joins. Measures the incremental-maintenance gain.
 - `strata-cold`: a fresh runtime per task. Measures amortisation of knowledge reuse.
 - `strata-unscoped`: all 24 knowledge modules active at once (scoped activation suppressed). Measures the value of scoped activation.
 - `flat-lookup`: classical flat fact store with exact pattern lookup, no rules, oracles, planning or proofs. Capability floor for non-compositional reasoning.
 
-**Incremental advantage:** 942.0x fewer join probes per task than full recomputation, and 2.1x median latency. **Scoped activation:** 23.7 active modules vs 3.9 for the scoped system; unscoped activation materialises far more state. **Reuse:** cold-start 128.7 ms median vs 5.9 ms steady state.
+**Incremental advantage:** 942.0x fewer join probes per task than full recomputation, and 2.0x median latency. **Scoped activation:** 23.7 active modules vs 3.9 for the scoped system; unscoped activation materialises far more state. **Reuse:** cold-start 81.7 ms median vs 10.3 ms steady state.
 
 Charts in `eval/figures/` plot latency and join probes on a log scale; the `flat-lookup` bar at 1 is the log-scale floor for its true value of 0 probes.
 
@@ -47,10 +47,10 @@ A local fact change touches 4 nodes and 1 join probes on average; full recomputa
 
 | Extra shards | Modules | Lenses | Cold ms | Task ms | Join probes | Active modules |
 |---|---|---|---|---|---|---|
-| 0 | 9 | 762 | 184.5 | 6.31 | 26 | 4 |
-| 5 | 14 | 1002 | 177.79 | 8.33 | 26 | 4 |
-| 10 | 19 | 1242 | 139.63 | 5.94 | 26 | 4 |
-| 15 | 24 | 1482 | 242.71 | 5.69 | 26 | 4 |
+| 0 | 9 | 762 | 64.77 | 7.95 | 26 | 4 |
+| 5 | 14 | 1002 | 80.66 | 9.05 | 26 | 4 |
+| 10 | 19 | 1242 | 88.68 | 8.09 | 26 | 4 |
+| 15 | 24 | 1482 | 115.05 | 8.32 | 26 | 4 |
 
 Loading extra independent shards increases cold-start load time but leaves steady-state task latency, join probes and the active computation unchanged — the whole system never participates in any single computation.
 

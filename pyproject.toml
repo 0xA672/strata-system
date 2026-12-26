@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "strata-substrate"
-version = "1.0.0"
+version = "1.1.0"
 description = "STRATA: a deterministic, incrementally maintained symbolic intelligence substrate with a compatible OpenAI endpoint"
 requires-python = ">=3.10"
 readme = "README.md"

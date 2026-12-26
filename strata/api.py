@@ -10,7 +10,10 @@ Drop-in surface for existing agent harnesses:
   POST /v1/strata/learn         trace-compression induction
   GET  /v1/strata/state
   GET  /v1/strata/proof?q=...
-  GET  /health
+  GET  /v1/strata/capabilities      GET  /v1/strata/examples
+  GET  /v1/strata/snapshot         POST /v1/strata/snapshot  (restore)
+  POST /v1/strata/batch
+  GET  /health                     GET  /  (built-in web console)
 
 Function-calling integration: when `tools` are supplied and no tool result has
 been posted yet, STRATA resolves the request to a composition of certified
@@ -68,11 +71,21 @@ class StrataHandler(BaseHTTPRequestHandler):
         self.end_headers()
         self.wfile.write(b)
 
+    def _html(self, text, status=200):
+        b = text.encode("utf-8")
+        self.send_response(status)
+        self.send_header("Content-Type", "text/html; charset=utf-8")
+        self.send_header("Access-Control-Allow-Origin", "*")
+        self.send_header("Content-Length", str(len(b)))
+        self.end_headers()
+        self.wfile.write(b)
+
     def _sse(self, chunks):
         self.send_response(200)
         self.send_header("Content-Type", "text/event-stream; charset=utf-8")
         self.send_header("Cache-Control", "no-cache")
         self.send_header("Access-Control-Allow-Origin", "*")
+        self.send_header("Access-Control-Allow-Headers", "*")
         self.end_headers()
         for c in chunks:
             self.wfile.write(("data: " + json.dumps(c, ensure_ascii=False) + "\n\n").encode())
@@ -92,8 +105,8 @@ class StrataHandler(BaseHTTPRequestHandler):
         raw = self.rfile.read(n) if n else b"{}"
         try:
             return json.loads(raw or b"{}")
-        except Exception:
-            return {}
+        except Exception as e:
+            raise ValueError(f"invalid JSON body: {e}")
 
     # ------------------------------------------------------------------
     def do_GET(self):
@@ -108,10 +121,23 @@ class StrataHandler(BaseHTTPRequestHandler):
                 {"id": "strata-1-fast", "object": "model", "created": 0,
                  "owned_by": "strata", "description": "alias, scoped activation only"},
             ]})
-        if u.path in ("/health", "/"):
+        if u.path == "/health":
             return self._send({"status": "ok", "system": "strata", "state": S.engine.state()})
+        if u.path in ("/", "/console", "/docs"):
+            from .console import console_html
+            return self._html(console_html())
         if u.path == "/v1/strata/state":
             return self._send(S.state())
+        if u.path == "/v1/strata/capabilities":
+            data = S.capabilities()
+            return self._send({"object": "list", "count": len(data), "data": data,
+                               "help": "type 'help' or 'show examples' in chat"})
+        if u.path == "/v1/strata/examples":
+            return self._send({"object": "list", "data":
+                               [{"id": c["id"], "example": c["example"]}
+                                for c in S.capabilities() if c["category"] != "meta"]})
+        if u.path == "/v1/strata/snapshot":
+            return self._send(S.snapshot())
         if u.path == "/v1/strata/proof":
             try:
                 return self._send(S.prove(q.get("q", [""])[0]))
@@ -122,7 +148,10 @@ class StrataHandler(BaseHTTPRequestHandler):
     # ------------------------------------------------------------------
     def do_POST(self):
         u = urlparse(self.path)
-        b = self._body()
+        try:
+            b = self._body()
+        except ValueError as e:
+            return self._send({"error": {"message": str(e), "type": "invalid_request_error"}}, 400)
         S = StrataHandler.system
         try:
             if u.path == "/v1/chat/completions":
@@ -137,7 +166,21 @@ class StrataHandler(BaseHTTPRequestHandler):
                                           tags=b.get("tags", [])))
             if u.path == "/v1/strata/learn":
                 return self._send(S.learn())
+            if u.path == "/v1/strata/batch":
+                return self._send(S.batch(b.get("tasks", []), keep=bool(b.get("keep", False))))
+            if u.path == "/v1/strata/snapshot":
+                snap = b.get("snapshot")
+                if not isinstance(snap, dict):
+                    return self._send({"error": {"message": "expected {\"snapshot\": {...}}",
+                                                 "type": "invalid_request_error"}}, 400)
+                try:
+                    return self._send(S.restore(snap))
+                except ValueError as e:
+                    return self._send({"error": {"message": f"snapshot refused: {e}",
+                                                 "type": "invalid_request_error"}}, 400)
             return self._send({"error": {"message": "unknown path", "type": "invalid_request_error"}}, 404)
+        except ValueError as e:
+            return self._send({"error": {"message": str(e), "type": "invalid_request_error"}}, 400)
         except Exception as e:
             return self._send({"error": {"message": f"{type(e).__name__}: {e}",
                                          "type": "server_error",
@@ -295,5 +338,6 @@ def serve(host="127.0.0.1", port=8077, system: Strata | None = None):
     srv = ThreadingHTTPServer((host, port), StrataHandler)
     srv.daemon_threads = True
     print(f"STRATA OpenAI-compatible endpoint on http://{host}:{port}/v1", flush=True)
+    print(f"STRATA web console on http://{host}:{port}/", flush=True)
     srv.serve_forever()
     return srv

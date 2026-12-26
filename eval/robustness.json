@@ -1,0 +1,1004 @@
+{
+ "before": {
+  "parser": "legacy",
+  "prompts": 45,
+  "grounded": 10,
+  "verified": 10,
+  "out_of_scope_guesses": 0,
+  "families": {
+   "scheduling": {
+    "n": 8,
+    "verified": 1
+   },
+   "finance": {
+    "n": 10,
+    "verified": 0
+   },
+   "meal": {
+    "n": 3,
+    "verified": 1
+   },
+   "purchase": {
+    "n": 3,
+    "verified": 2
+   },
+   "routing": {
+    "n": 4,
+    "verified": 0
+   },
+   "org": {
+    "n": 6,
+    "verified": 0
+   },
+   "logistics": {
+    "n": 5,
+    "verified": 4
+   },
+   "meta": {
+    "n": 4,
+    "verified": 0
+   },
+   "query": {
+    "n": 1,
+    "verified": 1
+   },
+   "update": {
+    "n": 1,
+    "verified": 1
+   }
+  },
+  "rows": [
+   {
+    "family": "scheduling",
+    "prompt": "can you find 45 mins for alice and bob between 2026-12-28 and 2026-12-30?",
+    "template": null,
+    "grounded": false,
+    "verified": false,
+    "why": "only 0 results",
+    "ms": 0.61,
+    "answers": 0
+   },
+   {
+    "family": "scheduling",
+    "prompt": "Find a 45-minute slot for Alice, Bob and Chen from 2026-12-28 to 2026-12-30.",
+    "template": "cal.find_slot",
+    "grounded": true,
+    "verified": true,
+    "why": "ok",
+    "ms": 8.27,
+    "answers": 1
+   },
+   {
+    "family": "scheduling",
+    "prompt": "I need a 1 hour slot for alice and erin from 2026-12-29 to 2027-01-01",
+    "template": null,
+    "grounded": false,
+    "verified": false,
+    "why": "only 0 results",
+    "ms": 0.23,
+    "answers": 0
+   },
+   {
+    "family": "scheduling",
+    "prompt": "please locate a 30 minute window for chen and frank in 2026-12-28 to 2027-01-02",
+    "template": null,
+    "grounded": false,
+    "verified": false,
+    "why": "only 0 results",
+    "ms": 0.25,
+    "answers": 0
+   },
+   {
+    "family": "scheduling",
+    "prompt": "get me a 90 min slot with bob and erin from 2026-12-28 to 2026-12-31",
+    "template": null,
+    "grounded": false,
+    "verified": false,
+    "why": "only 0 results",
+    "ms": 0.2,
+    "answers": 0
+   },
+   {
+    "family": "scheduling",
+    "prompt": "schedule a 60 minute meeting for alice and bob from 2026-12-28 to 2026-12-30 for 8 attendees",
+    "template": null,
+    "grounded": false,
+    "verified": false,
+    "why": "only 0 results",
+    "ms": 0.23,
+    "answers": 0
+   },
+   {
+    "family": "scheduling",
+    "prompt": "arrange a 30 min call with alice and frank between 2026-12-28 and 2026-12-30 with 12 people",
+    "template": null,
+    "grounded": false,
+    "verified": false,
+    "why": "only 0 results",
+    "ms": 0.2,
+    "answers": 0
+   },
+   {
+    "family": "scheduling",
+    "prompt": "book a 90-minute meeting with bob and erin from 2026-12-28 to 2026-12-30 for 20 participants",
+    "template": null,
+    "grounded": false,
+    "verified": false,
+    "why": "only 0 results",
+    "ms": 0.21,
+    "answers": 0
+   },
+   {
+    "family": "finance",
+    "prompt": "split 480 between alice, bob and chen",
+    "template": null,
+    "grounded": false,
+    "verified": false,
+    "why": "only 0 results",
+    "ms": 0.18,
+    "answers": 0
+   },
+   {
+    "family": "finance",
+    "prompt": "divide the check of 125 among alice and bob",
+    "template": null,
+    "grounded": false,
+    "verified": false,
+    "why": "only 0 results",
+    "ms": 0.18,
+    "answers": 0
+   },
+   {
+    "family": "finance",
+    "prompt": "can you share 1000 among chen, dana and frank, thanks",
+    "template": null,
+    "grounded": false,
+    "verified": false,
+    "why": "only 0 results",
+    "ms": 0.19,
+    "answers": 0
+   },
+   {
+    "family": "finance",
+    "prompt": "please split the dinner bill of 77 between erin and frank",
+    "template": null,
+    "grounded": false,
+    "verified": false,
+    "why": "only 0 results",
+    "ms": 0.18,
+    "answers": 0
+   },
+   {
+    "family": "finance",
+    "prompt": "how much did we spend from 2026-12-28 to 2027-01-01?",
+    "template": null,
+    "grounded": false,
+    "verified": false,
+    "why": "only 0 results",
+    "ms": 0.17,
+    "answers": 0
+   },
+   {
+    "family": "finance",
+    "prompt": "total spend from Dec 28 2026 to Jan 1 2027",
+    "template": null,
+    "grounded": false,
+    "verified": false,
+    "why": "only 0 results",
+    "ms": 0.18,
+    "answers": 0
+   },
+   {
+    "family": "finance",
+    "prompt": "show the spending between 2026-12-30 and 2027-01-01",
+    "template": null,
+    "grounded": false,
+    "verified": false,
+    "why": "only 0 results",
+    "ms": 0.18,
+    "answers": 0
+   },
+   {
+    "family": "finance",
+    "prompt": "what is our total spending from 2026-12-28 to 2027-01-03",
+    "template": null,
+    "grounded": false,
+    "verified": false,
+    "why": "only 0 results",
+    "ms": 0.17,
+    "answers": 0
+   },
+   {
+    "family": "finance",
+    "prompt": "expense report: divide 480 among alice and bob for 2026-12-28 to 2027-01-01 and settle for alice",
+    "template": null,
+    "grounded": false,
+    "verified": false,
+    "why": "only 0 results",
+    "ms": 0.2,
+    "answers": 0
+   },
+   {
+    "family": "finance",
+    "prompt": "expense report split 240 with chen and dana for 2026-12-28 to 2027-01-01 and balance for dana",
+    "template": null,
+    "grounded": false,
+    "verified": false,
+    "why": "only 0 results",
+    "ms": 0.2,
+    "answers": 0
+   },
+   {
+    "family": "meal",
+    "prompt": "suggest 2 meals below 60 for frank",
+    "template": null,
+    "grounded": false,
+    "verified": false,
+    "why": "only 0 results",
+    "ms": 0.2,
+    "answers": 0
+   },
+   {
+    "family": "meal",
+    "prompt": "pick 3 dishes within 100 for dana",
+    "template": null,
+    "grounded": false,
+    "verified": false,
+    "why": "only 0 results",
+    "ms": 0.16,
+    "answers": 0
+   },
+   {
+    "family": "meal",
+    "prompt": "plan 2 dinners under 45 for chen with minimum 10g protein",
+    "template": "meal.plan",
+    "grounded": true,
+    "verified": true,
+    "why": "ok",
+    "ms": 24.81,
+    "answers": 2
+   },
+   {
+    "family": "purchase",
+    "prompt": "cheapest basket: 2 milk, 1 bread, 3 eggs, budget 50",
+    "template": "shop.basket",
+    "grounded": true,
+    "verified": true,
+    "why": "ok",
+    "ms": 10.58,
+    "answers": 3
+   },
+   {
+    "family": "purchase",
+    "prompt": "shop: 1 coffee, 2 apples; budget 60",
+    "template": "shop.basket",
+    "grounded": true,
+    "verified": true,
+    "why": "ok",
+    "ms": 5.31,
+    "answers": 2
+   },
+   {
+    "family": "purchase",
+    "prompt": "buy 2 pasta, 1 olive_oil, 1 tofu; budget 70",
+    "template": null,
+    "grounded": false,
+    "verified": false,
+    "why": "only 0 results",
+    "ms": 0.37,
+    "answers": 0
+   },
+   {
+    "family": "routing",
+    "prompt": "route from riverside to airport before 09:30 with 1 transfer",
+    "template": null,
+    "grounded": false,
+    "verified": false,
+    "why": "only 0 results",
+    "ms": 0.17,
+    "answers": 0
+   },
+   {
+    "family": "routing",
+    "prompt": "commute from central to airport by 09:30 with at most 1 transfers",
+    "template": null,
+    "grounded": false,
+    "verified": false,
+    "why": "only 0 results",
+    "ms": 0.17,
+    "answers": 0
+   },
+   {
+    "family": "routing",
+    "prompt": "fastest route from riverside to harbour arriving before 09:00 with max 1 transfers",
+    "template": null,
+    "grounded": false,
+    "verified": false,
+    "why": "only 0 results",
+    "ms": 0.19,
+    "answers": 0
+   },
+   {
+    "family": "routing",
+    "prompt": "how do i get from riverside to airport by 10:30 with up to 2 transfers",
+    "template": null,
+    "grounded": false,
+    "verified": false,
+    "why": "only 0 results",
+    "ms": 0.19,
+    "answers": 0
+   },
+   {
+    "family": "org",
+    "prompt": "who's on call for payments on 2026-12-28 knowing postgres?",
+    "template": null,
+    "grounded": false,
+    "verified": false,
+    "why": "only 0 results",
+    "ms": 0.17,
+    "answers": 0
+   },
+   {
+    "family": "org",
+    "prompt": "who is oncall for payments on 2026-12-30 and knows postgres",
+    "template": null,
+    "grounded": false,
+    "verified": false,
+    "why": "only 0 results",
+    "ms": 0.18,
+    "answers": 0
+   },
+   {
+    "family": "org",
+    "prompt": "show on call for payments on 2026-12-31 having postgres",
+    "template": null,
+    "grounded": false,
+    "verified": false,
+    "why": "only 0 results",
+    "ms": 0.17,
+    "answers": 0
+   },
+   {
+    "family": "org",
+    "prompt": "count employees in infra",
+    "template": null,
+    "grounded": false,
+    "verified": false,
+    "why": "only 0 results",
+    "ms": 0.14,
+    "answers": 0
+   },
+   {
+    "family": "org",
+    "prompt": "how many people work in design",
+    "template": null,
+    "grounded": false,
+    "verified": false,
+    "why": "only 0 results",
+    "ms": 0.15,
+    "answers": 0
+   },
+   {
+    "family": "org",
+    "prompt": "number of staff in data",
+    "template": null,
+    "grounded": false,
+    "verified": false,
+    "why": "only 0 results",
+    "ms": 0.15,
+    "answers": 0
+   },
+   {
+    "family": "logistics",
+    "prompt": "streak of walk for bob",
+    "template": "hab.streak",
+    "grounded": true,
+    "verified": true,
+    "why": "ok",
+    "ms": 5.02,
+    "answers": 1
+   },
+   {
+    "family": "logistics",
+    "prompt": "what is the longest streak of walk for chen",
+    "template": "hab.streak",
+    "grounded": true,
+    "verified": true,
+    "why": "ok",
+    "ms": 3.42,
+    "answers": 1
+   },
+   {
+    "family": "logistics",
+    "prompt": "how many days in a row did alice do walk",
+    "template": null,
+    "grounded": false,
+    "verified": false,
+    "why": "only 0 results",
+    "ms": 0.2,
+    "answers": 0
+   },
+   {
+    "family": "logistics",
+    "prompt": "list reminders",
+    "template": "hab.reminders",
+    "grounded": true,
+    "verified": true,
+    "why": "ok",
+    "ms": 2.56,
+    "answers": 3
+   },
+   {
+    "family": "logistics",
+    "prompt": "what reminders for alice",
+    "template": "hab.reminders",
+    "grounded": true,
+    "verified": true,
+    "why": "ok",
+    "ms": 2.52,
+    "answers": 3
+   },
+   {
+    "family": "meta",
+    "prompt": "help",
+    "template": null,
+    "grounded": false,
+    "verified": false,
+    "why": "chat ok",
+    "ms": 0.16,
+    "answers": 0
+   },
+   {
+    "family": "meta",
+    "prompt": "what can you do?",
+    "template": null,
+    "grounded": false,
+    "verified": false,
+    "why": "chat ok",
+    "ms": 0.16,
+    "answers": 0
+   },
+   {
+    "family": "meta",
+    "prompt": "show examples",
+    "template": null,
+    "grounded": false,
+    "verified": false,
+    "why": "chat ok",
+    "ms": 0.14,
+    "answers": 0
+   },
+   {
+    "family": "meta",
+    "prompt": "about",
+    "template": null,
+    "grounded": false,
+    "verified": false,
+    "why": "chat ok",
+    "ms": 0.13,
+    "answers": 0
+   },
+   {
+    "family": "query",
+    "prompt": "optimal_slot(req1,?D,?S,?E)",
+    "template": "q.atom",
+    "grounded": true,
+    "verified": true,
+    "why": "query allowed empty",
+    "ms": 0.06,
+    "answers": 0
+   },
+   {
+    "family": "update",
+    "prompt": "assert allergy(erin,shellfish)",
+    "template": "up.assert",
+    "grounded": true,
+    "verified": true,
+    "why": "chat ok",
+    "ms": 0.47,
+    "answers": 0
+   }
+  ]
+ },
+ "after": {
+  "parser": "current",
+  "prompts": 45,
+  "grounded": 45,
+  "verified": 45,
+  "out_of_scope_guesses": 0,
+  "families": {
+   "scheduling": {
+    "n": 8,
+    "verified": 8
+   },
+   "finance": {
+    "n": 10,
+    "verified": 10
+   },
+   "meal": {
+    "n": 3,
+    "verified": 3
+   },
+   "purchase": {
+    "n": 3,
+    "verified": 3
+   },
+   "routing": {
+    "n": 4,
+    "verified": 4
+   },
+   "org": {
+    "n": 6,
+    "verified": 6
+   },
+   "logistics": {
+    "n": 5,
+    "verified": 5
+   },
+   "meta": {
+    "n": 4,
+    "verified": 4
+   },
+   "query": {
+    "n": 1,
+    "verified": 1
+   },
+   "update": {
+    "n": 1,
+    "verified": 1
+   }
+  },
+  "rows": [
+   {
+    "family": "scheduling",
+    "prompt": "can you find 45 mins for alice and bob between 2026-12-28 and 2026-12-30?",
+    "template": "cal.find_slot",
+    "grounded": true,
+    "verified": true,
+    "why": "ok",
+    "ms": 11.45,
+    "answers": 1
+   },
+   {
+    "family": "scheduling",
+    "prompt": "Find a 45-minute slot for Alice, Bob and Chen from 2026-12-28 to 2026-12-30.",
+    "template": "cal.find_slot",
+    "grounded": true,
+    "verified": true,
+    "why": "ok",
+    "ms": 4.5,
+    "answers": 1
+   },
+   {
+    "family": "scheduling",
+    "prompt": "I need a 1 hour slot for alice and erin from 2026-12-29 to 2027-01-01",
+    "template": "cal.find_slot",
+    "grounded": true,
+    "verified": true,
+    "why": "ok",
+    "ms": 3.17,
+    "answers": 1
+   },
+   {
+    "family": "scheduling",
+    "prompt": "please locate a 30 minute window for chen and frank in 2026-12-28 to 2027-01-02",
+    "template": "cal.find_slot",
+    "grounded": true,
+    "verified": true,
+    "why": "ok",
+    "ms": 3.4,
+    "answers": 1
+   },
+   {
+    "family": "scheduling",
+    "prompt": "get me a 90 min slot with bob and erin from 2026-12-28 to 2026-12-31",
+    "template": "cal.find_slot",
+    "grounded": true,
+    "verified": true,
+    "why": "ok",
+    "ms": 3.41,
+    "answers": 1
+   },
+   {
+    "family": "scheduling",
+    "prompt": "schedule a 60 minute meeting for alice and bob from 2026-12-28 to 2026-12-30 for 8 attendees",
+    "template": "cal.meeting_ready",
+    "grounded": true,
+    "verified": true,
+    "why": "ok",
+    "ms": 22.54,
+    "answers": 1
+   },
+   {
+    "family": "scheduling",
+    "prompt": "arrange a 30 min call with alice and frank between 2026-12-28 and 2026-12-30 with 12 people",
+    "template": "cal.meeting_ready",
+    "grounded": true,
+    "verified": true,
+    "why": "ok",
+    "ms": 7.82,
+    "answers": 1
+   },
+   {
+    "family": "scheduling",
+    "prompt": "book a 90-minute meeting with bob and erin from 2026-12-28 to 2026-12-30 for 20 participants",
+    "template": "cal.meeting_ready",
+    "grounded": true,
+    "verified": true,
+    "why": "ok",
+    "ms": 7.21,
+    "answers": 1
+   },
+   {
+    "family": "finance",
+    "prompt": "split 480 between alice, bob and chen",
+    "template": "led.split",
+    "grounded": true,
+    "verified": true,
+    "why": "ok",
+    "ms": 33.2,
+    "answers": 3
+   },
+   {
+    "family": "finance",
+    "prompt": "divide the check of 125 among alice and bob",
+    "template": "led.split",
+    "grounded": true,
+    "verified": true,
+    "why": "ok",
+    "ms": 7.46,
+    "answers": 2
+   },
+   {
+    "family": "finance",
+    "prompt": "can you share 1000 among chen, dana and frank, thanks",
+    "template": "led.split",
+    "grounded": true,
+    "verified": true,
+    "why": "ok",
+    "ms": 7.64,
+    "answers": 3
+   },
+   {
+    "family": "finance",
+    "prompt": "please split the dinner bill of 77 between erin and frank",
+    "template": "led.split",
+    "grounded": true,
+    "verified": true,
+    "why": "ok",
+    "ms": 7.6,
+    "answers": 2
+   },
+   {
+    "family": "finance",
+    "prompt": "how much did we spend from 2026-12-28 to 2027-01-01?",
+    "template": "led.stats",
+    "grounded": true,
+    "verified": true,
+    "why": "ok",
+    "ms": 9.39,
+    "answers": 6
+   },
+   {
+    "family": "finance",
+    "prompt": "total spend from Dec 28 2026 to Jan 1 2027",
+    "template": "led.stats",
+    "grounded": true,
+    "verified": true,
+    "why": "ok",
+    "ms": 9.53,
+    "answers": 6
+   },
+   {
+    "family": "finance",
+    "prompt": "show the spending between 2026-12-30 and 2027-01-01",
+    "template": "led.stats",
+    "grounded": true,
+    "verified": true,
+    "why": "ok",
+    "ms": 8.9,
+    "answers": 6
+   },
+   {
+    "family": "finance",
+    "prompt": "what is our total spending from 2026-12-28 to 2027-01-03",
+    "template": "led.stats",
+    "grounded": true,
+    "verified": true,
+    "why": "ok",
+    "ms": 9.4,
+    "answers": 6
+   },
+   {
+    "family": "finance",
+    "prompt": "expense report: divide 480 among alice and bob for 2026-12-28 to 2027-01-01 and settle for alice",
+    "template": "led.expense_report",
+    "grounded": true,
+    "verified": true,
+    "why": "ok",
+    "ms": 11.51,
+    "answers": 1
+   },
+   {
+    "family": "finance",
+    "prompt": "expense report split 240 with chen and dana for 2026-12-28 to 2027-01-01 and balance for dana",
+    "template": "led.expense_report",
+    "grounded": true,
+    "verified": true,
+    "why": "ok",
+    "ms": 11.63,
+    "answers": 1
+   },
+   {
+    "family": "meal",
+    "prompt": "suggest 2 meals below 60 for frank",
+    "template": "meal.plan",
+    "grounded": true,
+    "verified": true,
+    "why": "ok",
+    "ms": 26.81,
+    "answers": 2
+   },
+   {
+    "family": "meal",
+    "prompt": "pick 3 dishes within 100 for dana",
+    "template": "meal.plan",
+    "grounded": true,
+    "verified": true,
+    "why": "ok",
+    "ms": 90.33,
+    "answers": 3
+   },
+   {
+    "family": "meal",
+    "prompt": "plan 2 dinners under 45 for chen with minimum 10g protein",
+    "template": "meal.plan",
+    "grounded": true,
+    "verified": true,
+    "why": "ok",
+    "ms": 15.84,
+    "answers": 2
+   },
+   {
+    "family": "purchase",
+    "prompt": "cheapest basket: 2 milk, 1 bread, 3 eggs, budget 50",
+    "template": "shop.basket",
+    "grounded": true,
+    "verified": true,
+    "why": "ok",
+    "ms": 14.69,
+    "answers": 3
+   },
+   {
+    "family": "purchase",
+    "prompt": "shop: 1 coffee, 2 apples; budget 60",
+    "template": "shop.basket",
+    "grounded": true,
+    "verified": true,
+    "why": "ok",
+    "ms": 10.79,
+    "answers": 2
+   },
+   {
+    "family": "purchase",
+    "prompt": "buy 2 pasta, 1 olive_oil, 1 tofu; budget 70",
+    "template": "shop.basket",
+    "grounded": true,
+    "verified": true,
+    "why": "ok",
+    "ms": 11.97,
+    "answers": 3
+   },
+   {
+    "family": "routing",
+    "prompt": "route from riverside to airport before 09:30 with 1 transfer",
+    "template": "tr.route",
+    "grounded": true,
+    "verified": true,
+    "why": "ok",
+    "ms": 21.91,
+    "answers": 2
+   },
+   {
+    "family": "routing",
+    "prompt": "commute from central to airport by 09:30 with at most 1 transfers",
+    "template": "tr.route",
+    "grounded": true,
+    "verified": true,
+    "why": "ok",
+    "ms": 16.43,
+    "answers": 1
+   },
+   {
+    "family": "routing",
+    "prompt": "fastest route from riverside to harbour arriving before 09:00 with max 1 transfers",
+    "template": "tr.route",
+    "grounded": true,
+    "verified": true,
+    "why": "ok",
+    "ms": 12.43,
+    "answers": 1
+   },
+   {
+    "family": "routing",
+    "prompt": "how do i get from riverside to airport by 10:30 with up to 2 transfers",
+    "template": "tr.route",
+    "grounded": true,
+    "verified": true,
+    "why": "ok",
+    "ms": 24.84,
+    "answers": 2
+   },
+   {
+    "family": "org",
+    "prompt": "who's on call for payments on 2026-12-28 knowing postgres?",
+    "template": "dir.oncall",
+    "grounded": true,
+    "verified": true,
+    "why": "ok",
+    "ms": 8.61,
+    "answers": 1
+   },
+   {
+    "family": "org",
+    "prompt": "who is oncall for payments on 2026-12-30 and knows postgres",
+    "template": "dir.oncall",
+    "grounded": true,
+    "verified": true,
+    "why": "ok",
+    "ms": 8.43,
+    "answers": 1
+   },
+   {
+    "family": "org",
+    "prompt": "show on call for payments on 2026-12-31 having postgres",
+    "template": "dir.oncall",
+    "grounded": true,
+    "verified": true,
+    "why": "ok",
+    "ms": 8.42,
+    "answers": 1
+   },
+   {
+    "family": "org",
+    "prompt": "count employees in infra",
+    "template": "dir.org_stats",
+    "grounded": true,
+    "verified": true,
+    "why": "ok",
+    "ms": 10.33,
+    "answers": 1
+   },
+   {
+    "family": "org",
+    "prompt": "how many people work in design",
+    "template": "dir.org_stats",
+    "grounded": true,
+    "verified": true,
+    "why": "ok",
+    "ms": 10.2,
+    "answers": 1
+   },
+   {
+    "family": "org",
+    "prompt": "number of staff in data",
+    "template": "dir.org_stats",
+    "grounded": true,
+    "verified": true,
+    "why": "ok",
+    "ms": 10.32,
+    "answers": 1
+   },
+   {
+    "family": "logistics",
+    "prompt": "streak of walk for bob",
+    "template": "hab.streak",
+    "grounded": true,
+    "verified": true,
+    "why": "ok",
+    "ms": 11.37,
+    "answers": 1
+   },
+   {
+    "family": "logistics",
+    "prompt": "what is the longest streak of walk for chen",
+    "template": "hab.streak",
+    "grounded": true,
+    "verified": true,
+    "why": "ok",
+    "ms": 9.23,
+    "answers": 1
+   },
+   {
+    "family": "logistics",
+    "prompt": "how many days in a row did alice do walk",
+    "template": "hab.streak",
+    "grounded": true,
+    "verified": true,
+    "why": "ok",
+    "ms": 9.08,
+    "answers": 1
+   },
+   {
+    "family": "logistics",
+    "prompt": "list reminders",
+    "template": "hab.reminders",
+    "grounded": true,
+    "verified": true,
+    "why": "ok",
+    "ms": 7.58,
+    "answers": 3
+   },
+   {
+    "family": "logistics",
+    "prompt": "what reminders for alice",
+    "template": "hab.reminders",
+    "grounded": true,
+    "verified": true,
+    "why": "ok",
+    "ms": 7.79,
+    "answers": 3
+   },
+   {
+    "family": "meta",
+    "prompt": "help",
+    "template": "meta.help",
+    "grounded": true,
+    "verified": true,
+    "why": "chat ok",
+    "ms": 0.17,
+    "answers": 0
+   },
+   {
+    "family": "meta",
+    "prompt": "what can you do?",
+    "template": "meta.help",
+    "grounded": true,
+    "verified": true,
+    "why": "chat ok",
+    "ms": 0.12,
+    "answers": 0
+   },
+   {
+    "family": "meta",
+    "prompt": "show examples",
+    "template": "meta.examples",
+    "grounded": true,
+    "verified": true,
+    "why": "chat ok",
+    "ms": 0.09,
+    "answers": 0
+   },
+   {
+    "family": "meta",
+    "prompt": "about",
+    "template": "meta.about",
+    "grounded": true,
+    "verified": true,
+    "why": "chat ok",
+    "ms": 0.06,
+    "answers": 0
+   },
+   {
+    "family": "query",
+    "prompt": "optimal_slot(req1,?D,?S,?E)",
+    "template": "q.atom",
+    "grounded": true,
+    "verified": true,
+    "why": "query allowed empty",
+    "ms": 0.07,
+    "answers": 0
+   },
+   {
+    "family": "update",
+    "prompt": "assert allergy(erin,shellfish)",
+    "template": "up.assert",
+    "grounded": true,
+    "verified": true,
+    "why": "chat ok",
+    "ms": 1.09,
+    "answers": 0
+   }
+  ]
+ }
+}

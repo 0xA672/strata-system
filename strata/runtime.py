@@ -1,16 +1,20 @@
 """
-STRATA / runtime.py -- the system facade.
+STRATA / runtime.py -- the system facade (v1.1).
 
 `Strata` owns one registry, one weave, one oracle bank, one planner and one
 learner.  It exposes:
   * task(...)          structured goal execution with proof + certificate
-  * chat(...)          deterministic language front (grounded semantic parser)
+  * chat(...)          deterministic language front, follow-ups, clause chaining
   * update(...)        incremental knowledge acquisition / retraction
   * prove(...)         verifiable derivation tree
   * learn(...)         trace-compression knowledge induction
+  * capabilities()     authoritative, machine-readable capability catalog
+  * batch(...)         several tasks in one deterministic pass
+  * snapshot/save/load portable, verified knowledge snapshots
 """
 from __future__ import annotations
 
+import re
 import time
 from dataclasses import dataclass
 
@@ -21,6 +25,9 @@ from .oracles import build_bank
 from .parser import Parsed, Parser
 from .skills import CertificateError, Planner
 from .terms import Atom, parse_atom, pretty_atom
+from . import snapshot as snapmod
+
+__all__ = ["Strata"]
 
 
 def _fmt_answer(answers: list[Atom], max_items=24) -> str:
@@ -37,7 +44,7 @@ def _fmt_answer(answers: list[Atom], max_items=24) -> str:
 class Strata:
     def __init__(self, names: list[str] | None = None, extras: int = 0,
                  mode: str = "incremental", budget: Budget | None = None,
-                 learning: bool = True, seed: int = 0):
+                 learning: bool = True, seed: int = 0, today=None):
         if names is None:
             names = [n for n in available_modules() if not n.startswith("extra_")]
             names += [f"extra_{i:02d}" for i in range(extras)]
@@ -47,12 +54,14 @@ class Strata:
         self.engine = Engine(self.registry, budget=budget, mode=mode)
         self.planner = Planner(self.bank, self.engine)
         self.learner = Learner(self.engine)
-        self.parser = Parser(self.engine.store, self.registry)
+        self.parser = Parser(self.engine.store, self.registry, today=today)
         self.learning = learning
         self.seed = seed
         self.history: list[dict] = []
+        self._last_parse: Parsed | None = None
+        self._last_text: str = ""
         self.engine.activate(["core"])
-        self.cold_ms = (time.perf_counter() - self._t0()) * 1000 if False else 0.0
+        self.cold_ms = 0.0
 
     @staticmethod
     def _t0():
@@ -162,13 +171,34 @@ class Strata:
         return result
 
     # ------------------------------------------------------------------
+    def batch(self, tasks, keep: bool = False) -> dict:
+        """Execute several task specs in one pass, in the given order."""
+        out = []
+        for t in tasks:
+            out.append(self.task(t, keep=keep))
+        return {"count": len(out), "ok": all(x["ok"] for x in out),
+                "results": out, "state_root": self.engine.store.root(),
+                "trace_fingerprint": self.engine.trace.fingerprint()}
+
+    # ------------------------------------------------------------------
     def chat(self, text: str) -> dict:
         self.engine.begin()
+        parts = self._clauses(text)
+        if len(parts) > 1:
+            return self._multi(parts)
         p: Parsed = self.parser.parse(text)
         if not p.ok:
-            return {"ok": False, "role": "assistant",
-                    "content": self._failure_text(p),
-                    "parse": p.as_dict(), "transparent_failure": True}
+            resolve = getattr(self.parser, "followup", None)
+            alt = resolve(text, self._last_parse) if resolve else None
+            if alt and alt.ok:
+                p = alt
+                p.certificate["resolved_followup_of"] = self._last_text
+            else:
+                return {"ok": False, "role": "assistant",
+                        "content": self._failure_text(p),
+                        "parse": p.as_dict(), "transparent_failure": True}
+        if p.ok and p.kind == "task":
+            self._last_parse, self._last_text = p, text
         if p.kind == "meta":
             return self._meta(p)
         if p.kind == "update":
@@ -193,6 +223,26 @@ class Strata:
         return {"ok": r["ok"], "role": "assistant", "content": content,
                 "parse": p.as_dict(), "runtime": r}
 
+    def _clauses(self, text: str) -> list[str]:
+        """Split on explicit chaining only, and only if every clause is a task."""
+        if not re.search(r"\s+(?:and\s+)?then\s+|\s*;\s*", text):
+            return [text]
+        cs = [c.strip() for c in re.split(r"\s+(?:and\s+)?then\s+|\s*;\s*", text) if c.strip()]
+        if len(cs) > 1 and all((lambda q: q.ok and q.kind == "task")(self.parser.parse(c)) for c in cs):
+            return cs
+        return [text]
+
+    def _multi(self, parts: list[str]) -> dict:
+        rs = [self.chat(c) for c in parts]
+        text = "\n\n".join(f"[{i + 1}/{len(rs)}] {c}\n{r['content']}"
+                           for i, (c, r) in enumerate(zip(parts, rs)))
+        answers = [a for r in rs for a in r.get("runtime", {}).get("answers", r.get("answers", []))]
+        return {"ok": all(r["ok"] for r in rs), "role": "assistant",
+                "content": text, "answers": answers,
+                "parse": {"multi": True, "clauses": parts,
+                          "parts": [r.get("parse", {}) for r in rs]},
+                "parts": rs, "state_root": self.engine.store.root()}
+
     def _meta(self, p: Parsed) -> dict:
         if p.meta == "prove":
             arg = p.argument
@@ -214,6 +264,24 @@ class Strata:
                                f"and {len(r['macros'])} macros; "
                                f"{r['rejected']} candidates rejected by replay.",
                     "parse": p.as_dict(), "learning": r}
+        if p.meta in ("help", "capabilities"):
+            return {"ok": True, "role": "assistant",
+                    "content": self.parser.help_text(),
+                    "capabilities": self.capabilities(), "parse": p.as_dict()}
+        if p.meta == "examples":
+            caps = [c for c in self.capabilities() if c["category"] != "meta"]
+            lines = ["One working example per capability:", ""] + \
+                    [f"  - {c['example']}" for c in caps]
+            return {"ok": True, "role": "assistant", "content": "\n".join(lines),
+                    "capabilities": caps, "parse": p.as_dict()}
+        if p.meta == "about":
+            from . import __version__
+            return {"ok": True, "role": "assistant",
+                    "content": (f"STRATA {__version__} -- deterministic symbolic substrate. "
+                                f"Exact terms, certified oracles, re-executable proof tickets, "
+                                f"no neural model. Modules: {', '.join(self.names)}. "
+                                f"Try 'help' or 'show examples'."),
+                    "parse": p.as_dict()}
         return {"ok": False, "role": "assistant", "content": "Unknown meta request",
                 "parse": p.as_dict()}
 
@@ -227,9 +295,15 @@ class Strata:
         s += "Try one of:\n" + "\n".join("  - " + x for x in p.suggestions)
         if p.certificate.get("reason"):
             s += f"\nReason: {p.certificate['reason']}"
+        if p.certificate.get("help"):
+            s += "\n" + p.certificate["help"]
         return s
 
     # ------------------------------------------------------------------
+    def capabilities(self, include_meta: bool = True) -> list[dict]:
+        f = getattr(self.parser, "capabilities", None)
+        return f(include_meta) if f else []
+
     def prove(self, pattern: str) -> dict:
         ans = self.engine.query(pattern)
         return {"pattern": pattern, "matches": [a.key for a in ans],
@@ -245,11 +319,29 @@ class Strata:
                 "rejected": len(self.learner.rejected),
                 "summary": self.learner.summary()}
 
+    # -- snapshots ------------------------------------------------------
+    def snapshot(self) -> dict:
+        return snapmod.export_snapshot(self)
+
+    def restore(self, snap: dict) -> dict:
+        return snapmod.restore_snapshot(self, snap)
+
+    def save(self, path: str) -> dict:
+        return snapmod.save_snapshot(self, path)
+
+    def load(self, path: str) -> dict:
+        return snapmod.load_snapshot(self, path)
+
     def state(self) -> dict:
         d = self.engine.state()
         d["oracles"] = {n: {"calls": o.calls, "ms": round(o.total_ms, 2),
                             "cost": o.cost} for n, o in self.bank.oracles.items()}
         d["learning"] = self.learner.summary()
+        ok, errs = self.engine.check_integrity()
+        d["integrity"] = {"ok": ok, "errors": errs[:5]}
+        d["capabilities"] = len(self.capabilities())
+        from . import __version__
+        d["version"] = __version__
         return d
 
 

@@ -1,21 +1,21 @@
 {
  "meta": {
-  "generated": "2026-12-26 20:15:15",
+  "generated": "2026-12-26 22:11:29",
   "python": "3.12.12",
   "platform": "Linux-6.6.69-cube.guest.3.3.1.2-gb0027f4cd117-x86_64-with-glibc2.35",
   "cpus": 3,
   "ram_gb": 4.62,
-  "wall_ms": 29030.8,
+  "wall_ms": 27515.1,
   "task_specs": 57,
   "out_of_scope_specs": 8
  },
  "systems": [
   {
    "system": "strata-incremental",
-   "cold_start_ms": 92.26,
-   "total_wall_ms": 833.63,
-   "total_cpu_ms": 769.37,
-   "peak_rss_kb": 24084,
+   "cold_start_ms": 66.71,
+   "total_wall_ms": 1152.34,
+   "total_cpu_ms": 1124.56,
+   "peak_rss_kb": 24392,
    "accuracy": 100.0,
    "n_pass": 57,
    "n_tasks": 57,
@@ -23,25 +23,25 @@
    "n_compositional": 49,
    "integrity_rate": 100.0,
    "latency": {
-    "mean": 7.995,
-    "p50": 5.9,
-    "p95": 21.03,
-    "max": 58.271,
-    "min": 0.113
+    "mean": 13.454,
+    "p50": 10.315,
+    "p95": 33.351,
+    "max": 92.558,
+    "min": 0.121
    },
    "cpu": {
-    "mean": 7.932,
-    "p50": 5.868,
-    "p95": 20.862,
-    "max": 57.867,
-    "min": 0.114
+    "mean": 13.351,
+    "p50": 10.231,
+    "p95": 33.074,
+    "max": 92.059,
+    "min": 0.12
    },
    "peak_alloc_kb": {
-    "mean": 427,
-    "p50": 338.5,
-    "p95": 880,
-    "max": 880,
-    "min": 238
+    "mean": 426.083,
+    "p50": 338.0,
+    "p95": 879,
+    "max": 879,
+    "min": 237
    },
    "join_probes_total": 1354,
    "join_probes_per_task": 23.8,
@@ -55,42 +55,42 @@
      "ok": false,
      "transparent": true,
      "failure_kind": "no template matched",
-     "suggestions": 1
+     "suggestions": 3
     },
     {
      "prompt": "what is the meaning of life",
      "ok": false,
      "transparent": true,
      "failure_kind": "no template matched",
-     "suggestions": 1
+     "suggestions": 3
     },
     {
      "prompt": "book me a flight to Paris tomorrow",
      "ok": false,
      "transparent": true,
      "failure_kind": "no template matched",
-     "suggestions": 1
+     "suggestions": 3
     },
     {
      "prompt": "translate this paragraph into French",
      "ok": false,
      "transparent": true,
      "failure_kind": "no template matched",
-     "suggestions": 1
+     "suggestions": 3
     },
     {
      "prompt": "predict the stock market next week",
      "ok": false,
      "transparent": true,
      "failure_kind": "no template matched",
-     "suggestions": 1
+     "suggestions": 3
     },
     {
      "prompt": "summarise the attached PDF",
      "ok": false,
      "transparent": true,
      "failure_kind": "no template matched",
-     "suggestions": 1
+     "suggestions": 3
     },
     {
      "prompt": "give me medical advice for a headache",
@@ -119,8 +119,8 @@
      "answers": [
       "optimal_slot(req1,\"2026-12-28\",\"10:00\",\"10:45\")"
      ],
-     "ms": 5.383,
-     "cpu_ms": 5.33,
+     "ms": 12.285,
+     "cpu_ms": 12.177,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -145,8 +145,8 @@
      "answers": [
       "optimal_slot(req1,\"2026-12-28\",\"09:00\",\"10:00\")"
      ],
-     "ms": 1.913,
-     "cpu_ms": 1.89,
+     "ms": 3.62,
+     "cpu_ms": 3.565,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -171,8 +171,8 @@
      "answers": [
       "optimal_slot(req1,\"2026-12-29\",\"10:30\",\"11:00\")"
      ],
-     "ms": 1.766,
-     "cpu_ms": 1.75,
+     "ms": 3.323,
+     "cpu_ms": 3.295,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -197,8 +197,8 @@
      "answers": [
       "optimal_slot(req1,\"2026-12-28\",\"09:30\",\"11:00\")"
      ],
-     "ms": 1.796,
-     "cpu_ms": 1.788,
+     "ms": 3.484,
+     "cpu_ms": 3.453,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -223,8 +223,8 @@
      "answers": [
       "optimal_slot(req1,\"2026-12-28\",\"12:00\",\"14:00\")"
      ],
-     "ms": 1.913,
-     "cpu_ms": 1.908,
+     "ms": 3.753,
+     "cpu_ms": 3.73,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -249,8 +249,8 @@
      "answers": [
       "slot_detail(req1,\"2026-12-28\",\"10:00\",\"10:45\")"
      ],
-     "ms": 11.264,
-     "cpu_ms": 11.187,
+     "ms": 23.37,
+     "cpu_ms": 23.18,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -276,8 +276,8 @@
      "answers": [
       "slot_detail(req1,\"2026-12-28\",\"09:30\",\"10:30\")"
      ],
-     "ms": 4.322,
-     "cpu_ms": 4.295,
+     "ms": 8.521,
+     "cpu_ms": 8.444,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -303,8 +303,8 @@
      "answers": [
       "slot_detail(req1,\"2026-12-28\",\"10:00\",\"10:30\")"
      ],
-     "ms": 4.905,
-     "cpu_ms": 4.853,
+     "ms": 7.976,
+     "cpu_ms": 7.915,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -330,8 +330,8 @@
      "answers": [
       "slot_detail(req1,\"2026-12-28\",\"09:00\",\"10:30\")"
      ],
-     "ms": 5.335,
-     "cpu_ms": 5.293,
+     "ms": 7.509,
+     "cpu_ms": 7.441,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -359,8 +359,8 @@
       "settlement(b1,alice,160)",
       "settlement(b1,bob,160)"
      ],
-     "ms": 21.03,
-     "cpu_ms": 20.862,
+     "ms": 33.351,
+     "cpu_ms": 33.074,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -386,8 +386,8 @@
       "settlement(b1,alice,125/2)",
       "settlement(b1,bob,125/2)"
      ],
-     "ms": 5.0,
-     "cpu_ms": 4.965,
+     "ms": 7.731,
+     "cpu_ms": 7.662,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -414,8 +414,8 @@
       "settlement(b1,frank,1000/3)",
       "settlement(b1,dana,1000/3)"
      ],
-     "ms": 4.325,
-     "cpu_ms": 4.289,
+     "ms": 7.789,
+     "cpu_ms": 7.726,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -441,8 +441,8 @@
       "settlement(b1,frank,77/2)",
       "settlement(b1,erin,77/2)"
      ],
-     "ms": 4.27,
-     "cpu_ms": 4.233,
+     "ms": 7.409,
+     "cpu_ms": 7.341,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -472,8 +472,8 @@
       "category_total(rent,2892)",
       "category_total(food,6405)"
      ],
-     "ms": 5.249,
-     "cpu_ms": 5.206,
+     "ms": 9.145,
+     "cpu_ms": 9.069,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -502,8 +502,8 @@
       "category_total(food,2995)",
       "category_total(groceries,5340)"
      ],
-     "ms": 4.973,
-     "cpu_ms": 4.936,
+     "ms": 9.072,
+     "cpu_ms": 9.003,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -532,8 +532,8 @@
       "category_total(transport,2750)",
       "category_total(entertainment,834)"
      ],
-     "ms": 4.968,
-     "cpu_ms": 4.939,
+     "ms": 8.813,
+     "cpu_ms": 8.741,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -562,8 +562,8 @@
       "category_total(rent,2892)",
       "category_total(food,6405)"
      ],
-     "ms": 7.258,
-     "cpu_ms": 7.18,
+     "ms": 9.541,
+     "cpu_ms": 9.435,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -587,8 +587,8 @@
      "answers": [
       "expense_report(b1,alice,2354)"
      ],
-     "ms": 9.096,
-     "cpu_ms": 9.01,
+     "ms": 11.6,
+     "cpu_ms": 11.519,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -614,8 +614,8 @@
      "answers": [
       "expense_report(b1,dana,2160)"
      ],
-     "ms": 9.143,
-     "cpu_ms": 9.065,
+     "ms": 11.517,
+     "cpu_ms": 11.414,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -641,8 +641,8 @@
      "answers": [
       "expense_report(b1,bob,955)"
      ],
-     "ms": 9.008,
-     "cpu_ms": 8.915,
+     "ms": 11.858,
+     "cpu_ms": 11.749,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -668,8 +668,8 @@
      "answers": [
       "expense_report(b1,frank,6671)"
      ],
-     "ms": 6.506,
-     "cpu_ms": 6.462,
+     "ms": 11.57,
+     "cpu_ms": 11.466,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -697,8 +697,8 @@
       "chosen(g1,spinach_omelette)",
       "chosen(g1,tomato_soup)"
      ],
-     "ms": 58.271,
-     "cpu_ms": 57.867,
+     "ms": 92.558,
+     "cpu_ms": 92.059,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -724,8 +724,8 @@
       "chosen(g1,spinach_omelette)",
       "chosen(g1,tomato_soup)"
      ],
-     "ms": 9.691,
-     "cpu_ms": 9.619,
+     "ms": 15.693,
+     "cpu_ms": 15.564,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -752,8 +752,8 @@
       "chosen(g1,spinach_omelette)",
       "chosen(g1,tomato_soup)"
      ],
-     "ms": 56.313,
-     "cpu_ms": 55.864,
+     "ms": 85.454,
+     "cpu_ms": 84.87,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -779,8 +779,8 @@
       "chosen(g1,yogurt_bowl)",
       "chosen(g1,tomato_soup)"
      ],
-     "ms": 9.306,
-     "cpu_ms": 9.228,
+     "ms": 16.807,
+     "cpu_ms": 16.684,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -807,8 +807,8 @@
       "basket_line(g1,bread,citymarket_bread,9)",
       "basket_line(g1,eggs,bulkhouse_eggs,6)"
      ],
-     "ms": 9.231,
-     "cpu_ms": 9.181,
+     "ms": 17.182,
+     "cpu_ms": 17.03,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -834,8 +834,8 @@
       "basket_line(g1,apples,corner_apples,3)",
       "basket_line(g1,coffee,bulkhouse_coffee,3)"
      ],
-     "ms": 5.492,
-     "cpu_ms": 5.448,
+     "ms": 10.9,
+     "cpu_ms": 10.817,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -862,8 +862,8 @@
       "basket_line(g1,tofu,citymarket_tofu,5)",
       "basket_line(g1,pasta,corner_pasta,6)"
      ],
-     "ms": 6.291,
-     "cpu_ms": 6.257,
+     "ms": 12.754,
+     "cpu_ms": 12.636,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -890,8 +890,8 @@
       "basket_line(g1,detergent,citymarket_detergent,10)",
       "basket_line(g1,yogurt,greenmart_yogurt,10)"
      ],
-     "ms": 6.235,
-     "cpu_ms": 6.173,
+     "ms": 12.502,
+     "cpu_ms": 12.399,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -917,8 +917,8 @@
       "route_leg(g1,0,L1,riverside,central,\"06:30\",\"06:48\")",
       "route_leg(g1,1,L1,central,airport,\"07:30\",\"08:05\")"
      ],
-     "ms": 12.603,
-     "cpu_ms": 12.501,
+     "ms": 22.383,
+     "cpu_ms": 22.203,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -944,8 +944,8 @@
       "route_leg(g1,0,L1,riverside,central,\"06:30\",\"06:48\")",
       "route_leg(g1,1,L1,central,airport,\"07:30\",\"08:05\")"
      ],
-     "ms": 14.554,
-     "cpu_ms": 14.43,
+     "ms": 24.615,
+     "cpu_ms": 24.451,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -970,8 +970,8 @@
      "answers": [
       "route_leg(g1,0,L1,central,airport,\"07:30\",\"08:05\")"
      ],
-     "ms": 9.768,
-     "cpu_ms": 9.679,
+     "ms": 16.728,
+     "cpu_ms": 16.618,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -996,8 +996,8 @@
      "answers": [
       "route_leg(g1,0,L3,riverside,harbour,\"07:10\",\"07:35\")"
      ],
-     "ms": 7.293,
-     "cpu_ms": 7.233,
+     "ms": 12.848,
+     "cpu_ms": 12.76,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -1022,8 +1022,8 @@
      "answers": [
       "qualified_oncall(payments,\"2026-12-28\",alice)"
      ],
-     "ms": 4.836,
-     "cpu_ms": 4.804,
+     "ms": 8.8,
+     "cpu_ms": 8.722,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -1045,8 +1045,8 @@
      "answers": [
       "qualified_oncall(payments,\"2026-12-29\",alice)"
      ],
-     "ms": 4.778,
-     "cpu_ms": 4.742,
+     "ms": 8.84,
+     "cpu_ms": 8.777,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -1068,8 +1068,8 @@
      "answers": [
       "qualified_oncall(payments,\"2026-12-30\",alice)"
      ],
-     "ms": 4.686,
-     "cpu_ms": 4.649,
+     "ms": 8.73,
+     "cpu_ms": 8.675,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -1091,8 +1091,8 @@
      "answers": [
       "qualified_oncall(payments,\"2026-12-31\",alice)"
      ],
-     "ms": 4.786,
-     "cpu_ms": 4.754,
+     "ms": 8.993,
+     "cpu_ms": 8.922,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -1114,8 +1114,8 @@
      "answers": [
       "org_count(payments,10)"
      ],
-     "ms": 6.168,
-     "cpu_ms": 6.105,
+     "ms": 10.409,
+     "cpu_ms": 10.33,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -1140,8 +1140,8 @@
      "answers": [
       "org_count(infra,6)"
      ],
-     "ms": 5.9,
-     "cpu_ms": 5.868,
+     "ms": 10.222,
+     "cpu_ms": 10.135,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -1166,8 +1166,8 @@
      "answers": [
       "org_count(design,3)"
      ],
-     "ms": 5.891,
-     "cpu_ms": 5.831,
+     "ms": 10.166,
+     "cpu_ms": 10.084,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -1192,8 +1192,8 @@
      "answers": [
       "org_count(data,5)"
      ],
-     "ms": 6.011,
-     "cpu_ms": 5.951,
+     "ms": 10.2,
+     "cpu_ms": 10.115,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -1218,8 +1218,8 @@
      "answers": [
       "streak(alice,walk,2)"
      ],
-     "ms": 6.315,
-     "cpu_ms": 6.268,
+     "ms": 10.987,
+     "cpu_ms": 10.896,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -1244,8 +1244,8 @@
      "answers": [
       "streak(bob,walk,3)"
      ],
-     "ms": 5.366,
-     "cpu_ms": 5.328,
+     "ms": 9.181,
+     "cpu_ms": 9.097,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -1270,8 +1270,8 @@
      "answers": [
       "streak(chen,walk,6)"
      ],
-     "ms": 5.232,
-     "cpu_ms": 5.198,
+     "ms": 9.17,
+     "cpu_ms": 9.094,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -1298,8 +1298,8 @@
       "reminder(iron,\"09:00\")",
       "reminder(antacid,\"20:00\")"
      ],
-     "ms": 4.283,
-     "cpu_ms": 4.25,
+     "ms": 7.648,
+     "cpu_ms": 7.582,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -1319,8 +1319,8 @@
      "why": "query allowed empty",
      "n_answers": 0,
      "answers": [],
-     "ms": 0.113,
-     "cpu_ms": 0.114,
+     "ms": 0.121,
+     "cpu_ms": 0.12,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -1340,8 +1340,8 @@
      "why": "chat ok",
      "n_answers": 0,
      "answers": [],
-     "ms": 0.82,
-     "cpu_ms": 0.816,
+     "ms": 1.56,
+     "cpu_ms": 1.543,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -1361,8 +1361,8 @@
      "why": "chat ok",
      "n_answers": 0,
      "answers": [],
-     "ms": 0.714,
-     "cpu_ms": 0.709,
+     "ms": 1.194,
+     "cpu_ms": 1.172,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -1384,8 +1384,8 @@
      "answers": [
       "optimal_slot(req1,\"2026-12-28\",\"10:00\",\"10:45\")"
      ],
-     "ms": 6.513,
-     "cpu_ms": 6.471,
+     "ms": 10.945,
+     "cpu_ms": 10.86,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -1410,8 +1410,8 @@
      "answers": [
       "optimal_slot(req1,\"2026-12-28\",\"09:00\",\"10:00\")"
      ],
-     "ms": 6.105,
-     "cpu_ms": 6.056,
+     "ms": 10.352,
+     "cpu_ms": 10.272,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -1436,8 +1436,8 @@
      "answers": [
       "optimal_slot(req1,\"2026-12-29\",\"10:30\",\"11:00\")"
      ],
-     "ms": 5.984,
-     "cpu_ms": 5.922,
+     "ms": 10.359,
+     "cpu_ms": 10.282,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -1462,8 +1462,8 @@
      "answers": [
       "optimal_slot(req1,\"2026-12-28\",\"09:30\",\"11:00\")"
      ],
-     "ms": 6.053,
-     "cpu_ms": 5.995,
+     "ms": 10.384,
+     "cpu_ms": 10.313,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -1488,8 +1488,8 @@
      "answers": [
       "optimal_slot(req1,\"2026-12-28\",\"12:00\",\"14:00\")"
      ],
-     "ms": 6.296,
-     "cpu_ms": 6.26,
+     "ms": 11.952,
+     "cpu_ms": 11.86,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -1516,8 +1516,8 @@
       "settlement(b1,alice,160)",
       "settlement(b1,bob,160)"
      ],
-     "ms": 6.679,
-     "cpu_ms": 6.646,
+     "ms": 11.912,
+     "cpu_ms": 11.823,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -1543,8 +1543,8 @@
       "settlement(b1,alice,125/2)",
       "settlement(b1,bob,125/2)"
      ],
-     "ms": 5.868,
-     "cpu_ms": 5.826,
+     "ms": 10.315,
+     "cpu_ms": 10.231,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -1571,8 +1571,8 @@
       "settlement(b1,frank,1000/3)",
       "settlement(b1,dana,1000/3)"
      ],
-     "ms": 5.965,
-     "cpu_ms": 5.924,
+     "ms": 10.477,
+     "cpu_ms": 10.382,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -1598,8 +1598,8 @@
       "settlement(b1,frank,77/2)",
       "settlement(b1,erin,77/2)"
      ],
-     "ms": 5.864,
-     "cpu_ms": 5.823,
+     "ms": 10.285,
+     "cpu_ms": 10.203,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -1618,10 +1618,10 @@
   },
   {
    "system": "strata-naive",
-   "cold_start_ms": 127.48,
-   "total_wall_ms": 1453.48,
-   "total_cpu_ms": 1347.5,
-   "peak_rss_kb": 24236,
+   "cold_start_ms": 58.99,
+   "total_wall_ms": 1756.95,
+   "total_cpu_ms": 1724.22,
+   "peak_rss_kb": 24568,
    "accuracy": 100.0,
    "n_pass": 57,
    "n_tasks": 57,
@@ -1629,25 +1629,25 @@
    "n_compositional": 49,
    "integrity_rate": 100.0,
    "latency": {
-    "mean": 15.431,
-    "p50": 12.682,
-    "p95": 29.503,
-    "max": 70.675,
-    "min": 0.097
+    "mean": 23.464,
+    "p50": 20.396,
+    "p95": 39.049,
+    "max": 103.354,
+    "min": 0.15
    },
    "cpu": {
-    "mean": 15.307,
-    "p50": 12.587,
-    "p95": 29.202,
-    "max": 70.118,
-    "min": 0.097
+    "mean": 23.283,
+    "p50": 20.243,
+    "p95": 38.741,
+    "max": 102.659,
+    "min": 0.138
    },
    "peak_alloc_kb": {
-    "mean": 465.167,
+    "mean": 465.5,
     "p50": 380.5,
-    "p95": 886,
-    "max": 886,
-    "min": 282
+    "p95": 884,
+    "max": 884,
+    "min": 281
    },
    "join_probes_total": 1277905,
    "join_probes_per_task": 22419.4,
@@ -1661,42 +1661,42 @@
      "ok": false,
      "transparent": true,
      "failure_kind": "no template matched",
-     "suggestions": 1
+     "suggestions": 3
     },
     {
      "prompt": "what is the meaning of life",
      "ok": false,
      "transparent": true,
      "failure_kind": "no template matched",
-     "suggestions": 1
+     "suggestions": 3
     },
     {
      "prompt": "book me a flight to Paris tomorrow",
      "ok": false,
      "transparent": true,
      "failure_kind": "no template matched",
-     "suggestions": 1
+     "suggestions": 3
     },
     {
      "prompt": "translate this paragraph into French",
      "ok": false,
      "transparent": true,
      "failure_kind": "no template matched",
-     "suggestions": 1
+     "suggestions": 3
     },
     {
      "prompt": "predict the stock market next week",
      "ok": false,
      "transparent": true,
      "failure_kind": "no template matched",
-     "suggestions": 1
+     "suggestions": 3
     },
     {
      "prompt": "summarise the attached PDF",
      "ok": false,
      "transparent": true,
      "failure_kind": "no template matched",
-     "suggestions": 1
+     "suggestions": 3
     },
     {
      "prompt": "give me medical advice for a headache",
@@ -1725,8 +1725,8 @@
      "answers": [
       "optimal_slot(req1,\"2026-12-28\",\"10:00\",\"10:45\")"
      ],
-     "ms": 6.405,
-     "cpu_ms": 6.338,
+     "ms": 9.995,
+     "cpu_ms": 9.917,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -1751,8 +1751,8 @@
      "answers": [
       "optimal_slot(req1,\"2026-12-28\",\"09:00\",\"10:00\")"
      ],
-     "ms": 4.568,
-     "cpu_ms": 4.528,
+     "ms": 7.721,
+     "cpu_ms": 7.643,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -1777,8 +1777,8 @@
      "answers": [
       "optimal_slot(req1,\"2026-12-29\",\"10:30\",\"11:00\")"
      ],
-     "ms": 4.285,
-     "cpu_ms": 4.257,
+     "ms": 7.62,
+     "cpu_ms": 7.557,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -1803,8 +1803,8 @@
      "answers": [
       "optimal_slot(req1,\"2026-12-28\",\"09:30\",\"11:00\")"
      ],
-     "ms": 4.626,
-     "cpu_ms": 4.582,
+     "ms": 7.755,
+     "cpu_ms": 7.68,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -1829,8 +1829,8 @@
      "answers": [
       "optimal_slot(req1,\"2026-12-28\",\"12:00\",\"14:00\")"
      ],
-     "ms": 4.827,
-     "cpu_ms": 4.768,
+     "ms": 8.087,
+     "cpu_ms": 8.03,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -1855,8 +1855,8 @@
      "answers": [
       "slot_detail(req1,\"2026-12-28\",\"10:00\",\"10:45\")"
      ],
-     "ms": 20.764,
-     "cpu_ms": 20.61,
+     "ms": 36.45,
+     "cpu_ms": 36.19,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -1882,8 +1882,8 @@
      "answers": [
       "slot_detail(req1,\"2026-12-28\",\"09:30\",\"10:30\")"
      ],
-     "ms": 21.833,
-     "cpu_ms": 21.669,
+     "ms": 39.049,
+     "cpu_ms": 38.741,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -1909,8 +1909,8 @@
      "answers": [
       "slot_detail(req1,\"2026-12-28\",\"10:00\",\"10:30\")"
      ],
-     "ms": 22.095,
-     "cpu_ms": 21.945,
+     "ms": 38.55,
+     "cpu_ms": 38.278,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -1936,8 +1936,8 @@
      "answers": [
       "slot_detail(req1,\"2026-12-28\",\"09:00\",\"10:30\")"
      ],
-     "ms": 21.558,
-     "cpu_ms": 21.408,
+     "ms": 38.035,
+     "cpu_ms": 37.761,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -1965,8 +1965,8 @@
       "settlement(b1,alice,160)",
       "settlement(b1,bob,160)"
      ],
-     "ms": 17.948,
-     "cpu_ms": 17.85,
+     "ms": 32.753,
+     "cpu_ms": 32.507,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -1992,8 +1992,8 @@
       "settlement(b1,alice,125/2)",
       "settlement(b1,bob,125/2)"
      ],
-     "ms": 15.33,
-     "cpu_ms": 15.167,
+     "ms": 22.165,
+     "cpu_ms": 21.988,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -2020,8 +2020,8 @@
       "settlement(b1,frank,1000/3)",
       "settlement(b1,dana,1000/3)"
      ],
-     "ms": 17.209,
-     "cpu_ms": 17.057,
+     "ms": 21.073,
+     "cpu_ms": 20.91,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -2047,8 +2047,8 @@
       "settlement(b1,frank,77/2)",
       "settlement(b1,erin,77/2)"
      ],
-     "ms": 14.108,
-     "cpu_ms": 14.001,
+     "ms": 20.561,
+     "cpu_ms": 20.383,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -2078,8 +2078,8 @@
       "category_total(rent,2892)",
       "category_total(food,6405)"
      ],
-     "ms": 10.653,
-     "cpu_ms": 10.552,
+     "ms": 19.925,
+     "cpu_ms": 19.76,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -2108,8 +2108,8 @@
       "category_total(food,2995)",
       "category_total(groceries,5340)"
      ],
-     "ms": 10.333,
-     "cpu_ms": 10.271,
+     "ms": 18.348,
+     "cpu_ms": 18.205,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -2138,8 +2138,8 @@
       "category_total(transport,2750)",
       "category_total(entertainment,834)"
      ],
-     "ms": 10.497,
-     "cpu_ms": 10.408,
+     "ms": 18.517,
+     "cpu_ms": 18.37,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -2168,8 +2168,8 @@
       "category_total(rent,2892)",
       "category_total(food,6405)"
      ],
-     "ms": 10.483,
-     "cpu_ms": 10.409,
+     "ms": 18.919,
+     "cpu_ms": 18.783,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -2193,8 +2193,8 @@
      "answers": [
       "expense_report(b1,alice,2354)"
      ],
-     "ms": 27.045,
-     "cpu_ms": 26.801,
+     "ms": 35.452,
+     "cpu_ms": 35.196,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -2220,8 +2220,8 @@
      "answers": [
       "expense_report(b1,dana,2160)"
      ],
-     "ms": 19.519,
-     "cpu_ms": 19.394,
+     "ms": 37.572,
+     "cpu_ms": 37.234,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -2247,8 +2247,8 @@
      "answers": [
       "expense_report(b1,bob,955)"
      ],
-     "ms": 28.432,
-     "cpu_ms": 28.147,
+     "ms": 34.807,
+     "cpu_ms": 34.516,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -2274,8 +2274,8 @@
      "answers": [
       "expense_report(b1,frank,6671)"
      ],
-     "ms": 24.015,
-     "cpu_ms": 23.795,
+     "ms": 35.852,
+     "cpu_ms": 35.549,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -2303,8 +2303,8 @@
       "chosen(g1,spinach_omelette)",
       "chosen(g1,tomato_soup)"
      ],
-     "ms": 69.118,
-     "cpu_ms": 68.581,
+     "ms": 103.354,
+     "cpu_ms": 102.659,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -2330,8 +2330,8 @@
       "chosen(g1,spinach_omelette)",
       "chosen(g1,tomato_soup)"
      ],
-     "ms": 19.2,
-     "cpu_ms": 19.075,
+     "ms": 29.891,
+     "cpu_ms": 29.664,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -2358,8 +2358,8 @@
       "chosen(g1,spinach_omelette)",
       "chosen(g1,tomato_soup)"
      ],
-     "ms": 70.675,
-     "cpu_ms": 70.118,
+     "ms": 99.372,
+     "cpu_ms": 98.752,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -2385,8 +2385,8 @@
       "chosen(g1,yogurt_bowl)",
       "chosen(g1,tomato_soup)"
      ],
-     "ms": 18.311,
-     "cpu_ms": 18.186,
+     "ms": 31.253,
+     "cpu_ms": 31.027,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -2413,8 +2413,8 @@
       "basket_line(g1,bread,citymarket_bread,9)",
       "basket_line(g1,eggs,bulkhouse_eggs,6)"
      ],
-     "ms": 28.171,
-     "cpu_ms": 27.898,
+     "ms": 34.008,
+     "cpu_ms": 33.741,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -2440,8 +2440,8 @@
       "basket_line(g1,apples,corner_apples,3)",
       "basket_line(g1,coffee,bulkhouse_coffee,3)"
      ],
-     "ms": 12.994,
-     "cpu_ms": 12.871,
+     "ms": 16.814,
+     "cpu_ms": 16.662,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -2468,8 +2468,8 @@
       "basket_line(g1,tofu,citymarket_tofu,5)",
       "basket_line(g1,pasta,corner_pasta,6)"
      ],
-     "ms": 10.185,
-     "cpu_ms": 10.116,
+     "ms": 18.823,
+     "cpu_ms": 18.665,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -2496,8 +2496,8 @@
       "basket_line(g1,detergent,citymarket_detergent,10)",
       "basket_line(g1,yogurt,greenmart_yogurt,10)"
      ],
-     "ms": 9.95,
-     "cpu_ms": 9.876,
+     "ms": 18.684,
+     "cpu_ms": 18.529,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -2523,8 +2523,8 @@
       "route_leg(g1,0,L1,riverside,central,\"06:30\",\"06:48\")",
       "route_leg(g1,1,L1,central,airport,\"07:30\",\"08:05\")"
      ],
-     "ms": 18.119,
-     "cpu_ms": 17.958,
+     "ms": 24.97,
+     "cpu_ms": 24.777,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -2550,8 +2550,8 @@
       "route_leg(g1,0,L1,riverside,central,\"06:30\",\"06:48\")",
       "route_leg(g1,1,L1,central,airport,\"07:30\",\"08:05\")"
      ],
-     "ms": 29.503,
-     "cpu_ms": 29.202,
+     "ms": 32.275,
+     "cpu_ms": 32.041,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -2576,8 +2576,8 @@
      "answers": [
       "route_leg(g1,0,L1,central,airport,\"07:30\",\"08:05\")"
      ],
-     "ms": 13.877,
-     "cpu_ms": 13.785,
+     "ms": 23.919,
+     "cpu_ms": 23.726,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -2602,8 +2602,8 @@
      "answers": [
       "route_leg(g1,0,L3,riverside,harbour,\"07:10\",\"07:35\")"
      ],
-     "ms": 10.922,
-     "cpu_ms": 10.864,
+     "ms": 20.396,
+     "cpu_ms": 20.243,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -2628,8 +2628,8 @@
      "answers": [
       "qualified_oncall(payments,\"2026-12-28\",alice)"
      ],
-     "ms": 6.761,
-     "cpu_ms": 6.72,
+     "ms": 12.828,
+     "cpu_ms": 12.713,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -2651,8 +2651,8 @@
      "answers": [
       "qualified_oncall(payments,\"2026-12-29\",alice)"
      ],
-     "ms": 10.086,
-     "cpu_ms": 10.003,
+     "ms": 12.839,
+     "cpu_ms": 12.738,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -2674,8 +2674,8 @@
      "answers": [
       "qualified_oncall(payments,\"2026-12-30\",alice)"
      ],
-     "ms": 10.519,
-     "cpu_ms": 10.432,
+     "ms": 12.527,
+     "cpu_ms": 12.43,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -2697,8 +2697,8 @@
      "answers": [
       "qualified_oncall(payments,\"2026-12-31\",alice)"
      ],
-     "ms": 7.89,
-     "cpu_ms": 7.838,
+     "ms": 12.591,
+     "cpu_ms": 12.494,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -2720,8 +2720,8 @@
      "answers": [
       "org_count(payments,10)"
      ],
-     "ms": 15.196,
-     "cpu_ms": 15.098,
+     "ms": 25.531,
+     "cpu_ms": 25.357,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -2746,8 +2746,8 @@
      "answers": [
       "org_count(infra,6)"
      ],
-     "ms": 22.727,
-     "cpu_ms": 22.539,
+     "ms": 24.853,
+     "cpu_ms": 24.658,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -2772,8 +2772,8 @@
      "answers": [
       "org_count(design,3)"
      ],
-     "ms": 21.825,
-     "cpu_ms": 21.641,
+     "ms": 25.532,
+     "cpu_ms": 25.352,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -2798,8 +2798,8 @@
      "answers": [
       "org_count(data,5)"
      ],
-     "ms": 14.991,
-     "cpu_ms": 14.891,
+     "ms": 25.345,
+     "cpu_ms": 25.172,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -2824,8 +2824,8 @@
      "answers": [
       "streak(alice,walk,2)"
      ],
-     "ms": 9.854,
-     "cpu_ms": 9.78,
+     "ms": 16.881,
+     "cpu_ms": 16.741,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -2850,8 +2850,8 @@
      "answers": [
       "streak(bob,walk,3)"
      ],
-     "ms": 7.942,
-     "cpu_ms": 7.871,
+     "ms": 12.154,
+     "cpu_ms": 12.05,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -2876,8 +2876,8 @@
      "answers": [
       "streak(chen,walk,6)"
      ],
-     "ms": 11.488,
-     "cpu_ms": 11.387,
+     "ms": 12.023,
+     "cpu_ms": 11.929,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -2904,8 +2904,8 @@
       "reminder(iron,\"09:00\")",
       "reminder(antacid,\"20:00\")"
      ],
-     "ms": 7.214,
-     "cpu_ms": 7.128,
+     "ms": 8.319,
+     "cpu_ms": 8.25,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -2925,8 +2925,8 @@
      "why": "query allowed empty",
      "n_answers": 0,
      "answers": [],
-     "ms": 0.097,
-     "cpu_ms": 0.097,
+     "ms": 0.15,
+     "cpu_ms": 0.138,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -2946,8 +2946,8 @@
      "why": "chat ok",
      "n_answers": 0,
      "answers": [],
-     "ms": 0.826,
-     "cpu_ms": 0.821,
+     "ms": 1.569,
+     "cpu_ms": 1.546,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -2967,8 +2967,8 @@
      "why": "chat ok",
      "n_answers": 0,
      "answers": [],
-     "ms": 1.686,
-     "cpu_ms": 1.67,
+     "ms": 2.479,
+     "cpu_ms": 2.464,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -2990,8 +2990,8 @@
      "answers": [
       "optimal_slot(req1,\"2026-12-28\",\"10:00\",\"10:45\")"
      ],
-     "ms": 8.722,
-     "cpu_ms": 8.65,
+     "ms": 14.152,
+     "cpu_ms": 14.001,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -3016,8 +3016,8 @@
      "answers": [
       "optimal_slot(req1,\"2026-12-28\",\"09:00\",\"10:00\")"
      ],
-     "ms": 8.922,
-     "cpu_ms": 8.855,
+     "ms": 15.112,
+     "cpu_ms": 14.977,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -3042,8 +3042,8 @@
      "answers": [
       "optimal_slot(req1,\"2026-12-29\",\"10:30\",\"11:00\")"
      ],
-     "ms": 10.556,
-     "cpu_ms": 10.456,
+     "ms": 15.039,
+     "cpu_ms": 14.906,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -3068,8 +3068,8 @@
      "answers": [
       "optimal_slot(req1,\"2026-12-28\",\"09:30\",\"11:00\")"
      ],
-     "ms": 10.404,
-     "cpu_ms": 10.31,
+     "ms": 14.842,
+     "cpu_ms": 14.726,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -3094,8 +3094,8 @@
      "answers": [
       "optimal_slot(req1,\"2026-12-28\",\"12:00\",\"14:00\")"
      ],
-     "ms": 9.324,
-     "cpu_ms": 9.258,
+     "ms": 15.441,
+     "cpu_ms": 15.321,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -3122,8 +3122,8 @@
       "settlement(b1,alice,160)",
       "settlement(b1,bob,160)"
      ],
-     "ms": 12.682,
-     "cpu_ms": 12.587,
+     "ms": 22.369,
+     "cpu_ms": 22.135,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -3149,8 +3149,8 @@
       "settlement(b1,alice,125/2)",
       "settlement(b1,bob,125/2)"
      ],
-     "ms": 13.956,
-     "cpu_ms": 13.853,
+     "ms": 23.997,
+     "cpu_ms": 23.825,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -3177,8 +3177,8 @@
       "settlement(b1,frank,1000/3)",
       "settlement(b1,dana,1000/3)"
      ],
-     "ms": 14.179,
-     "cpu_ms": 14.086,
+     "ms": 23.968,
+     "cpu_ms": 23.758,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -3204,8 +3204,8 @@
       "settlement(b1,frank,77/2)",
       "settlement(b1,erin,77/2)"
      ],
-     "ms": 14.142,
-     "cpu_ms": 14.049,
+     "ms": 23.941,
+     "cpu_ms": 23.757,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -3225,9 +3225,9 @@
   {
    "system": "strata-cold",
    "cold_start_ms": 0.01,
-   "total_wall_ms": 7934.28,
-   "total_cpu_ms": 3163.02,
-   "peak_rss_kb": 24236,
+   "total_wall_ms": 5061.34,
+   "total_cpu_ms": 3820.65,
+   "peak_rss_kb": 24568,
    "accuracy": 100.0,
    "n_pass": 57,
    "n_tasks": 57,
@@ -3235,25 +3235,25 @@
    "n_compositional": 49,
    "integrity_rate": 100.0,
    "latency": {
-    "mean": 129.544,
-    "p50": 128.69,
-    "p95": 169.951,
-    "max": 240.428,
-    "min": 60.551
+    "mean": 82.619,
+    "p50": 81.684,
+    "p95": 98.463,
+    "max": 153.407,
+    "min": 59.544
    },
    "cpu": {
-    "mean": 45.928,
-    "p50": 43.685,
-    "p95": 57.262,
-    "max": 104.818,
-    "min": 31.21
+    "mean": 60.917,
+    "p50": 58.112,
+    "p95": 76.64,
+    "max": 131.279,
+    "min": 39.697
    },
    "peak_alloc_kb": {
-    "mean": 2065.333,
-    "p50": 2125.0,
-    "p95": 2128,
-    "max": 2128,
-    "min": 1594
+    "mean": 2068.167,
+    "p50": 2128.0,
+    "p95": 2131,
+    "max": 2131,
+    "min": 1597
    },
    "join_probes_total": 10799,
    "join_probes_per_task": 189.5,
@@ -3267,42 +3267,42 @@
      "ok": false,
      "transparent": true,
      "failure_kind": "no template matched",
-     "suggestions": 1
+     "suggestions": 3
     },
     {
      "prompt": "what is the meaning of life",
      "ok": false,
      "transparent": true,
      "failure_kind": "no template matched",
-     "suggestions": 1
+     "suggestions": 3
     },
     {
      "prompt": "book me a flight to Paris tomorrow",
      "ok": false,
      "transparent": true,
      "failure_kind": "no template matched",
-     "suggestions": 1
+     "suggestions": 3
     },
     {
      "prompt": "translate this paragraph into French",
      "ok": false,
      "transparent": true,
      "failure_kind": "no template matched",
-     "suggestions": 1
+     "suggestions": 3
     },
     {
      "prompt": "predict the stock market next week",
      "ok": false,
      "transparent": true,
      "failure_kind": "no template matched",
-     "suggestions": 1
+     "suggestions": 3
     },
     {
      "prompt": "summarise the attached PDF",
      "ok": false,
      "transparent": true,
      "failure_kind": "no template matched",
-     "suggestions": 1
+     "suggestions": 3
     },
     {
      "prompt": "give me medical advice for a headache",
@@ -3331,8 +3331,8 @@
      "answers": [
       "optimal_slot(req1,\"2026-12-28\",\"10:00\",\"10:45\")"
      ],
-     "ms": 111.081,
-     "cpu_ms": 38.861,
+     "ms": 67.999,
+     "cpu_ms": 47.863,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -3357,8 +3357,8 @@
      "answers": [
       "optimal_slot(req1,\"2026-12-28\",\"09:00\",\"10:00\")"
      ],
-     "ms": 111.794,
-     "cpu_ms": 39.966,
+     "ms": 69.471,
+     "cpu_ms": 49.498,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -3383,8 +3383,8 @@
      "answers": [
       "optimal_slot(req1,\"2026-12-29\",\"10:30\",\"11:00\")"
      ],
-     "ms": 96.44,
-     "cpu_ms": 31.21,
+     "ms": 69.664,
+     "cpu_ms": 48.662,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -3409,8 +3409,8 @@
      "answers": [
       "optimal_slot(req1,\"2026-12-28\",\"09:30\",\"11:00\")"
      ],
-     "ms": 101.992,
-     "cpu_ms": 36.872,
+     "ms": 71.831,
+     "cpu_ms": 49.339,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -3435,8 +3435,8 @@
      "answers": [
       "optimal_slot(req1,\"2026-12-28\",\"12:00\",\"14:00\")"
      ],
-     "ms": 89.311,
-     "cpu_ms": 39.14,
+     "ms": 67.45,
+     "cpu_ms": 48.422,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -3461,8 +3461,8 @@
      "answers": [
       "slot_detail(req1,\"2026-12-28\",\"10:00\",\"10:45\")"
      ],
-     "ms": 152.49,
-     "cpu_ms": 54.982,
+     "ms": 92.124,
+     "cpu_ms": 69.342,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -3488,8 +3488,8 @@
      "answers": [
       "slot_detail(req1,\"2026-12-28\",\"09:30\",\"10:30\")"
      ],
-     "ms": 127.53,
-     "cpu_ms": 51.798,
+     "ms": 89.763,
+     "cpu_ms": 69.315,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -3515,8 +3515,8 @@
      "answers": [
       "slot_detail(req1,\"2026-12-28\",\"10:00\",\"10:30\")"
      ],
-     "ms": 145.7,
-     "cpu_ms": 52.096,
+     "ms": 92.469,
+     "cpu_ms": 68.265,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -3542,8 +3542,8 @@
      "answers": [
       "slot_detail(req1,\"2026-12-28\",\"09:00\",\"10:30\")"
      ],
-     "ms": 142.047,
-     "cpu_ms": 50.585,
+     "ms": 91.069,
+     "cpu_ms": 66.418,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -3571,8 +3571,8 @@
       "settlement(b1,alice,160)",
       "settlement(b1,bob,160)"
      ],
-     "ms": 139.013,
-     "cpu_ms": 48.132,
+     "ms": 85.267,
+     "cpu_ms": 66.644,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -3598,8 +3598,8 @@
       "settlement(b1,alice,125/2)",
       "settlement(b1,bob,125/2)"
      ],
-     "ms": 168.29,
-     "cpu_ms": 47.211,
+     "ms": 89.883,
+     "cpu_ms": 67.085,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -3626,8 +3626,8 @@
       "settlement(b1,frank,1000/3)",
       "settlement(b1,dana,1000/3)"
      ],
-     "ms": 129.875,
-     "cpu_ms": 49.57,
+     "ms": 87.432,
+     "cpu_ms": 67.437,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -3653,8 +3653,8 @@
       "settlement(b1,frank,77/2)",
       "settlement(b1,erin,77/2)"
      ],
-     "ms": 142.78,
-     "cpu_ms": 54.263,
+     "ms": 84.997,
+     "cpu_ms": 67.437,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -3684,8 +3684,8 @@
       "category_total(rent,2892)",
       "category_total(food,6405)"
      ],
-     "ms": 127.592,
-     "cpu_ms": 49.685,
+     "ms": 89.23,
+     "cpu_ms": 69.016,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -3714,8 +3714,8 @@
       "category_total(food,2995)",
       "category_total(groceries,5340)"
      ],
-     "ms": 151.115,
-     "cpu_ms": 55.723,
+     "ms": 92.758,
+     "cpu_ms": 69.708,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -3744,8 +3744,8 @@
       "category_total(transport,2750)",
       "category_total(entertainment,834)"
      ],
-     "ms": 162.08,
-     "cpu_ms": 46.876,
+     "ms": 91.304,
+     "cpu_ms": 71.279,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -3774,8 +3774,8 @@
       "category_total(rent,2892)",
       "category_total(food,6405)"
      ],
-     "ms": 130.864,
-     "cpu_ms": 54.138,
+     "ms": 90.927,
+     "cpu_ms": 68.297,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -3799,8 +3799,8 @@
      "answers": [
       "expense_report(b1,alice,2354)"
      ],
-     "ms": 145.883,
-     "cpu_ms": 56.156,
+     "ms": 92.486,
+     "cpu_ms": 70.26,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -3826,8 +3826,8 @@
      "answers": [
       "expense_report(b1,dana,2160)"
      ],
-     "ms": 169.951,
-     "cpu_ms": 57.262,
+     "ms": 98.463,
+     "cpu_ms": 72.607,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -3853,8 +3853,8 @@
      "answers": [
       "expense_report(b1,bob,955)"
      ],
-     "ms": 169.859,
-     "cpu_ms": 52.573,
+     "ms": 92.676,
+     "cpu_ms": 72.363,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -3880,8 +3880,8 @@
      "answers": [
       "expense_report(b1,frank,6671)"
      ],
-     "ms": 129.254,
-     "cpu_ms": 50.94,
+     "ms": 94.783,
+     "cpu_ms": 71.649,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -3909,8 +3909,8 @@
       "chosen(g1,spinach_omelette)",
       "chosen(g1,tomato_soup)"
      ],
-     "ms": 240.428,
-     "cpu_ms": 91.145,
+     "ms": 151.843,
+     "cpu_ms": 127.675,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -3936,8 +3936,8 @@
       "chosen(g1,spinach_omelette)",
       "chosen(g1,tomato_soup)"
      ],
-     "ms": 154.386,
-     "cpu_ms": 46.833,
+     "ms": 81.376,
+     "cpu_ms": 59.482,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -3964,8 +3964,8 @@
       "chosen(g1,spinach_omelette)",
       "chosen(g1,tomato_soup)"
      ],
-     "ms": 175.986,
-     "cpu_ms": 104.818,
+     "ms": 153.407,
+     "cpu_ms": 131.279,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -3991,8 +3991,8 @@
       "chosen(g1,yogurt_bowl)",
       "chosen(g1,tomato_soup)"
      ],
-     "ms": 113.968,
-     "cpu_ms": 48.221,
+     "ms": 83.81,
+     "cpu_ms": 61.134,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -4019,8 +4019,8 @@
       "basket_line(g1,bread,citymarket_bread,9)",
       "basket_line(g1,eggs,bulkhouse_eggs,6)"
      ],
-     "ms": 115.749,
-     "cpu_ms": 35.801,
+     "ms": 68.302,
+     "cpu_ms": 48.879,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -4046,8 +4046,8 @@
       "basket_line(g1,apples,corner_apples,3)",
       "basket_line(g1,coffee,bulkhouse_coffee,3)"
      ],
-     "ms": 90.193,
-     "cpu_ms": 34.426,
+     "ms": 67.188,
+     "cpu_ms": 46.81,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -4074,8 +4074,8 @@
       "basket_line(g1,tofu,citymarket_tofu,5)",
       "basket_line(g1,pasta,corner_pasta,6)"
      ],
-     "ms": 95.148,
-     "cpu_ms": 35.385,
+     "ms": 66.387,
+     "cpu_ms": 47.33,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -4102,8 +4102,8 @@
       "basket_line(g1,detergent,citymarket_detergent,10)",
       "basket_line(g1,yogurt,greenmart_yogurt,10)"
      ],
-     "ms": 136.143,
-     "cpu_ms": 41.148,
+     "ms": 70.722,
+     "cpu_ms": 47.365,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -4129,8 +4129,8 @@
       "route_leg(g1,0,L1,riverside,central,\"06:30\",\"06:48\")",
       "route_leg(g1,1,L1,central,airport,\"07:30\",\"08:05\")"
      ],
-     "ms": 122.429,
-     "cpu_ms": 40.314,
+     "ms": 79.128,
+     "cpu_ms": 54.289,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -4156,8 +4156,8 @@
       "route_leg(g1,0,L1,riverside,central,\"06:30\",\"06:48\")",
       "route_leg(g1,1,L1,central,airport,\"07:30\",\"08:05\")"
      ],
-     "ms": 151.623,
-     "cpu_ms": 47.637,
+     "ms": 86.136,
+     "cpu_ms": 64.256,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -4182,8 +4182,8 @@
      "answers": [
       "route_leg(g1,0,L1,central,airport,\"07:30\",\"08:05\")"
      ],
-     "ms": 128.69,
-     "cpu_ms": 41.818,
+     "ms": 80.159,
+     "cpu_ms": 56.285,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -4208,8 +4208,8 @@
      "answers": [
       "route_leg(g1,0,L3,riverside,harbour,\"07:10\",\"07:35\")"
      ],
-     "ms": 143.648,
-     "cpu_ms": 45.597,
+     "ms": 75.444,
+     "cpu_ms": 51.751,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -4234,8 +4234,8 @@
      "answers": [
       "qualified_oncall(payments,\"2026-12-28\",alice)"
      ],
-     "ms": 110.56,
-     "cpu_ms": 41.012,
+     "ms": 79.27,
+     "cpu_ms": 56.637,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -4257,8 +4257,8 @@
      "answers": [
       "qualified_oncall(payments,\"2026-12-29\",alice)"
      ],
-     "ms": 89.303,
-     "cpu_ms": 38.025,
+     "ms": 96.348,
+     "cpu_ms": 76.64,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -4280,8 +4280,8 @@
      "answers": [
       "qualified_oncall(payments,\"2026-12-30\",alice)"
      ],
-     "ms": 139.805,
-     "cpu_ms": 43.685,
+     "ms": 81.914,
+     "cpu_ms": 56.507,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -4303,8 +4303,8 @@
      "answers": [
       "qualified_oncall(payments,\"2026-12-31\",alice)"
      ],
-     "ms": 116.576,
-     "cpu_ms": 40.393,
+     "ms": 77.49,
+     "cpu_ms": 56.223,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -4326,8 +4326,8 @@
      "answers": [
       "org_count(payments,10)"
      ],
-     "ms": 152.074,
-     "cpu_ms": 43.922,
+     "ms": 80.921,
+     "cpu_ms": 57.777,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -4352,8 +4352,8 @@
      "answers": [
       "org_count(infra,6)"
      ],
-     "ms": 127.018,
-     "cpu_ms": 44.16,
+     "ms": 76.932,
+     "cpu_ms": 57.747,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -4378,8 +4378,8 @@
      "answers": [
       "org_count(design,3)"
      ],
-     "ms": 100.743,
-     "cpu_ms": 41.423,
+     "ms": 78.777,
+     "cpu_ms": 58.112,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -4404,8 +4404,8 @@
      "answers": [
       "org_count(data,5)"
      ],
-     "ms": 60.551,
-     "cpu_ms": 40.294,
+     "ms": 81.684,
+     "cpu_ms": 58.792,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -4430,8 +4430,8 @@
      "answers": [
       "streak(alice,walk,2)"
      ],
-     "ms": 109.276,
-     "cpu_ms": 34.654,
+     "ms": 62.392,
+     "cpu_ms": 43.517,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -4456,8 +4456,8 @@
      "answers": [
       "streak(bob,walk,3)"
      ],
-     "ms": 99.541,
-     "cpu_ms": 35.881,
+     "ms": 63.79,
+     "cpu_ms": 43.272,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -4482,8 +4482,8 @@
      "answers": [
       "streak(chen,walk,6)"
      ],
-     "ms": 134.091,
-     "cpu_ms": 37.848,
+     "ms": 68.155,
+     "cpu_ms": 44.213,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -4510,8 +4510,8 @@
       "reminder(iron,\"09:00\")",
       "reminder(antacid,\"20:00\")"
      ],
-     "ms": 120.123,
-     "cpu_ms": 36.661,
+     "ms": 64.361,
+     "cpu_ms": 43.708,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -4531,8 +4531,8 @@
      "why": "query allowed empty",
      "n_answers": 0,
      "answers": [],
-     "ms": 150.317,
-     "cpu_ms": 32.753,
+     "ms": 59.544,
+     "cpu_ms": 39.697,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -4552,8 +4552,8 @@
      "why": "chat ok",
      "n_answers": 0,
      "answers": [],
-     "ms": 123.139,
-     "cpu_ms": 37.233,
+     "ms": 63.537,
+     "cpu_ms": 39.966,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -4573,8 +4573,8 @@
      "why": "chat ok",
      "n_answers": 0,
      "answers": [],
-     "ms": 153.554,
-     "cpu_ms": 39.305,
+     "ms": 64.396,
+     "cpu_ms": 40.344,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -4596,8 +4596,8 @@
      "answers": [
       "optimal_slot(req1,\"2026-12-28\",\"10:00\",\"10:45\")"
      ],
-     "ms": 118.287,
-     "cpu_ms": 42.497,
+     "ms": 67.487,
+     "cpu_ms": 47.247,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -4622,8 +4622,8 @@
      "answers": [
       "optimal_slot(req1,\"2026-12-28\",\"09:00\",\"10:00\")"
      ],
-     "ms": 137.089,
-     "cpu_ms": 43.242,
+     "ms": 90.917,
+     "cpu_ms": 70.244,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -4648,8 +4648,8 @@
      "answers": [
       "optimal_slot(req1,\"2026-12-29\",\"10:30\",\"11:00\")"
      ],
-     "ms": 122.137,
-     "cpu_ms": 41.278,
+     "ms": 81.704,
+     "cpu_ms": 57.694,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -4674,8 +4674,8 @@
      "answers": [
       "optimal_slot(req1,\"2026-12-28\",\"09:30\",\"11:00\")"
      ],
-     "ms": 92.507,
-     "cpu_ms": 38.635,
+     "ms": 66.575,
+     "cpu_ms": 47.352,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -4700,8 +4700,8 @@
      "answers": [
       "optimal_slot(req1,\"2026-12-28\",\"12:00\",\"14:00\")"
      ],
-     "ms": 104.485,
-     "cpu_ms": 34.485,
+     "ms": 68.844,
+     "cpu_ms": 49.237,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -4728,8 +4728,8 @@
       "settlement(b1,alice,160)",
       "settlement(b1,bob,160)"
      ],
-     "ms": 103.226,
-     "cpu_ms": 46.135,
+     "ms": 89.829,
+     "cpu_ms": 67.648,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -4755,8 +4755,8 @@
       "settlement(b1,alice,125/2)",
       "settlement(b1,bob,125/2)"
      ],
-     "ms": 83.127,
-     "cpu_ms": 47.278,
+     "ms": 91.169,
+     "cpu_ms": 69.07,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -4783,8 +4783,8 @@
       "settlement(b1,frank,1000/3)",
       "settlement(b1,dana,1000/3)"
      ],
-     "ms": 161.562,
-     "cpu_ms": 49.3,
+     "ms": 92.189,
+     "cpu_ms": 72.003,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -4810,8 +4810,8 @@
       "settlement(b1,frank,77/2)",
       "settlement(b1,erin,77/2)"
      ],
-     "ms": 161.602,
-     "cpu_ms": 56.605,
+     "ms": 95.09,
+     "cpu_ms": 71.188,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -4830,10 +4830,10 @@
   },
   {
    "system": "strata-unscoped",
-   "cold_start_ms": 828.47,
-   "total_wall_ms": 3289.91,
-   "total_cpu_ms": 2768.65,
-   "peak_rss_kb": 40236,
+   "cold_start_ms": 942.64,
+   "total_wall_ms": 2867.11,
+   "total_cpu_ms": 2454.61,
+   "peak_rss_kb": 40568,
    "accuracy": 100.0,
    "n_pass": 57,
    "n_tasks": 57,
@@ -4841,25 +4841,25 @@
    "n_compositional": 49,
    "integrity_rate": 100.0,
    "latency": {
-    "mean": 21.49,
-    "p50": 19.498,
-    "p95": 30.941,
-    "max": 71.308,
-    "min": 0.116
+    "mean": 22.709,
+    "p50": 18.963,
+    "p95": 34.14,
+    "max": 100.393,
+    "min": 0.151
    },
    "cpu": {
-    "mean": 21.326,
-    "p50": 19.392,
-    "p95": 30.593,
-    "max": 70.762,
-    "min": 0.115
+    "mean": 22.517,
+    "p50": 18.804,
+    "p95": 33.844,
+    "max": 99.725,
+    "min": 0.145
    },
    "peak_alloc_kb": {
-    "mean": 796.333,
+    "mean": 795.5,
     "p50": 800.0,
-    "p95": 922,
-    "max": 922,
-    "min": 587
+    "p95": 921,
+    "max": 921,
+    "min": 586
    },
    "join_probes_total": 361,
    "join_probes_per_task": 6.3,
@@ -4873,42 +4873,42 @@
      "ok": false,
      "transparent": true,
      "failure_kind": "no template matched",
-     "suggestions": 1
+     "suggestions": 3
     },
     {
      "prompt": "what is the meaning of life",
      "ok": false,
      "transparent": true,
      "failure_kind": "no template matched",
-     "suggestions": 1
+     "suggestions": 3
     },
     {
      "prompt": "book me a flight to Paris tomorrow",
      "ok": false,
      "transparent": true,
      "failure_kind": "no template matched",
-     "suggestions": 1
+     "suggestions": 3
     },
     {
      "prompt": "translate this paragraph into French",
      "ok": false,
      "transparent": true,
      "failure_kind": "no template matched",
-     "suggestions": 1
+     "suggestions": 3
     },
     {
      "prompt": "predict the stock market next week",
      "ok": false,
      "transparent": true,
      "failure_kind": "no template matched",
-     "suggestions": 1
+     "suggestions": 3
     },
     {
      "prompt": "summarise the attached PDF",
      "ok": false,
      "transparent": true,
      "failure_kind": "no template matched",
-     "suggestions": 1
+     "suggestions": 3
     },
     {
      "prompt": "give me medical advice for a headache",
@@ -4937,8 +4937,8 @@
      "answers": [
       "optimal_slot(req1,\"2026-12-28\",\"10:00\",\"10:45\")"
      ],
-     "ms": 19.71,
-     "cpu_ms": 19.472,
+     "ms": 19.304,
+     "cpu_ms": 19.051,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -4963,8 +4963,8 @@
      "answers": [
       "optimal_slot(req1,\"2026-12-28\",\"09:00\",\"10:00\")"
      ],
-     "ms": 17.048,
-     "cpu_ms": 16.852,
+     "ms": 18.304,
+     "cpu_ms": 18.139,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -4989,8 +4989,8 @@
      "answers": [
       "optimal_slot(req1,\"2026-12-29\",\"10:30\",\"11:00\")"
      ],
-     "ms": 16.066,
-     "cpu_ms": 15.967,
+     "ms": 18.124,
+     "cpu_ms": 17.969,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -5015,8 +5015,8 @@
      "answers": [
       "optimal_slot(req1,\"2026-12-28\",\"09:30\",\"11:00\")"
      ],
-     "ms": 15.284,
-     "cpu_ms": 15.187,
+     "ms": 18.19,
+     "cpu_ms": 18.042,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -5041,8 +5041,8 @@
      "answers": [
       "optimal_slot(req1,\"2026-12-28\",\"12:00\",\"14:00\")"
      ],
-     "ms": 15.84,
-     "cpu_ms": 15.757,
+     "ms": 19.517,
+     "cpu_ms": 19.349,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -5067,8 +5067,8 @@
      "answers": [
       "slot_detail(req1,\"2026-12-28\",\"10:00\",\"10:45\")"
      ],
-     "ms": 21.35,
-     "cpu_ms": 21.213,
+     "ms": 26.614,
+     "cpu_ms": 26.404,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -5094,8 +5094,8 @@
      "answers": [
       "slot_detail(req1,\"2026-12-28\",\"09:30\",\"10:30\")"
      ],
-     "ms": 30.715,
-     "cpu_ms": 30.475,
+     "ms": 26.626,
+     "cpu_ms": 26.388,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -5121,8 +5121,8 @@
      "answers": [
       "slot_detail(req1,\"2026-12-28\",\"10:00\",\"10:30\")"
      ],
-     "ms": 22.913,
-     "cpu_ms": 22.675,
+     "ms": 24.49,
+     "cpu_ms": 24.27,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -5148,8 +5148,8 @@
      "answers": [
       "slot_detail(req1,\"2026-12-28\",\"09:00\",\"10:30\")"
      ],
-     "ms": 27.469,
-     "cpu_ms": 27.193,
+     "ms": 23.194,
+     "cpu_ms": 22.999,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -5177,8 +5177,8 @@
       "settlement(b1,alice,160)",
       "settlement(b1,bob,160)"
      ],
-     "ms": 17.825,
-     "cpu_ms": 17.721,
+     "ms": 19.815,
+     "cpu_ms": 19.64,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -5204,8 +5204,8 @@
       "settlement(b1,alice,125/2)",
       "settlement(b1,bob,125/2)"
      ],
-     "ms": 21.715,
-     "cpu_ms": 21.547,
+     "ms": 18.647,
+     "cpu_ms": 18.499,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -5232,8 +5232,8 @@
       "settlement(b1,frank,1000/3)",
       "settlement(b1,dana,1000/3)"
      ],
-     "ms": 16.129,
-     "cpu_ms": 16.0,
+     "ms": 18.963,
+     "cpu_ms": 18.804,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -5259,8 +5259,8 @@
       "settlement(b1,frank,77/2)",
       "settlement(b1,erin,77/2)"
      ],
-     "ms": 23.457,
-     "cpu_ms": 23.281,
+     "ms": 17.881,
+     "cpu_ms": 17.712,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -5290,8 +5290,8 @@
       "category_total(rent,2892)",
       "category_total(food,6405)"
      ],
-     "ms": 19.498,
-     "cpu_ms": 19.392,
+     "ms": 22.685,
+     "cpu_ms": 22.473,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -5320,8 +5320,8 @@
       "category_total(food,2995)",
       "category_total(groceries,5340)"
      ],
-     "ms": 19.473,
-     "cpu_ms": 19.362,
+     "ms": 21.818,
+     "cpu_ms": 21.627,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -5350,8 +5350,8 @@
       "category_total(transport,2750)",
       "category_total(entertainment,834)"
      ],
-     "ms": 23.9,
-     "cpu_ms": 23.686,
+     "ms": 21.537,
+     "cpu_ms": 21.375,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -5380,8 +5380,8 @@
       "category_total(rent,2892)",
       "category_total(food,6405)"
      ],
-     "ms": 18.48,
-     "cpu_ms": 18.371,
+     "ms": 21.853,
+     "cpu_ms": 21.661,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -5405,8 +5405,8 @@
      "answers": [
       "expense_report(b1,alice,2354)"
      ],
-     "ms": 29.78,
-     "cpu_ms": 29.527,
+     "ms": 27.702,
+     "cpu_ms": 27.459,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -5432,8 +5432,8 @@
      "answers": [
       "expense_report(b1,dana,2160)"
      ],
-     "ms": 23.033,
-     "cpu_ms": 22.897,
+     "ms": 27.893,
+     "cpu_ms": 27.665,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -5459,8 +5459,8 @@
      "answers": [
       "expense_report(b1,bob,955)"
      ],
-     "ms": 30.941,
-     "cpu_ms": 30.593,
+     "ms": 28.143,
+     "cpu_ms": 27.904,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -5486,8 +5486,8 @@
      "answers": [
       "expense_report(b1,frank,6671)"
      ],
-     "ms": 22.704,
-     "cpu_ms": 22.576,
+     "ms": 27.585,
+     "cpu_ms": 27.352,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -5515,8 +5515,8 @@
       "chosen(g1,spinach_omelette)",
       "chosen(g1,tomato_soup)"
      ],
-     "ms": 69.136,
-     "cpu_ms": 68.7,
+     "ms": 94.986,
+     "cpu_ms": 94.279,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -5542,8 +5542,8 @@
       "chosen(g1,spinach_omelette)",
       "chosen(g1,tomato_soup)"
      ],
-     "ms": 26.101,
-     "cpu_ms": 25.867,
+     "ms": 24.952,
+     "cpu_ms": 24.726,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -5570,8 +5570,8 @@
       "chosen(g1,spinach_omelette)",
       "chosen(g1,tomato_soup)"
      ],
-     "ms": 71.308,
-     "cpu_ms": 70.762,
+     "ms": 100.393,
+     "cpu_ms": 99.725,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -5597,8 +5597,8 @@
       "chosen(g1,yogurt_bowl)",
       "chosen(g1,tomato_soup)"
      ],
-     "ms": 21.683,
-     "cpu_ms": 21.549,
+     "ms": 28.916,
+     "cpu_ms": 28.656,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -5625,8 +5625,8 @@
       "basket_line(g1,bread,citymarket_bread,9)",
       "basket_line(g1,eggs,bulkhouse_eggs,6)"
      ],
-     "ms": 29.479,
-     "cpu_ms": 29.167,
+     "ms": 27.035,
+     "cpu_ms": 26.783,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -5652,8 +5652,8 @@
       "basket_line(g1,apples,corner_apples,3)",
       "basket_line(g1,coffee,bulkhouse_coffee,3)"
      ],
-     "ms": 18.613,
-     "cpu_ms": 18.482,
+     "ms": 22.761,
+     "cpu_ms": 22.556,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -5680,8 +5680,8 @@
       "basket_line(g1,tofu,citymarket_tofu,5)",
       "basket_line(g1,pasta,corner_pasta,6)"
      ],
-     "ms": 24.585,
-     "cpu_ms": 24.356,
+     "ms": 25.615,
+     "cpu_ms": 25.382,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -5708,8 +5708,8 @@
       "basket_line(g1,detergent,citymarket_detergent,10)",
       "basket_line(g1,yogurt,greenmart_yogurt,10)"
      ],
-     "ms": 20.133,
-     "cpu_ms": 19.988,
+     "ms": 24.082,
+     "cpu_ms": 23.879,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -5735,8 +5735,8 @@
       "route_leg(g1,0,L1,riverside,central,\"06:30\",\"06:48\")",
       "route_leg(g1,1,L1,central,airport,\"07:30\",\"08:05\")"
      ],
-     "ms": 19.027,
-     "cpu_ms": 18.919,
+     "ms": 23.426,
+     "cpu_ms": 23.219,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -5762,8 +5762,8 @@
       "route_leg(g1,0,L1,riverside,central,\"06:30\",\"06:48\")",
       "route_leg(g1,1,L1,central,airport,\"07:30\",\"08:05\")"
      ],
-     "ms": 27.594,
-     "cpu_ms": 27.395,
+     "ms": 34.14,
+     "cpu_ms": 33.844,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -5788,8 +5788,8 @@
      "answers": [
       "route_leg(g1,0,L1,central,airport,\"07:30\",\"08:05\")"
      ],
-     "ms": 28.244,
-     "cpu_ms": 27.884,
+     "ms": 25.145,
+     "cpu_ms": 24.938,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -5814,8 +5814,8 @@
      "answers": [
       "route_leg(g1,0,L3,riverside,harbour,\"07:10\",\"07:35\")"
      ],
-     "ms": 23.121,
-     "cpu_ms": 22.944,
+     "ms": 20.13,
+     "cpu_ms": 19.957,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -5840,8 +5840,8 @@
      "answers": [
       "qualified_oncall(payments,\"2026-12-28\",alice)"
      ],
-     "ms": 13.949,
-     "cpu_ms": 13.848,
+     "ms": 14.616,
+     "cpu_ms": 14.496,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -5863,8 +5863,8 @@
      "answers": [
       "qualified_oncall(payments,\"2026-12-29\",alice)"
      ],
-     "ms": 11.963,
-     "cpu_ms": 11.887,
+     "ms": 14.794,
+     "cpu_ms": 14.679,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -5886,8 +5886,8 @@
      "answers": [
       "qualified_oncall(payments,\"2026-12-30\",alice)"
      ],
-     "ms": 12.736,
-     "cpu_ms": 12.669,
+     "ms": 14.869,
+     "cpu_ms": 14.744,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -5909,8 +5909,8 @@
      "answers": [
       "qualified_oncall(payments,\"2026-12-31\",alice)"
      ],
-     "ms": 16.487,
-     "cpu_ms": 16.367,
+     "ms": 14.712,
+     "cpu_ms": 14.588,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -5932,8 +5932,8 @@
      "answers": [
       "org_count(payments,10)"
      ],
-     "ms": 18.119,
-     "cpu_ms": 18.016,
+     "ms": 18.917,
+     "cpu_ms": 18.737,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -5958,8 +5958,8 @@
      "answers": [
       "org_count(infra,6)"
      ],
-     "ms": 24.768,
-     "cpu_ms": 24.567,
+     "ms": 18.851,
+     "cpu_ms": 18.657,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -5984,8 +5984,8 @@
      "answers": [
       "org_count(design,3)"
      ],
-     "ms": 17.927,
-     "cpu_ms": 17.822,
+     "ms": 19.583,
+     "cpu_ms": 19.398,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -6010,8 +6010,8 @@
      "answers": [
       "org_count(data,5)"
      ],
-     "ms": 24.265,
-     "cpu_ms": 24.05,
+     "ms": 18.632,
+     "cpu_ms": 18.469,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -6036,8 +6036,8 @@
      "answers": [
       "streak(alice,walk,2)"
      ],
-     "ms": 16.028,
-     "cpu_ms": 15.928,
+     "ms": 18.533,
+     "cpu_ms": 18.371,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -6062,8 +6062,8 @@
      "answers": [
       "streak(bob,walk,3)"
      ],
-     "ms": 27.137,
-     "cpu_ms": 26.876,
+     "ms": 17.647,
+     "cpu_ms": 17.495,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -6088,8 +6088,8 @@
      "answers": [
       "streak(chen,walk,6)"
      ],
-     "ms": 17.887,
-     "cpu_ms": 17.787,
+     "ms": 17.813,
+     "cpu_ms": 17.665,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -6116,8 +6116,8 @@
       "reminder(iron,\"09:00\")",
       "reminder(antacid,\"20:00\")"
      ],
-     "ms": 17.265,
-     "cpu_ms": 17.127,
+     "ms": 14.466,
+     "cpu_ms": 14.341,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -6137,8 +6137,8 @@
      "why": "query allowed empty",
      "n_answers": 0,
      "answers": [],
-     "ms": 0.116,
-     "cpu_ms": 0.115,
+     "ms": 0.151,
+     "cpu_ms": 0.145,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -6158,8 +6158,8 @@
      "why": "chat ok",
      "n_answers": 0,
      "answers": [],
-     "ms": 1.674,
-     "cpu_ms": 1.668,
+     "ms": 2.95,
+     "cpu_ms": 2.927,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -6179,8 +6179,8 @@
      "why": "chat ok",
      "n_answers": 0,
      "answers": [],
-     "ms": 1.367,
-     "cpu_ms": 1.355,
+     "ms": 2.152,
+     "cpu_ms": 2.134,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -6202,8 +6202,8 @@
      "answers": [
       "optimal_slot(req1,\"2026-12-28\",\"10:00\",\"10:45\")"
      ],
-     "ms": 24.219,
-     "cpu_ms": 24.009,
+     "ms": 18.692,
+     "cpu_ms": 18.528,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -6228,8 +6228,8 @@
      "answers": [
       "optimal_slot(req1,\"2026-12-28\",\"09:00\",\"10:00\")"
      ],
-     "ms": 17.616,
-     "cpu_ms": 17.526,
+     "ms": 18.22,
+     "cpu_ms": 18.068,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -6254,8 +6254,8 @@
      "answers": [
       "optimal_slot(req1,\"2026-12-29\",\"10:30\",\"11:00\")"
      ],
-     "ms": 17.183,
-     "cpu_ms": 17.057,
+     "ms": 18.205,
+     "cpu_ms": 18.055,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -6280,8 +6280,8 @@
      "answers": [
       "optimal_slot(req1,\"2026-12-28\",\"09:30\",\"11:00\")"
      ],
-     "ms": 16.099,
-     "cpu_ms": 15.992,
+     "ms": 18.408,
+     "cpu_ms": 18.258,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -6306,8 +6306,8 @@
      "answers": [
       "optimal_slot(req1,\"2026-12-28\",\"12:00\",\"14:00\")"
      ],
-     "ms": 16.745,
-     "cpu_ms": 16.635,
+     "ms": 18.571,
+     "cpu_ms": 18.417,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -6334,8 +6334,8 @@
       "settlement(b1,alice,160)",
       "settlement(b1,bob,160)"
      ],
-     "ms": 21.648,
-     "cpu_ms": 21.48,
+     "ms": 18.527,
+     "cpu_ms": 18.365,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -6361,8 +6361,8 @@
       "settlement(b1,alice,125/2)",
       "settlement(b1,bob,125/2)"
      ],
-     "ms": 16.705,
-     "cpu_ms": 16.621,
+     "ms": 18.036,
+     "cpu_ms": 17.893,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -6389,8 +6389,8 @@
       "settlement(b1,frank,1000/3)",
       "settlement(b1,dana,1000/3)"
      ],
-     "ms": 23.841,
-     "cpu_ms": 23.649,
+     "ms": 18.241,
+     "cpu_ms": 18.069,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -6416,8 +6416,8 @@
       "settlement(b1,frank,77/2)",
       "settlement(b1,erin,77/2)"
      ],
-     "ms": 16.822,
-     "cpu_ms": 16.748,
+     "ms": 18.381,
+     "cpu_ms": 18.23,
      "failure": "",
      "integrity": true,
      "plan": [
@@ -6436,10 +6436,10 @@
   },
   {
    "system": "flat-lookup",
-   "cold_start_ms": 116.02,
-   "total_wall_ms": 806.64,
-   "total_cpu_ms": 703.38,
-   "peak_rss_kb": 40236,
+   "cold_start_ms": 56.53,
+   "total_wall_ms": 1029.78,
+   "total_cpu_ms": 989.34,
+   "peak_rss_kb": 40568,
    "accuracy": 1.75,
    "n_pass": 1,
    "n_tasks": 57,
@@ -6447,25 +6447,25 @@
    "n_compositional": 49,
    "integrity_rate": 92.98,
    "latency": {
-    "mean": 7.118,
-    "p50": 7.716,
-    "p95": 8.475,
-    "max": 17.195,
-    "min": 0.04
+    "mean": 13.263,
+    "p50": 14.483,
+    "p95": 14.988,
+    "max": 29.671,
+    "min": 0.113
    },
    "cpu": {
-    "mean": 7.067,
-    "p50": 7.671,
-    "p95": 8.395,
-    "max": 17.0,
-    "min": 0.039
+    "mean": 13.176,
+    "p50": 14.398,
+    "p95": 14.859,
+    "max": 29.443,
+    "min": 0.113
    },
    "peak_alloc_kb": {
-    "mean": 70,
+    "mean": 70.333,
     "p50": 19.0,
-    "p95": 632,
-    "max": 632,
-    "min": 18
+    "p95": 635,
+    "max": 635,
+    "min": 19
    },
    "join_probes_total": 0,
    "join_probes_per_task": 0,
@@ -6484,8 +6484,8 @@
      "why": "only 0 results",
      "n_answers": 0,
      "answers": [],
-     "ms": 17.195,
-     "cpu_ms": 17.0,
+     "ms": 29.671,
+     "cpu_ms": 29.443,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -6505,8 +6505,8 @@
      "why": "only 0 results",
      "n_answers": 0,
      "answers": [],
-     "ms": 7.752,
-     "cpu_ms": 7.674,
+     "ms": 14.074,
+     "cpu_ms": 13.972,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -6526,8 +6526,8 @@
      "why": "only 0 results",
      "n_answers": 0,
      "answers": [],
-     "ms": 7.75,
-     "cpu_ms": 7.696,
+     "ms": 14.141,
+     "cpu_ms": 14.035,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -6547,8 +6547,8 @@
      "why": "only 0 results",
      "n_answers": 0,
      "answers": [],
-     "ms": 8.005,
-     "cpu_ms": 7.955,
+     "ms": 14.055,
+     "cpu_ms": 13.962,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -6568,8 +6568,8 @@
      "why": "only 0 results",
      "n_answers": 0,
      "answers": [],
-     "ms": 7.901,
-     "cpu_ms": 7.807,
+     "ms": 14.712,
+     "cpu_ms": 14.605,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -6589,8 +6589,8 @@
      "why": "only 0 results",
      "n_answers": 0,
      "answers": [],
-     "ms": 7.755,
-     "cpu_ms": 7.687,
+     "ms": 14.267,
+     "cpu_ms": 14.165,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -6610,8 +6610,8 @@
      "why": "only 0 results",
      "n_answers": 0,
      "answers": [],
-     "ms": 7.591,
-     "cpu_ms": 7.523,
+     "ms": 14.702,
+     "cpu_ms": 14.592,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -6631,8 +6631,8 @@
      "why": "only 0 results",
      "n_answers": 0,
      "answers": [],
-     "ms": 7.664,
-     "cpu_ms": 7.622,
+     "ms": 14.988,
+     "cpu_ms": 14.859,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -6652,8 +6652,8 @@
      "why": "only 0 results",
      "n_answers": 0,
      "answers": [],
-     "ms": 7.433,
-     "cpu_ms": 7.393,
+     "ms": 14.483,
+     "cpu_ms": 14.383,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -6673,8 +6673,8 @@
      "why": "only 0 results",
      "n_answers": 0,
      "answers": [],
-     "ms": 7.658,
-     "cpu_ms": 7.612,
+     "ms": 15.025,
+     "cpu_ms": 14.911,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -6694,8 +6694,8 @@
      "why": "only 0 results",
      "n_answers": 0,
      "answers": [],
-     "ms": 7.716,
-     "cpu_ms": 7.672,
+     "ms": 14.442,
+     "cpu_ms": 14.346,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -6715,8 +6715,8 @@
      "why": "only 0 results",
      "n_answers": 0,
      "answers": [],
-     "ms": 7.839,
-     "cpu_ms": 7.781,
+     "ms": 14.115,
+     "cpu_ms": 14.036,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -6736,8 +6736,8 @@
      "why": "only 0 results",
      "n_answers": 0,
      "answers": [],
-     "ms": 7.817,
-     "cpu_ms": 7.77,
+     "ms": 14.394,
+     "cpu_ms": 14.292,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -6757,8 +6757,8 @@
      "why": "only 0 results",
      "n_answers": 0,
      "answers": [],
-     "ms": 8.011,
-     "cpu_ms": 7.957,
+     "ms": 14.282,
+     "cpu_ms": 14.2,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -6778,8 +6778,8 @@
      "why": "only 0 results",
      "n_answers": 0,
      "answers": [],
-     "ms": 7.541,
-     "cpu_ms": 7.494,
+     "ms": 14.267,
+     "cpu_ms": 14.176,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -6799,8 +6799,8 @@
      "why": "only 0 results",
      "n_answers": 0,
      "answers": [],
-     "ms": 7.855,
-     "cpu_ms": 7.803,
+     "ms": 14.474,
+     "cpu_ms": 14.379,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -6820,8 +6820,8 @@
      "why": "only 0 results",
      "n_answers": 0,
      "answers": [],
-     "ms": 7.726,
-     "cpu_ms": 7.676,
+     "ms": 14.248,
+     "cpu_ms": 14.165,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -6841,8 +6841,8 @@
      "why": "only 0 results",
      "n_answers": 0,
      "answers": [],
-     "ms": 7.755,
-     "cpu_ms": 7.715,
+     "ms": 14.317,
+     "cpu_ms": 14.224,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -6862,8 +6862,8 @@
      "why": "only 0 results",
      "n_answers": 0,
      "answers": [],
-     "ms": 7.731,
-     "cpu_ms": 7.68,
+     "ms": 14.499,
+     "cpu_ms": 14.41,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -6883,8 +6883,8 @@
      "why": "only 0 results",
      "n_answers": 0,
      "answers": [],
-     "ms": 8.288,
-     "cpu_ms": 8.231,
+     "ms": 14.396,
+     "cpu_ms": 14.314,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -6904,8 +6904,8 @@
      "why": "only 0 results",
      "n_answers": 0,
      "answers": [],
-     "ms": 8.096,
-     "cpu_ms": 8.02,
+     "ms": 14.352,
+     "cpu_ms": 14.276,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -6925,8 +6925,8 @@
      "why": "only 0 results",
      "n_answers": 0,
      "answers": [],
-     "ms": 8.058,
-     "cpu_ms": 8.012,
+     "ms": 14.352,
+     "cpu_ms": 14.261,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -6946,8 +6946,8 @@
      "why": "only 0 results",
      "n_answers": 0,
      "answers": [],
-     "ms": 7.799,
-     "cpu_ms": 7.756,
+     "ms": 14.427,
+     "cpu_ms": 14.33,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -6967,8 +6967,8 @@
      "why": "only 0 results",
      "n_answers": 0,
      "answers": [],
-     "ms": 7.751,
-     "cpu_ms": 7.703,
+     "ms": 14.556,
+     "cpu_ms": 14.472,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -6988,8 +6988,8 @@
      "why": "only 0 results",
      "n_answers": 0,
      "answers": [],
-     "ms": 7.751,
-     "cpu_ms": 7.712,
+     "ms": 14.358,
+     "cpu_ms": 14.273,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -7009,8 +7009,8 @@
      "why": "only 0 results",
      "n_answers": 0,
      "answers": [],
-     "ms": 0.061,
-     "cpu_ms": 0.059,
+     "ms": 0.186,
+     "cpu_ms": 0.184,
      "failure": "AttributeError: 'S' object has no attribute 'atoms'",
      "integrity": false,
      "plan": [],
@@ -7030,8 +7030,8 @@
      "why": "only 0 results",
      "n_answers": 0,
      "answers": [],
-     "ms": 0.04,
-     "cpu_ms": 0.039,
+     "ms": 0.162,
+     "cpu_ms": 0.161,
      "failure": "AttributeError: 'S' object has no attribute 'atoms'",
      "integrity": false,
      "plan": [],
@@ -7051,8 +7051,8 @@
      "why": "only 0 results",
      "n_answers": 0,
      "answers": [],
-     "ms": 0.051,
-     "cpu_ms": 0.05,
+     "ms": 0.154,
+     "cpu_ms": 0.153,
      "failure": "AttributeError: 'S' object has no attribute 'atoms'",
      "integrity": false,
      "plan": [],
@@ -7072,8 +7072,8 @@
      "why": "only 0 results",
      "n_answers": 0,
      "answers": [],
-     "ms": 0.04,
-     "cpu_ms": 0.04,
+     "ms": 0.176,
+     "cpu_ms": 0.175,
      "failure": "AttributeError: 'S' object has no attribute 'atoms'",
      "integrity": false,
      "plan": [],
@@ -7093,8 +7093,8 @@
      "why": "only 0 results",
      "n_answers": 0,
      "answers": [],
-     "ms": 7.791,
-     "cpu_ms": 7.743,
+     "ms": 14.864,
+     "cpu_ms": 14.762,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -7114,8 +7114,8 @@
      "why": "only 0 results",
      "n_answers": 0,
      "answers": [],
-     "ms": 7.648,
-     "cpu_ms": 7.597,
+     "ms": 14.524,
+     "cpu_ms": 14.428,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -7135,8 +7135,8 @@
      "why": "only 0 results",
      "n_answers": 0,
      "answers": [],
-     "ms": 7.751,
-     "cpu_ms": 7.698,
+     "ms": 14.533,
+     "cpu_ms": 14.438,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -7156,8 +7156,8 @@
      "why": "only 0 results",
      "n_answers": 0,
      "answers": [],
-     "ms": 7.615,
-     "cpu_ms": 7.555,
+     "ms": 14.77,
+     "cpu_ms": 14.669,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -7177,8 +7177,8 @@
      "why": "only 0 results",
      "n_answers": 0,
      "answers": [],
-     "ms": 7.661,
-     "cpu_ms": 7.591,
+     "ms": 14.411,
+     "cpu_ms": 14.324,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -7198,8 +7198,8 @@
      "why": "only 0 results",
      "n_answers": 0,
      "answers": [],
-     "ms": 7.982,
-     "cpu_ms": 7.937,
+     "ms": 14.633,
+     "cpu_ms": 14.523,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -7219,8 +7219,8 @@
      "why": "only 0 results",
      "n_answers": 0,
      "answers": [],
-     "ms": 7.527,
-     "cpu_ms": 7.483,
+     "ms": 14.634,
+     "cpu_ms": 14.535,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -7240,8 +7240,8 @@
      "why": "only 0 results",
      "n_answers": 0,
      "answers": [],
-     "ms": 7.525,
-     "cpu_ms": 7.488,
+     "ms": 14.556,
+     "cpu_ms": 14.469,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -7261,8 +7261,8 @@
      "why": "only 0 results",
      "n_answers": 0,
      "answers": [],
-     "ms": 7.648,
-     "cpu_ms": 7.589,
+     "ms": 14.551,
+     "cpu_ms": 14.46,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -7282,8 +7282,8 @@
      "why": "only 0 results",
      "n_answers": 0,
      "answers": [],
-     "ms": 7.419,
-     "cpu_ms": 7.358,
+     "ms": 14.653,
+     "cpu_ms": 14.551,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -7303,8 +7303,8 @@
      "why": "only 0 results",
      "n_answers": 0,
      "answers": [],
-     "ms": 7.628,
-     "cpu_ms": 7.575,
+     "ms": 14.482,
+     "cpu_ms": 14.388,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -7324,8 +7324,8 @@
      "why": "only 0 results",
      "n_answers": 0,
      "answers": [],
-     "ms": 7.99,
-     "cpu_ms": 7.932,
+     "ms": 14.479,
+     "cpu_ms": 14.398,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -7345,8 +7345,8 @@
      "why": "only 0 results",
      "n_answers": 0,
      "answers": [],
-     "ms": 7.716,
-     "cpu_ms": 7.598,
+     "ms": 14.598,
+     "cpu_ms": 14.509,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -7366,8 +7366,8 @@
      "why": "only 0 results",
      "n_answers": 0,
      "answers": [],
-     "ms": 7.671,
-     "cpu_ms": 7.632,
+     "ms": 14.479,
+     "cpu_ms": 14.391,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -7387,8 +7387,8 @@
      "why": "only 0 results",
      "n_answers": 0,
      "answers": [],
-     "ms": 7.478,
-     "cpu_ms": 7.434,
+     "ms": 14.736,
+     "cpu_ms": 14.647,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -7408,8 +7408,8 @@
      "why": "only 0 results",
      "n_answers": 0,
      "answers": [],
-     "ms": 7.519,
-     "cpu_ms": 7.477,
+     "ms": 14.61,
+     "cpu_ms": 14.521,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -7429,8 +7429,8 @@
      "why": "query allowed empty",
      "n_answers": 0,
      "answers": [],
-     "ms": 7.715,
-     "cpu_ms": 7.673,
+     "ms": 14.559,
+     "cpu_ms": 14.46,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -7450,8 +7450,8 @@
      "why": "chat ok",
      "n_answers": 0,
      "answers": [],
-     "ms": 0.058,
-     "cpu_ms": 0.057,
+     "ms": 0.126,
+     "cpu_ms": 0.125,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -7471,8 +7471,8 @@
      "why": "chat ok",
      "n_answers": 0,
      "answers": [],
-     "ms": 0.1,
-     "cpu_ms": 0.1,
+     "ms": 0.113,
+     "cpu_ms": 0.113,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -7492,8 +7492,8 @@
      "why": "only 0 results",
      "n_answers": 0,
      "answers": [],
-     "ms": 7.633,
-     "cpu_ms": 7.583,
+     "ms": 14.732,
+     "cpu_ms": 14.64,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -7513,8 +7513,8 @@
      "why": "only 0 results",
      "n_answers": 0,
      "answers": [],
-     "ms": 7.717,
-     "cpu_ms": 7.671,
+     "ms": 14.497,
+     "cpu_ms": 14.402,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -7534,8 +7534,8 @@
      "why": "only 0 results",
      "n_answers": 0,
      "answers": [],
-     "ms": 7.618,
-     "cpu_ms": 7.565,
+     "ms": 14.608,
+     "cpu_ms": 14.498,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -7555,8 +7555,8 @@
      "why": "only 0 results",
      "n_answers": 0,
      "answers": [],
-     "ms": 7.564,
-     "cpu_ms": 7.526,
+     "ms": 14.538,
+     "cpu_ms": 14.453,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -7576,8 +7576,8 @@
      "why": "only 0 results",
      "n_answers": 0,
      "answers": [],
-     "ms": 7.585,
-     "cpu_ms": 7.542,
+     "ms": 14.627,
+     "cpu_ms": 14.54,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -7597,8 +7597,8 @@
      "why": "only 0 results",
      "n_answers": 0,
      "answers": [],
-     "ms": 7.699,
-     "cpu_ms": 7.652,
+     "ms": 14.638,
+     "cpu_ms": 14.54,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -7618,8 +7618,8 @@
      "why": "only 0 results",
      "n_answers": 0,
      "answers": [],
-     "ms": 7.747,
-     "cpu_ms": 7.705,
+     "ms": 14.56,
+     "cpu_ms": 14.473,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -7639,8 +7639,8 @@
      "why": "only 0 results",
      "n_answers": 0,
      "answers": [],
-     "ms": 8.609,
-     "cpu_ms": 8.546,
+     "ms": 14.479,
+     "cpu_ms": 14.397,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -7660,8 +7660,8 @@
      "why": "only 0 results",
      "n_answers": 0,
      "answers": [],
-     "ms": 8.475,
-     "cpu_ms": 8.395,
+     "ms": 14.701,
+     "cpu_ms": 14.603,
      "failure": "",
      "integrity": true,
      "plan": [],
@@ -7684,11 +7684,11 @@
    "distinct_state_roots_after_task": 1,
    "deterministic": true,
    "fresh_run_ms": {
-    "mean": 4.8,
-    "p50": 4.72,
-    "p95": 5.835,
-    "max": 5.835,
-    "min": 4.199
+    "mean": 7.516,
+    "p50": 7.444,
+    "p95": 8.051,
+    "max": 8.051,
+    "min": 7.298
    },
    "steady_state_repeats": [
     {
@@ -7697,7 +7697,7 @@
      ],
      "fingerprint": 15140693981080358288,
      "root": 6373933899070823488,
-     "ms": 5.059
+     "ms": 7.012
     },
     {
      "answers": [
@@ -7705,7 +7705,7 @@
      ],
      "fingerprint": 10682784976399211929,
      "root": 6373933899070823488,
-     "ms": 1.896
+     "ms": 2.887
     },
     {
      "answers": [
@@ -7713,7 +7713,7 @@
      ],
      "fingerprint": 11315040405522056729,
      "root": 6373933899070823488,
-     "ms": 1.753
+     "ms": 2.751
     },
     {
      "answers": [
@@ -7721,7 +7721,7 @@
      ],
      "fingerprint": 10665381405641195025,
      "root": 6373933899070823488,
-     "ms": 1.745
+     "ms": 2.742
     },
     {
      "answers": [
@@ -7729,7 +7729,7 @@
      ],
      "fingerprint": 13341039903894377344,
      "root": 6373933899070823488,
-     "ms": 1.845
+     "ms": 2.998
     }
    ],
    "steady_state_identical": true
@@ -7741,11 +7741,11 @@
    "final_atoms": 1010,
    "total_revokes": 24,
    "update_ms": {
-    "mean": 3.157,
-    "p50": 2.961,
-    "p95": 4.138,
-    "max": 5.313,
-    "min": 2.502
+    "mean": 4.861,
+    "p50": 4.752,
+    "p95": 5.383,
+    "max": 6.321,
+    "min": 4.541
    },
    "avg_new_atoms_per_step": 0.2
   },
@@ -7960,10 +7960,16 @@
      "answered_with_guess": false,
      "structured_failure": true,
      "closest_capabilities": [
-      "meta"
+      "finance",
+      "update",
+      "routing",
+      "scheduling",
+      "logistics"
      ],
      "suggestions": [
-      "learn from the last tasks"
+      "learn from the last tasks",
+      "about",
+      "split a bill of 480 among alice, bob and chen"
      ],
      "reason": "no template matched"
     },
@@ -7972,10 +7978,16 @@
      "answered_with_guess": false,
      "structured_failure": true,
      "closest_capabilities": [
-      "meta"
+      "logistics",
+      "purchase",
+      "org",
+      "update",
+      "scheduling"
      ],
      "suggestions": [
-      "learn from the last tasks"
+      "learn from the last tasks",
+      "help",
+      "longest streak of walk for alice"
      ],
      "reason": "no template matched"
     },
@@ -7984,10 +7996,16 @@
      "answered_with_guess": false,
      "structured_failure": true,
      "closest_capabilities": [
-      "routing"
+      "scheduling",
+      "routing",
+      "org",
+      "finance",
+      "meal"
      ],
      "suggestions": [
-      "route from riverside to airport arriving before 09:30 with at most 1 transfers"
+      "find a 45 minute slot for alice, bob and chen between 2026-12-28 and 2026-12-30",
+      "route from riverside to airport arriving before 09:30 with at most 1 transfers",
+      "who is on call for payments on 2026-12-28 and knows postgres"
      ],
      "reason": "no template matched"
     },
@@ -7995,9 +8013,17 @@
      "prompt": "translate this paragraph into French",
      "answered_with_guess": false,
      "structured_failure": true,
-     "closest_capabilities": [],
+     "closest_capabilities": [
+      "org",
+      "meal",
+      "update",
+      "logistics",
+      "query"
+     ],
      "suggestions": [
-      "find a 45 minute slot for alice, bob and chen between 2026-12-28 and 2026-12-30"
+      "how many employees in payments",
+      "learn from the last tasks",
+      "plan 3 dinners under 80 for chen with at least 20 protein"
      ],
      "reason": "no template matched"
     },
@@ -8006,10 +8032,16 @@
      "answered_with_guess": false,
      "structured_failure": true,
      "closest_capabilities": [
-      "meta"
+      "logistics",
+      "scheduling",
+      "purchase",
+      "update",
+      "finance"
      ],
      "suggestions": [
-      "learn from the last tasks"
+      "learn from the last tasks",
+      "prove slot_found(req1)",
+      "longest streak of walk for alice"
      ],
      "reason": "no template matched"
     },
@@ -8018,10 +8050,16 @@
      "answered_with_guess": false,
      "structured_failure": true,
      "closest_capabilities": [
-      "meta"
+      "update",
+      "meal",
+      "routing",
+      "finance",
+      "logistics"
      ],
      "suggestions": [
-      "learn from the last tasks"
+      "learn from the last tasks",
+      "assert allergy(chen,shellfish)",
+      "show state"
      ],
      "reason": "no template matched"
     },
@@ -8030,15 +8068,15 @@
      "answered_with_guess": false,
      "structured_failure": true,
      "closest_capabilities": [
-      "scheduling",
-      "org",
       "logistics",
-      "finance",
-      "meal"
+      "meal",
+      "org",
+      "scheduling",
+      "finance"
      ],
      "suggestions": [
-      "find a 45 minute slot for alice, bob and chen between 2026-12-28 and 2026-12-30",
-      "schedule a 45 minute meeting for alice and bob between 2026-12-28 and 2026-12-30 for 4 people",
+      "longest streak of walk for alice",
+      "plan 3 dinners under 80 for chen with at least 20 protein",
       "who is on call for payments on 2026-12-28 and knows postgres"
      ],
      "reason": "no template matched"
@@ -8084,11 +8122,11 @@
    "nodes_touched_per_update": 4,
    "join_probes_per_update": 1,
    "ms": {
-    "mean": 0.285,
-    "p50": 0.271,
-    "p95": 0.357,
-    "max": 0.647,
-    "min": 0.239
+    "mean": 0.413,
+    "p50": 0.399,
+    "p95": 0.527,
+    "max": 0.586,
+    "min": 0.384
    }
   },
   "naive": {
@@ -8096,11 +8134,11 @@
    "nodes_touched_per_update": 0,
    "join_probes_per_update": 10211,
    "ms": {
-    "mean": 6.696,
-    "p50": 5.608,
-    "p95": 7.701,
-    "max": 33.211,
-    "min": 4.767
+    "mean": 9.933,
+    "p50": 9.299,
+    "p95": 11.618,
+    "max": 24.112,
+    "min": 9.108
    }
   },
   "probe_ratio": 10211.0
@@ -8110,8 +8148,8 @@
    "extra_shards": 0,
    "modules": 9,
    "lenses": 762,
-   "cold_start_ms": 184.5,
-   "task_ms": 6.31,
+   "cold_start_ms": 64.77,
+   "task_ms": 7.95,
    "active_modules": 4,
    "join_probes": 26,
    "watchers_active": 9,
@@ -8121,8 +8159,8 @@
    "extra_shards": 5,
    "modules": 14,
    "lenses": 1002,
-   "cold_start_ms": 177.79,
-   "task_ms": 8.33,
+   "cold_start_ms": 80.66,
+   "task_ms": 9.05,
    "active_modules": 4,
    "join_probes": 26,
    "watchers_active": 9,
@@ -8132,8 +8170,8 @@
    "extra_shards": 10,
    "modules": 19,
    "lenses": 1242,
-   "cold_start_ms": 139.63,
-   "task_ms": 5.94,
+   "cold_start_ms": 88.68,
+   "task_ms": 8.09,
    "active_modules": 4,
    "join_probes": 26,
    "watchers_active": 9,
@@ -8143,8 +8181,8 @@
    "extra_shards": 15,
    "modules": 24,
    "lenses": 1482,
-   "cold_start_ms": 242.71,
-   "task_ms": 5.69,
+   "cold_start_ms": 115.05,
+   "task_ms": 8.32,
    "active_modules": 4,
    "join_probes": 26,
    "watchers_active": 9,
